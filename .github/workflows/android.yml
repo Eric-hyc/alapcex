@@ -42,11 +42,34 @@ jobs:
       - name: Repoint lapce floem deps
         run: python3 scripts/patch_lapce.py
 
-      - name: Build Lapce Android .so
+      - name: Build Lapce Android .so (log to file)
         working-directory: ./lapce-android
-        run: cargo ndk -t arm64-v8a build --release
+        run: |
+          set -o pipefail
+          cargo ndk -t arm64-v8a build --release 2>&1 | tee /tmp/build.log
+
+      # 即使构建失败也运行：输出过滤后的错误摘要，方便快速定位。
+      - name: Summarize build errors
+        if: always()
+        run: |
+          echo "===== error code histogram ====="
+          grep -oE "error\[E[0-9]+\]" /tmp/build.log 2>/dev/null | sort | uniq -c || echo "(no error[E...] lines)"
+          echo
+          echo "===== first 20 error blocks ====="
+          grep -n -A6 -E "^error(\[|:)" /tmp/build.log 2>/dev/null | head -150 || echo "(no error lines)"
+          echo
+          echo "===== first 40 error locations ====="
+          grep -E "^\s*--> " /tmp/build.log 2>/dev/null | head -40 || echo "(none)"
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: /tmp/build.log
 
       - name: Verify the .so
+        if: success()
         run: |
           set -euo pipefail
           found="$(find lapce-android/target -name 'liblapce_android.so' -type f | head -n 1)"
@@ -55,6 +78,7 @@ jobs:
           readelf -h "$found" | grep -E 'Class|Machine'
 
       - name: Upload .so artifact
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: lapce-android-so
@@ -62,6 +86,7 @@ jobs:
           if-no-files-found: error
 
       - name: Install Gradle
+        if: success()
         run: |
           set -euo pipefail
           curl -fsSL -o /tmp/gradle.zip https://services.gradle.org/distributions/gradle-8.9-bin.zip
@@ -69,6 +94,7 @@ jobs:
           echo /opt/gradle-8.9/bin >> "$GITHUB_PATH"
 
       - name: Assemble APK
+        if: success()
         run: |
           set -euo pipefail
           mkdir -p android-shell/app/src/main/jniLibs/arm64-v8a
@@ -77,6 +103,7 @@ jobs:
           gradle -p android-shell assembleDebug --no-daemon --stacktrace
 
       - name: Upload APK artifact
+        if: success()
         uses: actions/upload-artifact@v4
         with:
           name: lapce-android-apk
