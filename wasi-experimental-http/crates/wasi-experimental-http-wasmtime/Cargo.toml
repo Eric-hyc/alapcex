@@ -21,6 +21,6 @@
     tokio = { version = "1", features = [ "full" ] }
     tracing = { version = "0.1", features = [ "log" ] }
     url = "2"
-    wasmtime = { version = "*", default-features = false, features = ["runtime"] }
-    wasmtime-wasi = { version = "*", default-features = false }
-    wasi-common = { version = "*", default-features = false }
+    wasmtime = "*"
+    wasmtime-wasi = "*"
+    wasi-common = "*"
