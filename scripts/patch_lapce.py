@@ -30,25 +30,18 @@ s = s.replace(
 open(p, 'w').write(s)
 
 # ---------------------------------------------------------------------------
-# wasi-experimental-http-wasmtime (vendored): it declares wasmtime = "*",
-# which resolves to wasmtime 51, splitting the graph (lapce pins wasmtime 14).
-# Pin it to "14" so there is a single wasmtime version.
+# wasi-experimental-http-wasmtime (vendored, wasmtime-14 era): its Cargo.toml
+# says wasmtime = "*", which in a fresh resolve picks the latest (51), while
+# lapce pins wasmtime 14 -> two versions, Linker types clash. Pin to "14".
 wc = 'wasi-experimental-http/crates/wasi-experimental-http-wasmtime/Cargo.toml'
 cw = open(wc).read()
-cw = cw.replace(
-    'wasmtime = { version = "*", default-features = false, features = ["runtime"] }',
-    'wasmtime = { version = "14", default-features = false, features = ["runtime"] }')
-cw = cw.replace(
-    'wasmtime-wasi = { version = "*", default-features = false }',
-    'wasmtime-wasi = { version = "14", default-features = false }')
-cw = cw.replace(
-    'wasi-common = { version = "*", default-features = false }',
-    'wasi-common = { version = "14", default-features = false }')
+cw = cw.replace('wasmtime = "*"', 'wasmtime = "14"')
+cw = cw.replace('wasmtime-wasi = "*"', 'wasmtime-wasi = "14"')
+cw = cw.replace('wasi-common = "*"', 'wasi-common = "14"')
 open(wc, 'w').write(cw)
 
-# Also, wasmtime::Error does NOT implement std::error::Error on
-# aarch64-linux-android, so the 5 linker.func_wrap(...)? calls need the error
-# mapped to anyhow.
+# wasmtime::Error does NOT implement std::error::Error on aarch64-linux-android,
+# so the 5 linker.func_wrap(...)? calls need the error mapped to anyhow.
 q = 'wasi-experimental-http/crates/wasi-experimental-http-wasmtime/src/lib.rs'
 w = open(q).read()
 for pat in (
