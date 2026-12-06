@@ -1,8 +1,7 @@
 name: Lapce Android Build
 
+# 暂时只手动触发：正在做 floem 大版本替换（31fa8f4），避免每次 push 都白跑。
 on:
-  push:
-    branches: [ "main" ]
   workflow_dispatch:
 
 jobs:
