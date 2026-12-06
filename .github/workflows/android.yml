@@ -1,7 +1,8 @@
 name: Lapce Android Build
 
-# 暂时只手动触发：正在做 floem 大版本替换（31fa8f4），避免每次 push 都白跑。
 on:
+  push:
+    branches: [ "main" ]
   workflow_dispatch:
 
 jobs:
@@ -36,8 +37,6 @@ jobs:
         with:
           workspaces: "lapce-android -> target"
 
-      # lapce 源码已 vendored 在仓库 lapce/ 目录。这个脚本把它的 floem
-      # 依赖重定向到本仓库已适配的 floem / floem-editor-core，并剔除 rfd feature。
       - name: Repoint lapce floem deps
         run: python3 scripts/patch_lapce.py
 
@@ -47,7 +46,6 @@ jobs:
           set -o pipefail
           cargo ndk -t arm64-v8a build --release 2>&1 | tee /tmp/build.log
 
-      # 即使构建失败也运行：输出过滤后的错误摘要，方便快速定位。
       - name: Summarize build errors
         if: always()
         run: |
