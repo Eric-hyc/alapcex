@@ -2,7 +2,7 @@
 //! This crate acts as the cdylib glue between Android NativeActivity and Lapce.
 
 #[cfg(target_os = "android")]
-use floem::platform::android::AndroidApp;
+use floem::android::AndroidApp;
 #[cfg(target_os = "android")]
 use floem::prelude::*;
 
@@ -16,7 +16,7 @@ fn lapce_android_view() -> impl IntoView {
 #[cfg(target_os = "android")]
 #[no_mangle]
 fn android_main(app: AndroidApp) {
-    floem::platform::android::set_android_app(app);
+    floem::android::set_android_app(app);
     // TODO: wire up the real lapce main loop here.
     floem::launch(lapce_android_view);
 }
