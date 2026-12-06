@@ -40,7 +40,9 @@ wgpu = { version = "24.0.5" }
 parking_lot = { version = "0.12" }
 swash = { version = "0.2.5" }
 muda = { git = "https://github.com/tauri-apps/muda", rev = "8e986af3cea96a729413abc75c3702dec3990bd2", default-features = false }
-winit = { git = "https://github.com/rust-windowing/winit", rev = "ee245c569d65fdeacf705ee5eedb564508d10ebe" }
+# Android: use our adapted floem-winit fork (android-native-activity enabled)
+# instead of the upstream rust-windowing/winit rev this floem originally pinned.
+winit = { path = "../winit/winit", package = "floem-winit", features = ["android-native-activity"] }
 
 [dependencies]
 slotmap = "1.0"
