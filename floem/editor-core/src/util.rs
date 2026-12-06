@@ -97,12 +97,12 @@ pub fn has_unmatched_pair(line: &str) -> bool {
             }
         }
     }
-    for pair_count in count.values() {
+    for (_, pair_count) in count.iter() {
         if *pair_count < 0 {
             return true;
         }
     }
-    for left in pair_first.values() {
+    for (_, left) in pair_first.iter() {
         if *left {
             return true;
         }
