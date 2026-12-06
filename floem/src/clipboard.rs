@@ -1,15 +1,9 @@
 use parking_lot::Mutex;
+
+#[cfg(not(target_os = "android"))]
 use raw_window_handle::RawDisplayHandle;
-
+#[cfg(not(target_os = "android"))]
 use copypasta::{ClipboardContext, ClipboardProvider};
-
-static CLIPBOARD: Mutex<Option<Clipboard>> = Mutex::new(None);
-
-pub struct Clipboard {
-    clipboard: Box<dyn ClipboardProvider>,
-    #[allow(dead_code)]
-    selection: Option<Box<dyn ClipboardProvider>>,
-}
 
 #[derive(Clone, Debug)]
 pub enum ClipboardError {
@@ -17,6 +11,41 @@ pub enum ClipboardError {
     ProviderError(String),
 }
 
+#[cfg(not(target_os = "android"))]
+static CLIPBOARD: Mutex<Option<Clipboard>> = Mutex::new(None);
+
+// ---------------------------------------------------------------------------
+// Android: clipboard not wired up yet. Planned: bridge to Android's
+// ClipboardManager via JNI. For now return NotAvailable (no crash, no-op).
+// ---------------------------------------------------------------------------
+#[cfg(target_os = "android")]
+pub struct Clipboard;
+
+#[cfg(target_os = "android")]
+impl Clipboard {
+    pub fn get_contents() -> Result<String, ClipboardError> {
+        Err(ClipboardError::NotAvailable)
+    }
+
+    pub fn set_contents(_s: String) -> Result<(), ClipboardError> {
+        Err(ClipboardError::NotAvailable)
+    }
+
+    #[allow(unused_variables)]
+    pub(crate) unsafe fn init(display: raw_window_handle::RawDisplayHandle) {}
+}
+
+// ---------------------------------------------------------------------------
+// Desktop: existing copypasta-based implementation.
+// ---------------------------------------------------------------------------
+#[cfg(not(target_os = "android"))]
+pub struct Clipboard {
+    clipboard: Box<dyn ClipboardProvider>,
+    #[allow(dead_code)]
+    selection: Option<Box<dyn ClipboardProvider>>,
+}
+
+#[cfg(not(target_os = "android"))]
 impl Clipboard {
     pub fn get_contents() -> Result<String, ClipboardError> {
         CLIPBOARD
@@ -63,7 +92,6 @@ impl Clipboard {
             target_os = "macos",
             target_os = "windows",
             target_os = "ios",
-            target_os = "android",
             target_arch = "wasm32"
         )))]
         {
@@ -84,12 +112,11 @@ impl Clipboard {
             }
         }
 
-        // TODO: Implement clipboard support for the web, ios, and android
+        // TODO: Implement clipboard support for the web and ios
         #[cfg(any(
             target_os = "macos",
             target_os = "windows",
             target_os = "ios",
-            target_os = "android",
             target_arch = "wasm32"
         ))]
         return Self {
