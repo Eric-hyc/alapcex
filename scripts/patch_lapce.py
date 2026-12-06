@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Repoint lapce's floem deps at our adapted copies and drop rfd.
 
-Runs inside the CI workspace after `git clone`ing lapce into ./lapce.
+Runs inside the CI workspace. lapce is vendored at ./lapce, floem at ./floem.
 """
 import re
 
 p = 'lapce/Cargo.toml'
 s = open(p).read()
 
-# floem -> ../floem (our adapted copy)
+# floem -> ../floem (our adapted copy, rev 31fa8f4)
 s = re.sub(
     r'\[workspace\.dependencies\.floem\]\n# path = "[^"]*"\ngit = "https://github\.com/lapce/floem"\nrev = "[^"]+"\n',
     '[workspace.dependencies.floem]\npath = "../floem"\n', s)
@@ -20,12 +20,6 @@ s = re.sub(
 
 # lapce enables a feature our floem does not ship: drop it.
 s = s.replace(', "rfd-async-std"', '')
-
-# Version skew: lapce pins lapce-xi-rope 0.3.2 but our floem (editor-core)
-# uses 0.4.0. Align up to 0.4.0 -> single version in the graph.
-s = s.replace(
-    'lapce-xi-rope = { version = "0.3.2", features = ["serde"] }',
-    'lapce-xi-rope = { version = "0.4.0", features = ["serde"] }')
 
 open(p, 'w').write(s)
 
@@ -113,9 +107,4 @@ if 'fn move_to_trash' not in u:
         '    Ok(())\n'
         '}\n')
 open(d, 'w').write(u)
-print('=== patched trash + wasmtime-14 pin + func_wrap ===')
-
-print('=== patched floem/rfd/xi-rope lines ===')
-for line in open(p):
-    if 'floem' in line or 'rfd' in line or 'xi-rope' in line:
-        print(line, end='')
+print('=== patched (wasi-14 pin + func_wrap + trash) ===')
