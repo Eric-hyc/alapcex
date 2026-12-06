@@ -192,7 +192,20 @@ impl Application {
         Self::new_with_config(AppConfig::default())
     }
     pub fn new_with_config(config: AppConfig) -> Self {
+        // On Android the `AndroidApp` handed to `android_main()` must be wired
+        // into the event loop builder first: `EventLoop::new()` panics without it.
+        #[cfg(not(target_os = "android"))]
         let event_loop = EventLoop::new().expect("can't start the event loop");
+        #[cfg(target_os = "android")]
+        let event_loop = {
+            use winit::platform::android::EventLoopBuilderExtAndroid;
+            let mut builder = EventLoop::builder();
+            let android_app = crate::android::take_android_app().expect(
+                "android_main() must call floem::android::set_android_app() before launch",
+            );
+            builder.with_android_app(android_app);
+            builder.build().expect("can't start the event loop")
+        };
 
         #[cfg(target_os = "macos")]
         crate::app_delegate::set_app_delegate();
