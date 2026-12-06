@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Repoint lapce's floem deps at our adapted copies and drop rfd.
+"""Repoint lapce's floem deps and adapt desktop-only APIs for Android.
 
-Runs inside the CI workspace. lapce is vendored at ./lapce, floem at ./floem.
+Runs in CI. lapce vendored at ./lapce, floem at ./floem, wasi at ./wasi-experimental-http.
 """
 import re
 
@@ -24,9 +24,8 @@ s = s.replace(', "rfd-async-std"', '')
 open(p, 'w').write(s)
 
 # ---------------------------------------------------------------------------
-# wasi-experimental-http-wasmtime (vendored, wasmtime-14 era): its Cargo.toml
-# says wasmtime = "*", which in a fresh resolve picks the latest (51), while
-# lapce pins wasmtime 14 -> two versions, Linker types clash. Pin to "14".
+# wasi-experimental-http-wasmtime (vendored, wasmtime-14 era): pin wasmtime to
+# "14" so it does not resolve to 51 and split the graph.
 wc = 'wasi-experimental-http/crates/wasi-experimental-http-wasmtime/Cargo.toml'
 cw = open(wc).read()
 cw = cw.replace('wasmtime = "*"', 'wasmtime = "14"')
@@ -52,8 +51,7 @@ w = w.replace(
 open(q, 'w').write(w)
 
 # ---------------------------------------------------------------------------
-# trash: no Android backend. Keep the feature but adapt: on Android move the
-# file into a `.trash/` dir next to it instead of calling the `trash` crate.
+# trash: no Android backend; adapt to move_to_trash on android.
 r = 'lapce/lapce-proxy/Cargo.toml'
 t = open(r).read()
 t = t.replace('trash = "3.0.6"\n', '')
@@ -107,4 +105,14 @@ if 'fn move_to_trash' not in u:
         '    Ok(())\n'
         '}\n')
 open(d, 'w').write(u)
-print('=== patched (wasi-14 pin + func_wrap + trash) ===')
+
+# ---------------------------------------------------------------------------
+# floem 31fa8f4 vs our floem-winit fork: ApplicationHandler has
+# `destroy_surfaces`, not `exiting`. Rename floem's impl to match.
+fa = 'floem/src/app.rs'
+fs = open(fa).read()
+fs = fs.replace(
+    '    fn exiting(&mut self, _event_loop: &dyn ActiveEventLoop) {',
+    '    fn destroy_surfaces(&mut self, _event_loop: &dyn ActiveEventLoop) {')
+open(fa, 'w').write(fs)
+print('=== patched (wasi-14 pin + func_wrap + trash + exiting->destroy_surfaces) ===')
