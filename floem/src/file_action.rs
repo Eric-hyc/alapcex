@@ -7,7 +7,31 @@ use crate::{
     file::{FileDialogOptions, FileInfo},
 };
 
+// ---------------------------------------------------------------------------
+// Android: no system file dialog yet. Planned: SAF / ACTION_OPEN_DOCUMENT via
+// JNI. For now report "no file chosen" so nothing hangs.
+// ---------------------------------------------------------------------------
+#[cfg(target_os = "android")]
+pub fn open_file(
+    _options: FileDialogOptions,
+    file_info_action: impl Fn(Option<FileInfo>) + 'static,
+) {
+    file_info_action(None);
+}
+
+#[cfg(target_os = "android")]
+pub fn save_as(
+    _options: FileDialogOptions,
+    file_info_action: impl Fn(Option<FileInfo>) + 'static,
+) {
+    file_info_action(None);
+}
+
+// ---------------------------------------------------------------------------
+// Desktop: system file dialog via rfd.
+// ---------------------------------------------------------------------------
 /// Open a file using the system file dialog
+#[cfg(not(target_os = "android"))]
 pub fn open_file(
     options: FileDialogOptions,
     file_info_action: impl Fn(Option<FileInfo>) + 'static,
@@ -55,6 +79,7 @@ pub fn open_file(
 }
 
 /// Open a system file save dialog
+#[cfg(not(target_os = "android"))]
 pub fn save_as(options: FileDialogOptions, file_info_action: impl Fn(Option<FileInfo>) + 'static) {
     let send = create_ext_action(Scope::new(), move |path: Option<PathBuf>| {
         file_info_action(path.map(|path| FileInfo {
