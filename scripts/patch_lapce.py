@@ -24,6 +24,18 @@ s = s.replace(', "rfd-async-std"', '')
 open(p, 'w').write(s)
 
 # ---------------------------------------------------------------------------
+# winit fork: floem 31fa8f4 needs winit::window::CursorIcon and
+# winit::window::Fullscreen to be public. winit::window == winit_core::window,
+# so make these two imports `pub use`.
+ww = 'winit/winit-core/src/window.rs'
+ws = open(ww).read()
+ws = ws.replace('use cursor_icon::CursorIcon;', 'pub use cursor_icon::CursorIcon;')
+ws = ws.replace(
+    'use crate::monitor::{Fullscreen, MonitorHandle};',
+    'pub use crate::monitor::Fullscreen;\nuse crate::monitor::MonitorHandle;')
+open(ww, 'w').write(ws)
+
+# ---------------------------------------------------------------------------
 # wasi-experimental-http-wasmtime (vendored, wasmtime-14 era): pin wasmtime to
 # "14" so it does not resolve to 51 and split the graph.
 wc = 'wasi-experimental-http/crates/wasi-experimental-http-wasmtime/Cargo.toml'
@@ -115,4 +127,4 @@ fs = fs.replace(
     '    fn exiting(&mut self, _event_loop: &dyn ActiveEventLoop) {',
     '    fn destroy_surfaces(&mut self, _event_loop: &dyn ActiveEventLoop) {')
 open(fa, 'w').write(fs)
-print('=== patched (wasi-14 pin + func_wrap + trash + exiting->destroy_surfaces) ===')
+print('=== patched (wasi-14 pin + func_wrap + trash + exiting + CursorIcon/Fullscreen pub) ===')
