@@ -25,8 +25,7 @@ open(p, 'w').write(s)
 
 # ---------------------------------------------------------------------------
 # winit fork: floem 31fa8f4 needs winit::window::CursorIcon and
-# winit::window::Fullscreen to be public. winit::window == winit_core::window,
-# so make these two imports `pub use`.
+# winit::window::Fullscreen to be public. winit::window == winit_core::window.
 ww = 'winit/winit-core/src/window.rs'
 ws = open(ww).read()
 ws = ws.replace('use cursor_icon::CursorIcon;', 'pub use cursor_icon::CursorIcon;')
@@ -34,6 +33,14 @@ ws = ws.replace(
     'use crate::monitor::{Fullscreen, MonitorHandle};',
     'pub use crate::monitor::Fullscreen;\nuse crate::monitor::MonitorHandle;')
 open(ww, 'w').write(ws)
+
+# ---------------------------------------------------------------------------
+# floem key.rs: the resolved keyboard_types NamedKey has no `Space` variant;
+# represent it as Key::Character(" ").
+kk = 'floem/src/views/editor/keypress/key.rs'
+ks = open(kk).read()
+ks = ks.replace('Key::Named(Space),', 'Key::Character(" ".into()),')
+open(kk, 'w').write(ks)
 
 # ---------------------------------------------------------------------------
 # wasi-experimental-http-wasmtime (vendored, wasmtime-14 era): pin wasmtime to
@@ -127,4 +134,4 @@ fs = fs.replace(
     '    fn exiting(&mut self, _event_loop: &dyn ActiveEventLoop) {',
     '    fn destroy_surfaces(&mut self, _event_loop: &dyn ActiveEventLoop) {')
 open(fa, 'w').write(fs)
-print('=== patched (wasi-14 pin + func_wrap + trash + exiting + CursorIcon/Fullscreen pub) ===')
+print('=== patched (wasi-14 + func_wrap + trash + exiting + CursorIcon/Fullscreen + Space) ===')
