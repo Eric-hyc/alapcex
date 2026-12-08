@@ -47,9 +47,9 @@ open(kk, 'w').write(ks)
 # floem 31fa8f4 vs our floem-winit fork, round 2 (keyboard_types 0.8.0):
 # - ModifiersState: super_key removed -> meta_key
 # - KeyCode: Meta/SuperLeft/SuperRight removed -> MetaLeft/MetaRight
-# - NamedKey::Space missing -> Key::Character(" ")
 # - WindowEvent: DroppedFile/HoveredFile/HoveredFileCancelled
 #   -> DragDropped { paths, .. }/DragEntered { .. }/DragLeft { .. }
+#   (+ DragMoved, which floem 31fa8f4 has no counterpart for)
 # - Ime::DeleteSurrounding / ButtonSource::TabletTool need match arms
 
 kb = 'floem/src/keyboard.rs'
@@ -68,14 +68,57 @@ for kf in ('floem/src/views/editor/keypress/key.rs',
                     'PhysicalKey::Code(KeyCode::MetaLeft)')
     open(kf, 'w').write(kt)
 
-for sf in ('floem/src/views/dropdown.rs',
-           'floem/src/views/list.rs',
-           'floem/src/views/text_input.rs',
-           'floem/src/views/editor/view.rs'):
-    st = open(sf).read()
-    st = st.replace('Key::Named(NamedKey::Space)', 'Key::Character(" ".into())')
-    open(sf, 'w').write(st)
+# --- Space: per-site fixes. `.into()` is not allowed in match patterns, so
+# use `Key::Character(c) if c == " "` guards / expression comparisons.
+# dropdown.rs: matches! -> || comparison (expression context allows .into()).
+dd = 'floem/src/views/dropdown.rs'
+dt = open(dd).read()
+OLD_DD = ('            Event::KeyUp(ref key_event)\n'
+          '                if matches!(\n'
+          '                    key_event.key.logical_key,\n'
+          '                    Key::Named(NamedKey::Enter) | Key::Named(NamedKey::Space)\n'
+          '                ) =>')
+NEW_DD = ('            Event::KeyUp(ref key_event)\n'
+          '                if key_event.key.logical_key == Key::Named(NamedKey::Enter)\n'
+          '                    || key_event.key.logical_key == Key::Character(" ".into()) =>')
+assert OLD_DD in dt, 'dropdown.rs Space matches! not found'
+dt = dt.replace(OLD_DD, NEW_DD)
+open(dd, 'w').write(dt)
 
+# list.rs: split the OR-arm into two arms with duplicated body.
+li = 'floem/src/views/list.rs'
+lt = open(li).read()
+OLD_LI = ('                Key::Named(NamedKey::Enter) | Key::Named(NamedKey::Space) => {\n'
+          '                    list_id.update_state(ListUpdate::Accept);\n'
+          '                    EventPropagation::Stop\n'
+          '                }')
+NEW_LI = ('                Key::Named(NamedKey::Enter) => {\n'
+          '                    list_id.update_state(ListUpdate::Accept);\n'
+          '                    EventPropagation::Stop\n'
+          '                }\n'
+          '                Key::Character(c) if c == " " => {\n'
+          '                    list_id.update_state(ListUpdate::Accept);\n'
+          '                    EventPropagation::Stop\n'
+          '                }')
+assert OLD_LI in lt, 'list.rs Space arm not found'
+lt = lt.replace(OLD_LI, NEW_LI)
+open(li, 'w').write(lt)
+
+# text_input.rs: change pattern to guarded Character arm (body unchanged).
+ti = 'floem/src/views/text_input.rs'
+tt = open(ti).read()
+tt = tt.replace('            Key::Named(NamedKey::Space) => {',
+                '            Key::Character(c) if c == " " => {')
+open(ti, 'w').write(tt)
+
+# editor/view.rs: if-let supports guards; space now arrives as Character.
+ev = 'floem/src/views/editor/view.rs'
+et = open(ev).read()
+et = et.replace('KeyInput::Keyboard(Key::Named(NamedKey::Space), _) = keypress.key',
+                'KeyInput::Keyboard(Key::Character(c), _) = keypress.key if c == " "')
+open(ev, 'w').write(et)
+
+# app_handle.rs: file-drag WindowEvent renames + DragMoved arm.
 ah = 'floem/src/app_handle.rs'
 at = open(ah).read()
 at = at.replace('WindowEvent::DroppedFile(_) => "DroppedFile",',
@@ -95,9 +138,15 @@ NEW_WH = ('            WindowEvent::DragDropped { paths, .. } => {\n'
           '                }\n'
           '            }\n'
           '            WindowEvent::DragEntered { .. } => {}\n'
+          '            WindowEvent::DragMoved { .. } => {}\n'
           '            WindowEvent::DragLeft { .. } => {}')
 assert OLD_WH in at, 'app_handle.rs DroppedFile dispatch arm not found'
 at = at.replace(OLD_WH, NEW_WH)
+at = at.replace('                WindowEvent::DragEntered { .. } => "HoveredFile",\n'
+                '                WindowEvent::DragLeft { .. } => "HoveredFileCancelled",',
+                '                WindowEvent::DragEntered { .. } => "HoveredFile",\n'
+                '                WindowEvent::DragMoved { .. } => "DragMoved",\n'
+                '                WindowEvent::DragLeft { .. } => "HoveredFileCancelled",')
 open(ah, 'w').write(at)
 
 wh2 = 'floem/src/window_handle.rs'
@@ -214,4 +263,4 @@ fs = fs.replace(
     '    fn exiting(&mut self, _event_loop: &dyn ActiveEventLoop) {',
     '    fn destroy_surfaces(&mut self, _event_loop: &dyn ActiveEventLoop) {')
 open(fa, 'w').write(fs)
-print('=== patched (round1+2: exiting/CursorIcon/Fullscreen/Icon/Space/Meta/Super/WindowEvent/Ime/ButtonSource) ===')
+print('=== patched (round3: Space guards per-site + DragMoved arms) ===')
