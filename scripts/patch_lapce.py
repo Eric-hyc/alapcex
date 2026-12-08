@@ -24,23 +24,103 @@ s = s.replace(', "rfd-async-std"', '')
 open(p, 'w').write(s)
 
 # ---------------------------------------------------------------------------
-# winit fork: floem 31fa8f4 needs winit::window::CursorIcon and
-# winit::window::Fullscreen to be public. winit::window == winit_core::window.
+# winit fork: floem 31fa8f4 needs winit::window::CursorIcon/Fullscreen/Icon
+# public. winit::window == winit_core::window.
 ww = 'winit/winit-core/src/window.rs'
 ws = open(ww).read()
 ws = ws.replace('use cursor_icon::CursorIcon;', 'pub use cursor_icon::CursorIcon;')
 ws = ws.replace(
     'use crate::monitor::{Fullscreen, MonitorHandle};',
     'pub use crate::monitor::Fullscreen;\nuse crate::monitor::MonitorHandle;')
+ws = ws.replace('use crate::icon::Icon;', 'pub use crate::icon::Icon;')
 open(ww, 'w').write(ws)
 
 # ---------------------------------------------------------------------------
-# floem key.rs: the resolved keyboard_types NamedKey has no `Space` variant;
-# represent it as Key::Character(" ").
+# floem key.rs round 1: the resolved keyboard_types NamedKey has no `Space`
+# variant; represent it as Key::Character(" ").
 kk = 'floem/src/views/editor/keypress/key.rs'
 ks = open(kk).read()
 ks = ks.replace('Key::Named(Space),', 'Key::Character(" ".into()),')
 open(kk, 'w').write(ks)
+
+# ---------------------------------------------------------------------------
+# floem 31fa8f4 vs our floem-winit fork, round 2 (keyboard_types 0.8.0):
+# - ModifiersState: super_key removed -> meta_key
+# - KeyCode: Meta/SuperLeft/SuperRight removed -> MetaLeft/MetaRight
+# - NamedKey::Space missing -> Key::Character(" ")
+# - WindowEvent: DroppedFile/HoveredFile/HoveredFileCancelled
+#   -> DragDropped { paths, .. }/DragEntered { .. }/DragLeft { .. }
+# - Ime::DeleteSurrounding / ButtonSource::TabletTool need match arms
+
+kb = 'floem/src/keyboard.rs'
+ks2 = open(kb).read()
+ks2 = ks2.replace('if value.super_key() {', 'if value.meta_key() {')
+open(kb, 'w').write(ks2)
+
+for kf in ('floem/src/views/editor/keypress/key.rs',
+           'floem/src/views/editor/keypress/press.rs'):
+    kt = open(kf).read()
+    kt = kt.replace('PhysicalKey::Code(KeyCode::SuperLeft)',
+                    'PhysicalKey::Code(KeyCode::MetaLeft)')
+    kt = kt.replace('PhysicalKey::Code(KeyCode::SuperRight)',
+                    'PhysicalKey::Code(KeyCode::MetaRight)')
+    kt = kt.replace('PhysicalKey::Code(KeyCode::Meta)',
+                    'PhysicalKey::Code(KeyCode::MetaLeft)')
+    open(kf, 'w').write(kt)
+
+for sf in ('floem/src/views/dropdown.rs',
+           'floem/src/views/list.rs',
+           'floem/src/views/text_input.rs',
+           'floem/src/views/editor/view.rs'):
+    st = open(sf).read()
+    st = st.replace('Key::Named(NamedKey::Space)', 'Key::Character(" ".into())')
+    open(sf, 'w').write(st)
+
+ah = 'floem/src/app_handle.rs'
+at = open(ah).read()
+at = at.replace('WindowEvent::DroppedFile(_) => "DroppedFile",',
+                'WindowEvent::DragDropped { .. } => "DroppedFile",')
+at = at.replace('WindowEvent::HoveredFile(_) => "HoveredFile",',
+                'WindowEvent::DragEntered { .. } => "HoveredFile",')
+at = at.replace('WindowEvent::HoveredFileCancelled => "HoveredFileCancelled",',
+                'WindowEvent::DragLeft { .. } => "HoveredFileCancelled",')
+OLD_WH = ('            WindowEvent::DroppedFile(path) => {\n'
+          '                window_handle.dropped_file(path);\n'
+          '            }\n'
+          '            WindowEvent::HoveredFile(_) => {}\n'
+          '            WindowEvent::HoveredFileCancelled => {}')
+NEW_WH = ('            WindowEvent::DragDropped { paths, .. } => {\n'
+          '                for path in paths {\n'
+          '                    window_handle.dropped_file(path);\n'
+          '                }\n'
+          '            }\n'
+          '            WindowEvent::DragEntered { .. } => {}\n'
+          '            WindowEvent::DragLeft { .. } => {}')
+assert OLD_WH in at, 'app_handle.rs DroppedFile dispatch arm not found'
+at = at.replace(OLD_WH, NEW_WH)
+open(ah, 'w').write(at)
+
+wh2 = 'floem/src/window_handle.rs'
+wt2 = open(wh2).read()
+OLD_IME = ('            Ime::Disabled => {\n'
+           '                self.event(Event::ImeDisabled);\n'
+           '            }\n'
+           '        }')
+NEW_IME = ('            Ime::Disabled => {\n'
+           '                self.event(Event::ImeDisabled);\n'
+           '            }\n'
+           '            Ime::DeleteSurrounding { .. } => {}\n'
+           '        }')
+assert OLD_IME in wt2, 'window_handle.rs ime match not found'
+wt2 = wt2.replace(OLD_IME, NEW_IME)
+open(wh2, 'w').write(wt2)
+
+pr = 'floem/src/pointer.rs'
+pt = open(pr).read()
+pt = pt.replace('ButtonSource::Unknown(n) => PointerButton::Unknown(n),',
+                'ButtonSource::TabletTool { .. } => PointerButton::Unknown(0),\n'
+                '            ButtonSource::Unknown(n) => PointerButton::Unknown(n),')
+open(pr, 'w').write(pt)
 
 # ---------------------------------------------------------------------------
 # wasi-experimental-http-wasmtime (vendored, wasmtime-14 era): pin wasmtime to
@@ -134,4 +214,4 @@ fs = fs.replace(
     '    fn exiting(&mut self, _event_loop: &dyn ActiveEventLoop) {',
     '    fn destroy_surfaces(&mut self, _event_loop: &dyn ActiveEventLoop) {')
 open(fa, 'w').write(fs)
-print('=== patched (wasi-14 + func_wrap + trash + exiting + CursorIcon/Fullscreen + Space) ===')
+print('=== patched (round1+2: exiting/CursorIcon/Fullscreen/Icon/Space/Meta/Super/WindowEvent/Ime/ButtonSource) ===')
