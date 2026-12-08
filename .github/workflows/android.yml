@@ -1,6 +1,7 @@
 name: Lapce Android Build
 
 on:
+  push:
   workflow_dispatch:
 
 jobs:
