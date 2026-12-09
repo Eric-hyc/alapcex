@@ -36,8 +36,10 @@ jobs:
         with:
           workspaces: "lapce-android -> target"
 
-      - name: Repoint lapce floem deps
-        run: python3 scripts/patch_lapce.py
+      - name: Apply Android patches
+        run: |
+          python3 scripts/patch_lapce.py
+          python3 scripts/patch_lapce_app.py
 
       - name: Build Lapce Android .so (log to file)
         working-directory: ./lapce-android
