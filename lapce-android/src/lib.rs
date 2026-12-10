@@ -1,22 +1,18 @@
 //! Lapce Android Entry Point
-//! This crate acts as the cdylib glue between Android NativeActivity and Lapce.
+//! cdylib glue between Android NativeActivity and the real Lapce UI.
+//!
+//! Android's NativeActivity calls `android_main`; we hand the `AndroidApp`
+//! to floem (winit android backend) and then start Lapce's own main loop.
+//! Lapce's proxy runs in-process here (`LapceWorkspaceType::Local` uses a
+//! thread-based Dispatcher, no separate binary), which is what makes this
+//! work on Android.
 
 #[cfg(target_os = "android")]
 use floem::android::AndroidApp;
-#[cfg(target_os = "android")]
-use floem::prelude::*;
-
-#[cfg(target_os = "android")]
-fn lapce_android_view() -> impl IntoView {
-    // Temporarily render a placeholder to verify Lapce-linked-Floem works
-    label(|| "Lapce Android Loading...".to_string())
-        .style(|s| s.size_full().items_center().justify_center().font_size(32.0))
-}
 
 #[cfg(target_os = "android")]
 #[no_mangle]
 fn android_main(app: AndroidApp) {
     floem::android::set_android_app(app);
-    // TODO: wire up the real lapce main loop here.
-    floem::launch(lapce_android_view);
+    lapce_app::app::launch();
 }
