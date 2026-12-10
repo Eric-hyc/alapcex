@@ -21,6 +21,22 @@ for f, old, new in (
     open(f, 'w').write(t.replace(old, new))
 
 # ---------------------------------------------------------------------------
+# lapce-app app.rs launch(): on Android, never respawn ourselves ("--wait"
+# detach-from-terminal hack). NativeActivity already gives us a process.
+fa = 'lapce/lapce-app/src/app.rs'
+t = open(fa).read()
+OLD_LAUNCH = ('    // small hack to unblock terminal if launched from it\n'
+              '    // launch it as a separate process that waits\n'
+              '    if !cli.wait {')
+NEW_LAUNCH = ('    // small hack to unblock terminal if launched from it\n'
+              '    // launch it as a separate process that waits\n'
+              '    // (Android: never respawn; NativeActivity runs android_main directly)\n'
+              '    if !cli.wait && !cfg!(target_os = "android") {')
+assert OLD_LAUNCH in t, 'app.rs respawn block not found'
+t = t.replace(OLD_LAUNCH, NEW_LAUNCH)
+open(fa, 'w').write(t)
+
+# ---------------------------------------------------------------------------
 # lapce-app keymap.rs: keyboard_types 0.8.0 renamed SuperLeft/SuperRight -> MetaLeft/MetaRight
 # and removed bare Meta and NamedKey::Space.
 km = 'lapce/lapce-app/src/keypress/keymap.rs'
@@ -89,4 +105,4 @@ if 'self-update is not supported on Android' not in t:
           '    Err(anyhow!("self-update is not supported on Android"))\n'
           '}\n')
 open(up, 'w').write(t)
-print('=== patched lapce-app (keyboard_types renames, file_action, self-update stub) ===')
+print('=== patched lapce-app (keyboard renames, file_action, no-respawn, update stub) ===')
