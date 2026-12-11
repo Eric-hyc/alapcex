@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Android adaptation for lapce-app + floem action exports.
+"""Android adaptation for lapce-app + floem action exports + lapce-core Directory.
 
 Runs after patch_lapce.py. All edits are string replacements on vendored
 sources so the desktop behaviour is unchanged.
@@ -35,6 +35,49 @@ NEW_LAUNCH = ('    // small hack to unblock terminal if launched from it\n'
 assert OLD_LAUNCH in t, 'app.rs respawn block not found'
 t = t.replace(OLD_LAUNCH, NEW_LAUNCH)
 open(fa, 'w').write(t)
+
+# ---------------------------------------------------------------------------
+# lapce-core Directory: the `directories` crate has no Android backend
+# (BaseDirs/ProjectDirs return None), so LapceDb::new() aborted with
+# "can't get config directory". On Android, root everything under LAPCE_HOME,
+# which android_main sets to the app's internal data dir.
+dc = 'lapce/lapce-core/src/directory.rs'
+t = open(dc).read()
+OLD_DIR = ('    pub fn home_dir() -> Option<PathBuf> {\n'
+           '        BaseDirs::new().map(|d| PathBuf::from(d.home_dir()))\n'
+           '    }\n'
+           '\n'
+           '    #[cfg(not(feature = "portable"))]\n'
+           '    fn project_dirs() -> Option<ProjectDirs> {\n'
+           '        ProjectDirs::from("dev", "lapce", NAME)\n'
+           '    }')
+NEW_DIR = ('    #[cfg(not(target_os = "android"))]\n'
+           '    pub fn home_dir() -> Option<PathBuf> {\n'
+           '        BaseDirs::new().map(|d| PathBuf::from(d.home_dir()))\n'
+           '    }\n'
+           '\n'
+           '    /// Android: the `directories` crate has no Android backend.\n'
+           '    /// android_main puts the app data dir in LAPCE_HOME before\n'
+           '    /// calling lapce_app::app::launch().\n'
+           '    #[cfg(target_os = "android")]\n'
+           '    pub fn home_dir() -> Option<PathBuf> {\n'
+           '        std::env::var("LAPCE_HOME").ok().map(PathBuf::from)\n'
+           '    }\n'
+           '\n'
+           '    #[cfg(all(not(target_os = "android"), not(feature = "portable")))]\n'
+           '    fn project_dirs() -> Option<ProjectDirs> {\n'
+           '        ProjectDirs::from("dev", "lapce", NAME)\n'
+           '    }\n'
+           '\n'
+           '    /// Android: project dirs under the app data dir (LAPCE_HOME).\n'
+           '    #[cfg(target_os = "android")]\n'
+           '    fn project_dirs() -> Option<ProjectDirs> {\n'
+           '        let base = std::env::var("LAPCE_HOME").ok()?;\n'
+           '        Some(ProjectDirs::from_path(PathBuf::from(base).join(NAME)))\n'
+           '    }')
+assert OLD_DIR in t, 'directory.rs home_dir/project_dirs not found'
+t = t.replace(OLD_DIR, NEW_DIR)
+open(dc, 'w').write(t)
 
 # ---------------------------------------------------------------------------
 # lapce-app keymap.rs: keyboard_types 0.8.0 renamed SuperLeft/SuperRight -> MetaLeft/MetaRight
@@ -105,4 +148,4 @@ if 'self-update is not supported on Android' not in t:
           '    Err(anyhow!("self-update is not supported on Android"))\n'
           '}\n')
 open(up, 'w').write(t)
-print('=== patched lapce-app (keyboard renames, file_action, no-respawn, update stub) ===')
+print('=== patched lapce-app/core (keyboard, file_action, no-respawn, Directory LAPCE_HOME, update stub) ===')
