@@ -41,6 +41,8 @@ open(fa, 'w').write(t)
 # (BaseDirs/ProjectDirs return None), so LapceDb::new() aborted with
 # "can't get config directory". On Android, root everything under LAPCE_HOME,
 # which android_main sets to the app's internal data dir.
+# NOTE: in the resolved `directories` version, ProjectDirs::from_path returns
+# Option<ProjectDirs> already.
 dc = 'lapce/lapce-core/src/directory.rs'
 t = open(dc).read()
 OLD_DIR = ('    pub fn home_dir() -> Option<PathBuf> {\n'
@@ -73,7 +75,7 @@ NEW_DIR = ('    #[cfg(not(target_os = "android"))]\n'
            '    #[cfg(target_os = "android")]\n'
            '    fn project_dirs() -> Option<ProjectDirs> {\n'
            '        let base = std::env::var("LAPCE_HOME").ok()?;\n'
-           '        Some(ProjectDirs::from_path(PathBuf::from(base).join(NAME)))\n'
+           '        ProjectDirs::from_path(PathBuf::from(base).join(NAME))\n'
            '    }')
 assert OLD_DIR in t, 'directory.rs home_dir/project_dirs not found'
 t = t.replace(OLD_DIR, NEW_DIR)
