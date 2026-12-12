@@ -15,7 +15,7 @@ jobs:
       - name: Set up Rust toolchain
         uses: dtolnay/rust-toolchain@stable
         with:
-          targets: aarch64-linux-android
+          targets: aarch64-linux-android, x86_64-linux-android
 
       - name: Set up Android SDK + NDK
         uses: android-actions/setup-android@v4
@@ -45,7 +45,7 @@ jobs:
         working-directory: ./lapce-android
         run: |
           set -o pipefail
-          cargo ndk -t arm64-v8a build --release 2>&1 | tee /tmp/build.log
+          cargo ndk -t arm64-v8a -t x86_64 build --release 2>&1 | tee /tmp/build.log
 
       - name: Summarize build errors
         if: always()
@@ -66,21 +66,21 @@ jobs:
           name: build-log
           path: /tmp/build.log
 
-      - name: Verify the .so
+      - name: Verify the arm64 .so
         if: success()
         run: |
           set -euo pipefail
-          found="$(find lapce-android/target -name 'liblapce_android.so' -type f | head -n 1)"
-          [ -n "$found" ] || { echo "::error::liblapce_android.so not produced"; exit 1; }
+          found="$(find lapce-android/target -name 'liblapce_android.so' -type f | grep aarch64 | head -n 1)"
+          [ -n "$found" ] || { echo "::error::liblapce_android.so (arm64) not produced"; exit 1; }
           file "$found"
           readelf -h "$found" | grep -E 'Class|Machine'
 
-      - name: Upload .so artifact
+      - name: Upload arm64 .so artifact
         if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: lapce-android-so
-          path: lapce-android/target/*/release/liblapce_android.so
+          name: lapce-android-so-arm64
+          path: lapce-android/target/aarch64-linux-android/release/liblapce_android.so
           if-no-files-found: error
 
       - name: Install Gradle
@@ -91,12 +91,14 @@ jobs:
           sudo unzip -q -o /tmp/gradle.zip -d /opt
           echo /opt/gradle-8.9/bin >> "$GITHUB_PATH"
 
-      - name: Assemble APK
+      - name: Assemble APK (arm64 + x86_64)
         if: success()
         run: |
           set -euo pipefail
           mkdir -p android-shell/app/src/main/jniLibs/arm64-v8a
-          cp lapce-android/target/*/release/liblapce_android.so android-shell/app/src/main/jniLibs/arm64-v8a/
+          mkdir -p android-shell/app/src/main/jniLibs/x86_64
+          cp lapce-android/target/aarch64-linux-android/release/liblapce_android.so android-shell/app/src/main/jniLibs/arm64-v8a/
+          cp lapce-android/target/x86_64-linux-android/release/liblapce_android.so android-shell/app/src/main/jniLibs/x86_64/
           sed -i 's/floem_android_demo/lapce_android/g' android-shell/app/src/main/AndroidManifest.xml
           gradle -p android-shell assembleDebug --no-daemon --stacktrace
 
@@ -107,3 +109,34 @@ jobs:
           name: lapce-android-apk
           path: android-shell/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+
+      # ---------------------------------------------------------------
+      # Headless x86_64 emulator: install the APK, launch Lapce, capture a
+      # screenshot and logcat. This gives us a UI smoke test in CI without
+      # needing a physical device (arm64 still works on real phones).
+      # ---------------------------------------------------------------
+      - name: Run app on Android emulator
+        if: success()
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 33
+          target: google_apis
+          arch: x86_64
+          profile: pixel_5
+          disable-animations: true
+          script: |
+            adb install -r android-shell/app/build/outputs/apk/debug/app-debug.apk
+            adb shell am start -n dev.hyc.floemshell/android.app.NativeActivity
+            sleep 25
+            adb exec-out screencap -p > /tmp/screen.png
+            adb logcat -d > /tmp/logcat.txt
+
+      - name: Upload emulator screenshot + logcat
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: emulator-screen-and-log
+          path: |
+            /tmp/screen.png
+            /tmp/logcat.txt
+          if-no-files-found: warn
