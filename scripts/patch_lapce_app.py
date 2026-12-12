@@ -82,6 +82,22 @@ t = t.replace(OLD_DIR, NEW_DIR)
 open(dc, 'w').write(t)
 
 # ---------------------------------------------------------------------------
+# floem-winit android backend: winit-core's DEFAULT `set_ime_allowed` builds an
+# ImeEnableRequest whose caps say "without_hint_and_purpose" but whose data
+# carries hint_and_purpose, so ImeEnableRequest::new(...) always fails and
+# `.unwrap()` panics during window creation (WindowHandle::process_update ->
+# set_ime_allowed). The android backend never overrode it. Provide a no-op
+# (IME handled by our future custom keyboard).
+wa = 'winit/winit-android/src/event_loop.rs'
+t = open(wa).read()
+OLD_IME = '    fn set_ime_cursor_area(&self, _position: Position, _size: Size) {}'
+NEW_IME = ('    fn set_ime_cursor_area(&self, _position: Position, _size: Size) {}\n'
+           '    fn set_ime_allowed(&self, _allowed: bool) {}')
+assert OLD_IME in t, 'winit-android set_ime_cursor_area not found'
+t = t.replace(OLD_IME, NEW_IME)
+open(wa, 'w').write(t)
+
+# ---------------------------------------------------------------------------
 # lapce-app keymap.rs: keyboard_types 0.8.0 renamed SuperLeft/SuperRight -> MetaLeft/MetaRight
 # and removed bare Meta and NamedKey::Space.
 km = 'lapce/lapce-app/src/keypress/keymap.rs'
@@ -150,4 +166,4 @@ if 'self-update is not supported on Android' not in t:
           '    Err(anyhow!("self-update is not supported on Android"))\n'
           '}\n')
 open(up, 'w').write(t)
-print('=== patched lapce-app/core (keyboard, file_action, no-respawn, Directory LAPCE_HOME, update stub) ===')
+print('=== patched lapce-app/core (keyboard, file_action, no-respawn, Directory, IME no-op, update stub) ===')
