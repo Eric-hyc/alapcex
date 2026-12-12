@@ -111,19 +111,25 @@ jobs:
           if-no-files-found: error
 
       # ---------------------------------------------------------------
-      # Headless x86_64 emulator: install the APK, launch Lapce, capture a
-      # screenshot and logcat. This gives us a UI smoke test in CI without
-      # needing a physical device (arm64 still works on real phones).
+      # Headless x86_64 emulator smoke test. Use the lightweight AOSP image
+      # (target: default, api 30) - google_apis/api-33 boots too slowly on CI.
       # ---------------------------------------------------------------
+      - name: Check KVM
+        if: success()
+        run: |
+          ls -l /dev/kvm || echo "::warning::/dev/kvm missing - emulator will be very slow"
+
       - name: Run app on Android emulator
         if: success()
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 33
-          target: google_apis
+          api-level: 30
+          target: default
           arch: x86_64
           profile: pixel_5
+          cores: 4
           disable-animations: true
+          emulator-options: -no-snapshot -no-audio -no-boot-anim -no-window -gpu swiftshader_indirect
           script: |
             adb install -r android-shell/app/build/outputs/apk/debug/app-debug.apk
             adb shell am start -n dev.hyc.floemshell/android.app.NativeActivity
