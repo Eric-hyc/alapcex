@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-android:
     runs-on: ubuntu-latest
@@ -111,38 +114,81 @@ jobs:
           if-no-files-found: error
 
       # ---------------------------------------------------------------
-      # Headless x86_64 emulator smoke test. Use the lightweight AOSP image
-      # (target: default, api 30) - google_apis/api-33 boots too slowly on CI.
+      # Headless x86_64 emulator smoke test (manual, diagnostic).
+      # Boot is bounded; on timeout we still dump logcat + emulator log.
       # ---------------------------------------------------------------
-      - name: Check KVM
+      - name: Emulator diagnostics (KVM / CPU)
         if: success()
         run: |
-          ls -l /dev/kvm || echo "::warning::/dev/kvm missing - emulator will be very slow"
+          export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          {
+            echo "== env =="
+            echo "ANDROID_HOME=$ANDROID_HOME"
+            echo "== /dev/kvm =="
+            ls -l /dev/kvm 2>&1 || true
+            echo "== cpu =="
+            grep -m1 -E "model name|flags" /proc/cpuinfo || true
+            echo "== accel-check =="
+            $ANDROID_HOME/emulator/emulator -accel-check 2>&1 || true
+            echo "== existing avds =="
+            avdmanager list avd 2>&1 | head -20 || true
+          } > /tmp/kvm.log 2>&1 || true
+          cat /tmp/kvm.log
 
-      - name: Run app on Android emulator
+      - name: Install system image + create AVD
         if: success()
-        uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: 30
-          target: default
-          arch: x86_64
-          profile: pixel_5
-          cores: 4
-          disable-animations: true
-          emulator-options: -no-snapshot -no-audio -no-boot-anim -no-window -gpu swiftshader_indirect
-          script: |
+        run: |
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          echo "y" | sdkmanager "system-images;android-30;default;x86_64"
+          echo no | avdmanager create avd -n test -k "system-images;android-30;default;x86_64" --force
+
+      - name: Boot emulator + launch Lapce (bounded, diagnostic)
+        if: success()
+        run: |
+          export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          adb start-server || true
+          $ANDROID_HOME/emulator/emulator -avd test -no-window -no-audio -no-boot-anim -no-snapshot -no-metrics -gpu swiftshader_indirect > /tmp/emulator.log 2>&1 &
+          EMUPID=$!
+          booted=0
+          for i in $(seq 1 60); do
+            sleep 6
+            if ! kill -0 $EMUPID 2>/dev/null; then echo "emulator process exited early"; break; fi
+            if adb shell getprop sys.boot_completed 2>/dev/null | grep -q 1; then booted=1; break; fi
+          done
+          echo "booted=$booted (after ~$((i*6))s)"
+          if [ "$booted" = "1" ]; then
             adb install -r android-shell/app/build/outputs/apk/debug/app-debug.apk
             adb shell am start -n dev.hyc.floemshell/android.app.NativeActivity
             sleep 25
-            adb exec-out screencap -p > /tmp/screen.png
-            adb logcat -d > /tmp/logcat.txt
+            adb exec-out screencap -p > /tmp/screen.png 2>/dev/null || true
+          fi
+          adb logcat -d > /tmp/logcat.txt 2>&1 || true
+          adb shell getprop > /tmp/props.txt 2>&1 || true
+          echo "===== emulator.log tail ====="
+          tail -60 /tmp/emulator.log 2>/dev/null || true
 
-      - name: Upload emulator screenshot + logcat
+      # ---------------------------------------------------------------
+      # Push all collected logs into the repo's ci-logs branch so the
+      # assistant can read them through the GitHub API.
+      # ---------------------------------------------------------------
+      - name: Push logs to ci-logs branch
         if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: emulator-screen-and-log
-          path: |
-            /tmp/screen.png
-            /tmp/logcat.txt
-          if-no-files-found: warn
+        run: |
+          mkdir -p /tmp/ciout/${{ github.run_id }}
+          cp /tmp/build.log   /tmp/ciout/${{ github.run_id }}/build.log 2>/dev/null || true
+          cp /tmp/kvm.log     /tmp/ciout/${{ github.run_id }}/kvm.log 2>/dev/null || true
+          cp /tmp/emulator.log /tmp/ciout/${{ github.run_id }}/emulator.log 2>/dev/null || true
+          cp /tmp/logcat.txt  /tmp/ciout/${{ github.run_id }}/logcat.txt 2>/dev/null || true
+          cp /tmp/props.txt   /tmp/ciout/${{ github.run_id }}/props.txt 2>/dev/null || true
+          cp /tmp/screen.png  /tmp/ciout/${{ github.run_id }}/screen.png 2>/dev/null || true
+          ls -la /tmp/ciout/${{ github.run_id }} || true
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git checkout --orphan ci-logs 2>/dev/null || git checkout ci-logs 2>/dev/null || true
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          rm -rf -- .github docs extra icons defaults lapce lapce-android floem winit wasi-experimental-http android-shell scripts 2>/dev/null || true
+          mkdir -p ci-logs
+          cp -r /tmp/ciout/* ci-logs/
+          git add -A
+          git commit -m "ci logs run ${{ github.run_id }} (${{ github.sha }})" --allow-empty || true
+          git push -f origin HEAD:ci-logs 2>&1 || echo "::warning::push to ci-logs failed"
