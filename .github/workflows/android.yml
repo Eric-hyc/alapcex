@@ -115,9 +115,8 @@ jobs:
 
       # ---------------------------------------------------------------
       # Consolidated emulator smoke test in ONE shell so env state is
-      # consistent: install emulator + image, create AVD, boot (bounded),
-      # install APK, launch Lapce, screenshot + logcat. All logs dumped to
-      # /tmp and pushed to ci-logs by the next step.
+      # consistent: grant KVM, install emulator + image, create AVD, boot
+      # (bounded), install APK, launch Lapce, screenshot + logcat.
       # ---------------------------------------------------------------
       - name: Emulator smoke test (install, boot, launch)
         if: success()
@@ -128,12 +127,14 @@ jobs:
           export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
           export ANDROID_AVD_HOME="$HOME/.android/avd"
 
+          # GH runners often do not put the runner user in the kvm group,
+          # so /dev/kvm is present but not usable -> grant world rw.
+          sudo chmod 666 /dev/kvm 2>/dev/null || true
+
           {
             echo "ANDROID_HOME=$ANDROID_HOME"
             echo "== /dev/kvm =="
             ls -l /dev/kvm 2>&1 || true
-            echo "== emulator binary =="
-            ls -la "$ANDROID_HOME/emulator/emulator" 2>&1 || true
             echo "== accel-check =="
             timeout 60 "$ANDROID_HOME/emulator/emulator" -accel-check 2>&1 || true
           } > /tmp/kvm.log 2>&1 || true
