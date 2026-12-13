@@ -114,42 +114,46 @@ jobs:
           if-no-files-found: error
 
       # ---------------------------------------------------------------
-      # Headless x86_64 emulator smoke test (manual, diagnostic, hardened).
-      # Polls adb devices (NOT kill -0: the emulator wrapper may fork and
-      # the parent exit). All adb calls are timeout-bounded so this step
-      # can never hang the job.
+      # Consolidated emulator smoke test in ONE shell so env state is
+      # consistent: install emulator + image, create AVD, boot (bounded),
+      # install APK, launch Lapce, screenshot + logcat. All logs dumped to
+      # /tmp and pushed to ci-logs by the next step.
       # ---------------------------------------------------------------
-      - name: Emulator diagnostics (KVM / CPU)
+      - name: Emulator smoke test (install, boot, launch)
         if: success()
+        timeout-minutes: 20
         run: |
+          set -u
+          export ANDROID_HOME=/usr/local/lib/android/sdk
           export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+
           {
             echo "ANDROID_HOME=$ANDROID_HOME"
             echo "== /dev/kvm =="
             ls -l /dev/kvm 2>&1 || true
-            echo "== cpu =="
-            grep -m1 -E "model name|flags" /proc/cpuinfo || true
+            echo "== emulator binary =="
+            ls -la "$ANDROID_HOME/emulator/emulator" 2>&1 || true
             echo "== accel-check =="
-            $ANDROID_HOME/emulator/emulator -accel-check 2>&1 || true
+            timeout 60 "$ANDROID_HOME/emulator/emulator" -accel-check 2>&1 || true
           } > /tmp/kvm.log 2>&1 || true
           cat /tmp/kvm.log
 
-      - name: Install system image + create AVD
-        if: success()
-        run: |
-          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
-          timeout 420 bash -c 'echo "y" | sdkmanager "system-images;android-30;default;x86_64"'
-          timeout 60 bash -c 'echo no | avdmanager create avd -n test -k "system-images;android-30;default;x86_64" --force'
+          # install emulator + system image (licenses via `yes`)
+          yes | timeout 600 sdkmanager "emulator" "system-images;android-30;default;x86_64" > /tmp/sdk.log 2>&1 || true
+          tail -20 /tmp/sdk.log || true
 
-      - name: Boot emulator + launch Lapce
-        if: success()
-        timeout-minutes: 10
-        run: |
-          export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          mkdir -p "$ANDROID_AVD_HOME"
+          echo no | timeout 120 avdmanager create avd -n test -k "system-images;android-30;default;x86_64" --force >> /tmp/avd.log 2>&1 || true
+          echo "== avd list ==" >> /tmp/avd.log
+          timeout 60 avdmanager list avd >> /tmp/avd.log 2>&1 || true
+          ls -la "$ANDROID_AVD_HOME" >> /tmp/avd.log 2>&1 || true
+          cat /tmp/avd.log || true
+
           timeout 30 adb start-server || true
-          $ANDROID_HOME/emulator/emulator -avd test -no-window -no-audio -no-boot-anim -no-snapshot -no-metrics -gpu swiftshader_indirect > /tmp/emulator.log 2>&1 &
+          "$ANDROID_HOME/emulator/emulator" -avd test -no-window -no-audio -no-boot-anim -no-snapshot -no-metrics -gpu swiftshader_indirect > /tmp/emulator.log 2>&1 &
           booted=0
-          for i in $(seq 1 90); do
+          for i in $(seq 1 80); do
             sleep 6
             if timeout 15 adb devices 2>/dev/null | grep -q "emulator-5554"; then
               if timeout 15 adb -s emulator-5554 shell getprop sys.boot_completed 2>/dev/null | grep -q 1; then
@@ -167,9 +171,9 @@ jobs:
           timeout 30 adb logcat -d > /tmp/logcat.txt 2>&1 || true
           timeout 30 adb shell getprop > /tmp/props.txt 2>&1 || true
           echo "===== emulator.log tail ====="
-          tail -60 /tmp/emulator.log 2>/dev/null || true
-          echo "===== logcat.txt head ====="
-          head -80 /tmp/logcat.txt 2>/dev/null || true
+          tail -80 /tmp/emulator.log 2>/dev/null || true
+          echo "===== logcat head ====="
+          head -100 /tmp/logcat.txt 2>/dev/null || true
 
       # ---------------------------------------------------------------
       # Push all collected logs into the repo's ci-logs branch so the
@@ -182,6 +186,8 @@ jobs:
           mkdir -p /tmp/ciout/${{ github.run_id }}
           cp /tmp/build.log   /tmp/ciout/${{ github.run_id }}/build.log 2>/dev/null || true
           cp /tmp/kvm.log     /tmp/ciout/${{ github.run_id }}/kvm.log 2>/dev/null || true
+          cp /tmp/sdk.log     /tmp/ciout/${{ github.run_id }}/sdk.log 2>/dev/null || true
+          cp /tmp/avd.log     /tmp/ciout/${{ github.run_id }}/avd.log 2>/dev/null || true
           cp /tmp/emulator.log /tmp/ciout/${{ github.run_id }}/emulator.log 2>/dev/null || true
           cp /tmp/logcat.txt  /tmp/ciout/${{ github.run_id }}/logcat.txt 2>/dev/null || true
           cp /tmp/props.txt   /tmp/ciout/${{ github.run_id }}/props.txt 2>/dev/null || true
