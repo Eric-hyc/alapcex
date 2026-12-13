@@ -170,11 +170,13 @@ jobs:
             timeout 30 adb exec-out screencap -p > /tmp/screen.png 2>/dev/null || true
           fi
           timeout 30 adb logcat -d > /tmp/logcat.txt 2>&1 || true
+          # filtered app log for MCP (small enough to read via API)
+          grep -E "RustStdoutStderr|lapce_app|floemshell|NativeActivity|AndroidRuntime|FATAL|SIGSEGV|rust_panic|wgpu|PANIC" /tmp/logcat.txt > /tmp/logcat_app.txt 2>/dev/null || true
           timeout 30 adb shell getprop > /tmp/props.txt 2>&1 || true
+          echo "===== logcat_app.txt ====="
+          head -150 /tmp/logcat_app.txt 2>/dev/null || true
           echo "===== emulator.log tail ====="
-          tail -80 /tmp/emulator.log 2>/dev/null || true
-          echo "===== logcat head ====="
-          head -100 /tmp/logcat.txt 2>/dev/null || true
+          tail -30 /tmp/emulator.log 2>/dev/null || true
 
       # ---------------------------------------------------------------
       # Push all collected logs into the repo's ci-logs branch so the
@@ -185,14 +187,15 @@ jobs:
         timeout-minutes: 5
         run: |
           mkdir -p /tmp/ciout/${{ github.run_id }}
-          cp /tmp/build.log   /tmp/ciout/${{ github.run_id }}/build.log 2>/dev/null || true
-          cp /tmp/kvm.log     /tmp/ciout/${{ github.run_id }}/kvm.log 2>/dev/null || true
-          cp /tmp/sdk.log     /tmp/ciout/${{ github.run_id }}/sdk.log 2>/dev/null || true
-          cp /tmp/avd.log     /tmp/ciout/${{ github.run_id }}/avd.log 2>/dev/null || true
-          cp /tmp/emulator.log /tmp/ciout/${{ github.run_id }}/emulator.log 2>/dev/null || true
-          cp /tmp/logcat.txt  /tmp/ciout/${{ github.run_id }}/logcat.txt 2>/dev/null || true
-          cp /tmp/props.txt   /tmp/ciout/${{ github.run_id }}/props.txt 2>/dev/null || true
-          cp /tmp/screen.png  /tmp/ciout/${{ github.run_id }}/screen.png 2>/dev/null || true
+          cp /tmp/build.log      /tmp/ciout/${{ github.run_id }}/build.log 2>/dev/null || true
+          cp /tmp/kvm.log        /tmp/ciout/${{ github.run_id }}/kvm.log 2>/dev/null || true
+          cp /tmp/sdk.log        /tmp/ciout/${{ github.run_id }}/sdk.log 2>/dev/null || true
+          cp /tmp/avd.log        /tmp/ciout/${{ github.run_id }}/avd.log 2>/dev/null || true
+          cp /tmp/emulator.log   /tmp/ciout/${{ github.run_id }}/emulator.log 2>/dev/null || true
+          cp /tmp/logcat.txt     /tmp/ciout/${{ github.run_id }}/logcat.txt 2>/dev/null || true
+          cp /tmp/logcat_app.txt /tmp/ciout/${{ github.run_id }}/logcat_app.txt 2>/dev/null || true
+          cp /tmp/props.txt      /tmp/ciout/${{ github.run_id }}/props.txt 2>/dev/null || true
+          cp /tmp/screen.png     /tmp/ciout/${{ github.run_id }}/screen.png 2>/dev/null || true
           ls -la /tmp/ciout/${{ github.run_id }} || true
           git config user.name "github-actions"
           git config user.email "actions@github.com"
