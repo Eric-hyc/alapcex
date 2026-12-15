@@ -114,11 +114,10 @@ jobs:
           if-no-files-found: error
 
       # ---------------------------------------------------------------
-      # Consolidated emulator smoke test in ONE shell so env state is
-      # consistent: grant KVM, install emulator + image, create AVD, boot
-      # (bounded), install APK, launch Lapce, screenshot + logcat.
+      # Emulator smoke test, LOG-ONLY: boot, install, launch, then
+      # collect pid-filtered logcat + crash buffer. No screenshot/props.
       # ---------------------------------------------------------------
-      - name: Emulator smoke test (install, boot, launch)
+      - name: Emulator smoke test (install, boot, launch, logs)
         if: success()
         timeout-minutes: 20
         run: |
@@ -127,8 +126,6 @@ jobs:
           export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
           export ANDROID_AVD_HOME="$HOME/.android/avd"
 
-          # GH runners often do not put the runner user in the kvm group,
-          # so /dev/kvm is present but not usable -> grant world rw.
           sudo chmod 666 /dev/kvm 2>/dev/null || true
 
           {
@@ -140,7 +137,6 @@ jobs:
           } > /tmp/kvm.log 2>&1 || true
           cat /tmp/kvm.log
 
-          # install emulator + system image (licenses via `yes`)
           yes | timeout 600 sdkmanager "emulator" "system-images;android-30;default;x86_64" > /tmp/sdk.log 2>&1 || true
           tail -20 /tmp/sdk.log || true
 
@@ -148,7 +144,6 @@ jobs:
           echo no | timeout 120 avdmanager create avd -n test -k "system-images;android-30;default;x86_64" --force >> /tmp/avd.log 2>&1 || true
           echo "== avd list ==" >> /tmp/avd.log
           timeout 60 avdmanager list avd >> /tmp/avd.log 2>&1 || true
-          ls -la "$ANDROID_AVD_HOME" >> /tmp/avd.log 2>&1 || true
           cat /tmp/avd.log || true
 
           timeout 30 adb start-server || true
@@ -163,23 +158,39 @@ jobs:
             fi
           done
           echo "booted=$booted (waited ~$((i*6))s)"
+          app_pid=""
           if [ "$booted" = "1" ]; then
             timeout 120 adb install -r android-shell/app/build/outputs/apk/debug/app-debug.apk || true
-            timeout 30 adb shell am start -n dev.hyc.floemshell/android.app.NativeActivity || true
-            sleep 25
-            timeout 30 adb exec-out screencap -p > /tmp/screen.png 2>/dev/null || true
+            timeout 30 adb shell am start -W -n dev.hyc.floemshell/android.app.NativeActivity > /tmp/launch.log 2>&1 || true
+            for i in $(seq 1 10); do
+              sleep 3
+              app_pid=$(timeout 10 adb shell pidof dev.hyc.floemshell 2>/dev/null | tr -d '\r' | awk '{print $1}')
+              [ -n "$app_pid" ] && break
+            done
+            echo "app_pid=$app_pid"
+            for i in $(seq 1 10); do
+              sleep 5
+              alive=$(timeout 10 adb shell pidof dev.hyc.floemshell 2>/dev/null | tr -d '\r')
+              echo "t+$((i*5))s pidof=[$alive]"
+            done
+            timeout 20 adb shell ps -A 2>/dev/null | grep -i floemshell >> /tmp/launch.log || true
           fi
-          timeout 30 adb logcat -d > /tmp/logcat.txt 2>&1 || true
-          # filtered app log for MCP (small enough to read via API)
-          grep -E "RustStdoutStderr|lapce_app|floemshell|NativeActivity|AndroidRuntime|FATAL|SIGSEGV|rust_panic|wgpu|PANIC" /tmp/logcat.txt > /tmp/logcat_app.txt 2>/dev/null || true
-          timeout 30 adb shell getprop > /tmp/props.txt 2>&1 || true
+          timeout 60 adb logcat -d -b main,crash,system > /tmp/logcat.txt 2>&1 || true
+          if [ -n "$app_pid" ]; then
+            timeout 60 adb logcat -d -b main,crash --pid="$app_pid" > /tmp/logcat_pid.txt 2>&1 || true
+          fi
+          grep -E "RustStdoutStderr|lapce|floemshell|NativeActivity|AndroidRuntime|FATAL|SIGSEGV|rust_panic|wgpu|PANIC|libc|DEBUG|tombstone" /tmp/logcat.txt > /tmp/logcat_app.txt 2>/dev/null || true
+          echo "===== launch.log ====="
+          cat /tmp/launch.log 2>/dev/null || true
           echo "===== logcat_app.txt ====="
-          head -150 /tmp/logcat_app.txt 2>/dev/null || true
+          head -200 /tmp/logcat_app.txt 2>/dev/null || true
+          echo "===== logcat_pid.txt ====="
+          head -200 /tmp/logcat_pid.txt 2>/dev/null || true
           echo "===== emulator.log tail ====="
           tail -30 /tmp/emulator.log 2>/dev/null || true
 
       # ---------------------------------------------------------------
-      # Push all collected logs into the repo's ci-logs branch so the
+      # Push collected logs into the repo's ci-logs branch so the
       # assistant can read them through the GitHub API.
       # ---------------------------------------------------------------
       - name: Push logs to ci-logs branch
@@ -187,15 +198,15 @@ jobs:
         timeout-minutes: 5
         run: |
           mkdir -p /tmp/ciout/${{ github.run_id }}
-          cp /tmp/build.log      /tmp/ciout/${{ github.run_id }}/build.log 2>/dev/null || true
-          cp /tmp/kvm.log        /tmp/ciout/${{ github.run_id }}/kvm.log 2>/dev/null || true
-          cp /tmp/sdk.log        /tmp/ciout/${{ github.run_id }}/sdk.log 2>/dev/null || true
-          cp /tmp/avd.log        /tmp/ciout/${{ github.run_id }}/avd.log 2>/dev/null || true
-          cp /tmp/emulator.log   /tmp/ciout/${{ github.run_id }}/emulator.log 2>/dev/null || true
-          cp /tmp/logcat.txt     /tmp/ciout/${{ github.run_id }}/logcat.txt 2>/dev/null || true
-          cp /tmp/logcat_app.txt /tmp/ciout/${{ github.run_id }}/logcat_app.txt 2>/dev/null || true
-          cp /tmp/props.txt      /tmp/ciout/${{ github.run_id }}/props.txt 2>/dev/null || true
-          cp /tmp/screen.png     /tmp/ciout/${{ github.run_id }}/screen.png 2>/dev/null || true
+          cp /tmp/build.log       /tmp/ciout/${{ github.run_id }}/build.log 2>/dev/null || true
+          cp /tmp/kvm.log         /tmp/ciout/${{ github.run_id }}/kvm.log 2>/dev/null || true
+          cp /tmp/sdk.log         /tmp/ciout/${{ github.run_id }}/sdk.log 2>/dev/null || true
+          cp /tmp/avd.log         /tmp/ciout/${{ github.run_id }}/avd.log 2>/dev/null || true
+          cp /tmp/emulator.log    /tmp/ciout/${{ github.run_id }}/emulator.log 2>/dev/null || true
+          cp /tmp/logcat.txt      /tmp/ciout/${{ github.run_id }}/logcat.txt 2>/dev/null || true
+          cp /tmp/logcat_app.txt  /tmp/ciout/${{ github.run_id }}/logcat_app.txt 2>/dev/null || true
+          cp /tmp/logcat_pid.txt  /tmp/ciout/${{ github.run_id }}/logcat_pid.txt 2>/dev/null || true
+          cp /tmp/launch.log      /tmp/ciout/${{ github.run_id }}/launch.log 2>/dev/null || true
           ls -la /tmp/ciout/${{ github.run_id }} || true
           git config user.name "github-actions"
           git config user.email "actions@github.com"
