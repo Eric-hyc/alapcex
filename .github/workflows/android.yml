@@ -104,6 +104,7 @@ jobs:
           cp lapce-android/target/x86_64-linux-android/release/liblapce_android.so android-shell/app/src/main/jniLibs/x86_64/
           sed -i 's/floem_android_demo/lapce_android/g' android-shell/app/src/main/AndroidManifest.xml
           gradle -p android-shell assembleDebug --no-daemon --stacktrace
+          unzip -l android-shell/app/build/outputs/apk/debug/app-debug.apk | grep -E "lib/|\.so" || true
 
       - name: Upload APK artifact
         if: success()
@@ -114,8 +115,8 @@ jobs:
           if-no-files-found: error
 
       # ---------------------------------------------------------------
-      # Emulator smoke test, LOG-ONLY: boot, install, launch, then
-      # collect pid-filtered logcat + crash buffer. No screenshot/props.
+      # Emulator smoke test, LOG-ONLY: boot, install (logged), launch,
+      # then collect pid-filtered logcat + crash buffer.
       # ---------------------------------------------------------------
       - name: Emulator smoke test (install, boot, launch, logs)
         if: success()
@@ -128,13 +129,7 @@ jobs:
 
           sudo chmod 666 /dev/kvm 2>/dev/null || true
 
-          {
-            echo "ANDROID_HOME=$ANDROID_HOME"
-            echo "== /dev/kvm =="
-            ls -l /dev/kvm 2>&1 || true
-            echo "== accel-check =="
-            timeout 60 "$ANDROID_HOME/emulator/emulator" -accel-check 2>&1 || true
-          } > /tmp/kvm.log 2>&1 || true
+          { echo "ANDROID_HOME=$ANDROID_HOME"; echo "== /dev/kvm =="; ls -l /dev/kvm 2>&1 || true; } > /tmp/kvm.log 2>&1 || true
           cat /tmp/kvm.log
 
           yes | timeout 600 sdkmanager "emulator" "system-images;android-30;default;x86_64" > /tmp/sdk.log 2>&1 || true
@@ -142,8 +137,6 @@ jobs:
 
           mkdir -p "$ANDROID_AVD_HOME"
           echo no | timeout 120 avdmanager create avd -n test -k "system-images;android-30;default;x86_64" --force >> /tmp/avd.log 2>&1 || true
-          echo "== avd list ==" >> /tmp/avd.log
-          timeout 60 avdmanager list avd >> /tmp/avd.log 2>&1 || true
           cat /tmp/avd.log || true
 
           timeout 30 adb start-server || true
@@ -160,8 +153,10 @@ jobs:
           echo "booted=$booted (waited ~$((i*6))s)"
           app_pid=""
           if [ "$booted" = "1" ]; then
-            timeout 120 adb install -r android-shell/app/build/outputs/apk/debug/app-debug.apk || true
-            timeout 30 adb shell am start -W -n dev.hyc.floemshell/android.app.NativeActivity > /tmp/launch.log 2>&1 || true
+            timeout 180 adb install -r android-shell/app/build/outputs/apk/debug/app-debug.apk > /tmp/launch.log 2>&1
+            echo "install_rc=$?" >> /tmp/launch.log
+            timeout 20 adb shell pm list packages 2>/dev/null | grep -i floemshell >> /tmp/launch.log || echo "package NOT installed" >> /tmp/launch.log
+            timeout 30 adb shell am start -W -n dev.hyc.floemshell/android.app.NativeActivity >> /tmp/launch.log 2>&1 || true
             for i in $(seq 1 10); do
               sleep 3
               app_pid=$(timeout 10 adb shell pidof dev.hyc.floemshell 2>/dev/null | tr -d '\r' | awk '{print $1}')
@@ -179,7 +174,7 @@ jobs:
           if [ -n "$app_pid" ]; then
             timeout 60 adb logcat -d -b main,crash --pid="$app_pid" > /tmp/logcat_pid.txt 2>&1 || true
           fi
-          grep -E "RustStdoutStderr|lapce|floemshell|NativeActivity|AndroidRuntime|FATAL|SIGSEGV|rust_panic|wgpu|PANIC|libc|DEBUG|tombstone" /tmp/logcat.txt > /tmp/logcat_app.txt 2>/dev/null || true
+          grep -E "RustStdoutStderr|lapce|floemshell|NativeActivity|AndroidRuntime|FATAL|SIGSEGV|rust_panic|wgpu|PANIC|libc|DEBUG|tombstone|PackageManager|install" /tmp/logcat.txt > /tmp/logcat_app.txt 2>/dev/null || true
           echo "===== launch.log ====="
           cat /tmp/launch.log 2>/dev/null || true
           echo "===== logcat_app.txt ====="
