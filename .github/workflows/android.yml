@@ -117,8 +117,8 @@ jobs:
           if-no-files-found: error
 
       # ---------------------------------------------------------------
-      # Emulator smoke test, LOG-ONLY: boot, install (logged), launch,
-      # then collect pid-filtered logcat + crash buffer.
+      # Emulator smoke test: boot, install (logged), launch, logs,
+      # window/frame check + one screenshot.
       # ---------------------------------------------------------------
       - name: Emulator smoke test (install, boot, launch, logs)
         if: success()
@@ -171,6 +171,9 @@ jobs:
               echo "t+$((i*5))s pidof=[$alive]"
             done
             timeout 20 adb shell ps -A 2>/dev/null | grep -i floemshell >> /tmp/launch.log || true
+            timeout 20 adb shell dumpsys window 2>/dev/null | grep -E "mCurrentFocus|mFocusedApp" >> /tmp/launch.log || true
+            timeout 20 adb shell dumpsys gfxinfo dev.hyc.floemshell 2>/dev/null | head -40 >> /tmp/launch.log || true
+            timeout 30 adb exec-out screencap -p > /tmp/screen.png 2>/dev/null || true
           fi
           timeout 60 adb logcat -d -b main,crash,system > /tmp/logcat.txt 2>&1 || true
           if [ -n "$app_pid" ]; then
@@ -204,6 +207,7 @@ jobs:
           cp /tmp/logcat_app.txt  /tmp/ciout/${{ github.run_id }}/logcat_app.txt 2>/dev/null || true
           cp /tmp/logcat_pid.txt  /tmp/ciout/${{ github.run_id }}/logcat_pid.txt 2>/dev/null || true
           cp /tmp/launch.log      /tmp/ciout/${{ github.run_id }}/launch.log 2>/dev/null || true
+          cp /tmp/screen.png      /tmp/ciout/${{ github.run_id }}/screen.png 2>/dev/null || true
           ls -la /tmp/ciout/${{ github.run_id }} || true
           git config user.name "github-actions"
           git config user.email "actions@github.com"
