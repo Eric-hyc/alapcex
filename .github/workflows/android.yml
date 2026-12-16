@@ -96,6 +96,8 @@ jobs:
 
       - name: Assemble APK (arm64 + x86_64)
         if: success()
+        env:
+          GRADLE_OPTS: "-Xmx4g -XX:MaxMetaspaceSize=1g -XX:-HeapDumpOnOutOfMemoryError"
         run: |
           set -euo pipefail
           mkdir -p android-shell/app/src/main/jniLibs/arm64-v8a
@@ -208,8 +210,10 @@ jobs:
           git checkout --orphan ci-logs 2>/dev/null || git checkout ci-logs 2>/dev/null || true
           git rm -rf --cached . >/dev/null 2>&1 || true
           rm -rf -- .github docs extra icons defaults lapce lapce-android floem winit wasi-experimental-http android-shell scripts 2>/dev/null || true
+          rm -f ./*.hprof java_pid*.hprof 2>/dev/null || true
           mkdir -p ci-logs
           cp -r /tmp/ciout/* ci-logs/
           git add -A
+          git rm -r --cached --ignore-unmatch '*.hprof' >/dev/null 2>&1 || true
           git commit -m "ci logs run ${{ github.run_id }} (${{ github.sha }})" --allow-empty || true
           git push -f origin HEAD:ci-logs 2>&1 || echo "::warning::push to ci-logs failed"
