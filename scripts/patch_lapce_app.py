@@ -166,4 +166,34 @@ if 'self-update is not supported on Android' not in t:
           '    Err(anyhow!("self-update is not supported on Android"))\n'
           '}\n')
 open(up, 'w').write(t)
-print('=== patched lapce-app/core (keyboard, file_action, no-respawn, Directory, IME no-op, update stub) ===')
+
+# ---------------------------------------------------------------------------
+# floem renderer gpu_resources.rs: on the Android emulator (SwiftShader GLES
+# 3.0) the adapter reports max_compute_workgroups_per_dimension = 0, while
+# Limits::default() / Limits::downlevel_defaults() request 65535 ->
+# DeviceRequestError -> panic at floem/src/app_handle.rs:83
+# (rx.recv().unwrap().unwrap()). vger only uses vertex/fragment shaders (no
+# compute), so request the adapter's own limits. Also log the chosen adapter
+# (shows up in logcat as RustStdoutStderr).
+gr = 'floem/renderer/src/gpu_resources.rs'
+t = open(gr).read()
+if 'required_limits: adapter.limits(),' not in t:
+    assert 'required_limits: Limits::default(),' in t, 'gpu_resources.rs Limits::default not found'
+    t = t.replace('required_limits: Limits::default(),',
+                  'required_limits: adapter.limits(),')
+    t = t.replace('required_limits: Limits::downlevel_defaults(),',
+                  'required_limits: adapter.limits(),')
+    t = t.replace('use wgpu::{Backends, Limits};', 'use wgpu::Backends;')
+    OLD_TX = '                tx.send(\n                    match adapter'
+    NEW_TX = ('                eprintln!(\n'
+              '                    "[floem] adapter: {:?} max_compute_workgroups_per_dimension={}",\n'
+              '                    adapter.get_info(),\n'
+              '                    adapter.limits().max_compute_workgroups_per_dimension\n'
+              '                );\n'
+              '                tx.send(\n'
+              '                    match adapter')
+    assert OLD_TX in t, 'gpu_resources.rs tx.send not found'
+    t = t.replace(OLD_TX, NEW_TX)
+    open(gr, 'w').write(t)
+
+print('=== patched lapce-app/core (keyboard, file_action, no-respawn, Directory, IME no-op, update stub, gpu adapter limits) ===')
