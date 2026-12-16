@@ -1,0 +1,1 @@
+rerun trigger 2026-12-16T11:45Z (log-only CI: x86_64 apk + install log + pid logcat)
