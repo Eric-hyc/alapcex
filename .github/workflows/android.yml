@@ -111,17 +111,14 @@ jobs:
           ls -lh android-shell/app/build/outputs/apk/debug/*.apk
           echo "===== arm64 APK libs ====="
           unzip -l android-shell/app/build/outputs/apk/debug/app-arm64-v8a-debug.apk | grep -E "lib/" || true
-          echo "===== x86_64 APK libs ====="
-          unzip -l android-shell/app/build/outputs/apk/debug/app-x86_64-debug.apk | grep -E "lib/" || true
-          cp android-shell/app/build/outputs/apk/debug/app-arm64-v8a-debug.apk /tmp/app-arm64.apk
           cp android-shell/app/build/outputs/apk/debug/app-x86_64-debug.apk /tmp/app-x86_64.apk
 
-      - name: Upload APK artifacts
+      - name: Upload arm64-only APK artifact
         if: success()
         uses: actions/upload-artifact@v4
         with:
           name: lapce-android-apk
-          path: android-shell/app/build/outputs/apk/debug/*.apk
+          path: android-shell/app/build/outputs/apk/debug/app-arm64-v8a-debug.apk
           if-no-files-found: error
 
       # ---------------------------------------------------------------
@@ -229,22 +226,3 @@ jobs:
           git rm -r --cached --ignore-unmatch '*.hprof' >/dev/null 2>&1 || true
           git commit -m "ci logs run ${{ github.run_id }} (${{ github.sha }})" --allow-empty || true
           git push -f origin HEAD:ci-logs 2>&1 || echo "::warning::push to ci-logs failed"
-
-      # ---------------------------------------------------------------
-      # Publish the arm64-only APK to the `apk` branch for direct download.
-      # ---------------------------------------------------------------
-      - name: Publish arm64 APK to apk branch
-        if: always()
-        timeout-minutes: 5
-        run: |
-          if [ ! -f /tmp/app-arm64.apk ]; then echo "no arm64 apk built"; exit 0; fi
-          ls -lh /tmp/app-arm64.apk
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git checkout --orphan apk 2>/dev/null || git checkout apk 2>/dev/null || true
-          git rm -rf --cached . >/dev/null 2>&1 || true
-          rm -rf -- ./* 2>/dev/null || true
-          cp /tmp/app-arm64.apk ./app-debug.apk
-          git add -A
-          git commit -m "apk run ${{ github.run_id }} (${{ github.sha }})" --allow-empty || true
-          git push -f origin HEAD:apk 2>&1 || echo "::warning::push apk failed"
