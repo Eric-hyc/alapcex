@@ -95,7 +95,7 @@ jobs:
           sudo unzip -q -o /tmp/gradle.zip -d /opt
           echo /opt/gradle-8.9/bin >> "$GITHUB_PATH"
 
-      - name: Assemble APK (arm64 + x86_64)
+      - name: Assemble APKs (ABI splits: arm64-v8a + x86_64)
         if: success()
         env:
           GRADLE_OPTS: "-Xmx4g -XX:MaxMetaspaceSize=1g -XX:-HeapDumpOnOutOfMemoryError"
@@ -107,11 +107,16 @@ jobs:
           cp lapce-android/target/x86_64-linux-android/release/liblapce_android.so android-shell/app/src/main/jniLibs/x86_64/
           sed -i 's/floem_android_demo/lapce_android/g' android-shell/app/src/main/AndroidManifest.xml
           gradle -p android-shell assembleDebug --no-daemon --stacktrace
-          unzip -l android-shell/app/build/outputs/apk/debug/app-debug.apk | grep -E "lib/|\.so" || true
-          ls -lh android-shell/app/build/outputs/apk/debug/app-debug.apk
-          cp android-shell/app/build/outputs/apk/debug/app-debug.apk /tmp/app-debug.apk
+          echo "===== APK sizes ===="
+          ls -lh android-shell/app/build/outputs/apk/debug/*.apk
+          echo "===== arm64 APK libs ===="
+          unzip -l android-shell/app/build/outputs/apk/debug/app-arm64-v8a-debug.apk | grep -E "lib/" || true
+          echo "===== x86_64 APK libs ===="
+          unzip -l android-shell/app/build/outputs/apk/debug/app-x86_64-debug.apk | grep -E "lib/" || true
+          cp android-shell/app/build/outputs/apk/debug/app-arm64-v8a-debug.apk /tmp/app-arm64.apk
+          cp android-shell/app/build/outputs/apk/debug/app-x86_64-debug.apk /tmp/app-x86_64.apk
 
-      - name: Upload APK artifact
+      - name: Upload APK artifacts
         if: success()
         uses: actions/upload-artifact@v4
         with:
@@ -120,8 +125,8 @@ jobs:
           if-no-files-found: error
 
       # ---------------------------------------------------------------
-      # Emulator smoke test: boot, install (logged), launch, logs,
-      # window/frame check + one screenshot.
+      # Emulator smoke test (x86_64 split APK): boot, install (logged),
+      # launch, logs, window/frame check + one screenshot.
       # ---------------------------------------------------------------
       - name: Emulator smoke test (install, boot, launch, logs)
         if: success()
@@ -158,7 +163,7 @@ jobs:
           echo "booted=$booted (waited ~$((i*6))s)"
           app_pid=""
           if [ "$booted" = "1" ]; then
-            timeout 180 adb install -r android-shell/app/build/outputs/apk/debug/app-debug.apk > /tmp/launch.log 2>&1
+            timeout 180 adb install -r /tmp/app-x86_64.apk > /tmp/launch.log 2>&1
             echo "install_rc=$?" >> /tmp/launch.log
             timeout 20 adb shell pm list packages 2>/dev/null | grep -i floemshell >> /tmp/launch.log || echo "package NOT installed" >> /tmp/launch.log
             timeout 30 adb shell am start -W -n dev.hyc.floemshell/android.app.NativeActivity >> /tmp/launch.log 2>&1 || true
@@ -226,20 +231,20 @@ jobs:
           git push -f origin HEAD:ci-logs 2>&1 || echo "::warning::push to ci-logs failed"
 
       # ---------------------------------------------------------------
-      # Publish the APK to the `apk` branch for direct download.
+      # Publish the arm64-only APK to the `apk` branch for direct download.
       # ---------------------------------------------------------------
-      - name: Publish APK to apk branch
+      - name: Publish arm64 APK to apk branch
         if: always()
         timeout-minutes: 5
         run: |
-          if [ ! -f /tmp/app-debug.apk ]; then echo "no apk built"; exit 0; fi
-          ls -lh /tmp/app-debug.apk
+          if [ ! -f /tmp/app-arm64.apk ]; then echo "no arm64 apk built"; exit 0; fi
+          ls -lh /tmp/app-arm64.apk
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git checkout --orphan apk 2>/dev/null || git checkout apk 2>/dev/null || true
           git rm -rf --cached . >/dev/null 2>&1 || true
           rm -rf -- ./* 2>/dev/null || true
-          cp /tmp/app-debug.apk ./app-debug.apk
+          cp /tmp/app-arm64.apk ./app-debug.apk
           git add -A
           git commit -m "apk run ${{ github.run_id }} (${{ github.sha }})" --allow-empty || true
           git push -f origin HEAD:apk 2>&1 || echo "::warning::push apk failed"
