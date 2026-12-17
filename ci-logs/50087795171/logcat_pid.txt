@@ -1,0 +1,38 @@
+--------- beginning of main
+12-17 15:37:57.000  2186  2186 I .hyc.floemshel: Late-enabling -Xcheck:jni
+12-17 15:37:57.024  2186  2186 I .hyc.floemshel: Unquickening 12 vdex files!
+12-17 15:37:57.026  2186  2186 W .hyc.floemshel: Unexpected CPU variant for X86 using defaults: x86_64
+12-17 15:37:57.094  2186  2186 W System  : ClassLoader referenced unknown path: 
+12-17 15:37:57.100  2186  2186 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-17 15:37:57.101  2186  2186 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+12-17 15:37:57.117  2186  2186 I android-activity: Creating: Activity = 0x2766, saved state size = 0
+12-17 15:37:57.122  2186  2222 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-17 15:37:57.123  2186  2222 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-17 15:37:57.128  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.128049Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m4121:[0m Failed to obtain shell environment: environment variable not found
+12-17 15:37:57.128  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.128119Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m3887:[0m No such file or directory (os error 2)
+12-17 15:37:57.128  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.128149Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m3896:[0m No such file or directory (os error 2)
+12-17 15:37:57.130  2186  2222 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-17 15:37:57.145  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.145212Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m408:[0m No such file or directory (os error 2)
+12-17 15:37:57.205  2186  2218 D HostConnection: HostConnection::get() New Host Connection established 0x7074d3ce1790, tid 2218
+12-17 15:37:57.208  2186  2218 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-17 15:37:57.214  2186  2218 D vulkan  : searching for layers in '/data/app/~~_RfOgLE8rFkTOOQAK684yg==/dev.hyc.floemshell-_VnFzkmXgBaygClV66dvhg==/lib/x86_64'
+12-17 15:37:57.214  2186  2218 D vulkan  : searching for layers in '/data/app/~~_RfOgLE8rFkTOOQAK684yg==/dev.hyc.floemshell-_VnFzkmXgBaygClV66dvhg==/base.apk!/lib/x86_64'
+12-17 15:37:57.227  2186  2218 D EGL_emulation: eglCreateContext: 0x7074c3d0cba0: maj 3 min 0 rcv 3
+12-17 15:37:57.229  2186  2218 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-17 15:37:57.229  2186  2218 I chatty  : uid=10130(dev.hyc.floemshell) android_main identical 2 lines
+12-17 15:37:57.229  2186  2218 D goldfish_vulkan: on_vkEnumerateDeviceExtensionProperties: host has ext semaphore? win32 0 posix 1
+12-17 15:37:57.232  2186  2218 D EGL_emulation: eglMakeCurrent: 0x7074c3d0cba0: ver 3 0 (tinfo 0x707463d96410) (first time)
+12-17 15:37:57.250  2186  2217 I RustStdoutStderr: [floem] adapter: AdapterInfo { name: "Android Emulator OpenGL ES Translator (Google SwiftShader)", vendor: 0, device: 0, device_type: Cpu, driver: "", driver_info: "OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1)", backend: Gl } max_compute_workgroups_per_dimension=0
+12-17 15:37:57.301  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.300887Z[0m [31mERROR[0m FindGrammar [2mlapce_app::app[0m[2m:[0m [2m4025:[0m failed to obtain release info: Failed to retrieve releases for tree-sitter-grammars
+12-17 15:37:57.396  2186  2218 I Gralloc4: mapper 4.x is not supported
+12-17 15:37:57.397  2186  2218 D HostConnection: createUnique: call
+12-17 15:37:57.397  2186  2218 D HostConnection: HostConnection::get() New Host Connection established 0x7074d3ce4790, tid 2218
+12-17 15:37:57.397  2186  2218 D goldfish-address-space: allocate: Ask for block of size 0x100
+12-17 15:37:57.397  2186  2218 D goldfish-address-space: allocate: ioctl allocate returned offset 0x3fbffe000 size 0x2000
+12-17 15:37:57.407  2186  2218 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.431317Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::plugin[0m[2m:[0m [2m395:[0m error sending request for url (https://plugins.lapce.dev/api/v1/plugins?q=&offset=0): error trying to connect: dns error: failed to lookup address information: No address associated with hostname
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr: 
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr: Caused by:
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr:     0: error trying to connect: dns error: failed to lookup address information: No address associated with hostname
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr:     1: dns error: failed to lookup address information: No address associated with hostname
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr:     2: failed to lookup address information: No address associated with hostname

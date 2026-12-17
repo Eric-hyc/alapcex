@@ -1,0 +1,524 @@
+12-17 15:37:43.266   168   168 W libc    : Unable to set property "ro.boottime.init.fsck.data" to "31": error code: 0xb
+12-17 15:37:43.277   168   168 W libc    : Unable to set property "ro.boottime.init.mount.data" to "7": error code: 0xb
+12-17 15:37:43.371     1     1 W libc    : Unable to set property "ro.crypto.state" to "unsupported": error code: 0xb
+12-17 15:37:44.509   272   272 I tombstoned: tombstoned successfully initialized
+12-17 15:37:45.012   130   130 W libc    : Unable to set property "ro.hardware.egl" to "emulation": error code: 0xb
+12-17 15:37:45.079   328   328 I libc    : malloc_limit: Allocation limit enabled, max size 415457280 bytes
+12-17 15:37:45.104   280   280 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-17 15:37:45.148   280   280 I AndroidRuntime: Using default boot image
+12-17 15:37:45.148   280   280 I AndroidRuntime: Leaving lock profiling enabled
+12-17 15:37:45.373   283   283 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-17 15:37:45.403   283   283 I AndroidRuntime: Using default boot image
+12-17 15:37:45.403   283   283 I AndroidRuntime: Leaving lock profiling enabled
+12-17 15:37:45.707   428   428 I installd: installd firing up
+12-17 15:37:45.707   428   428 E cutils  : Failed to read /data/misc/installd/layout_version: No such file or directory
+12-17 15:37:45.707   428   428 D installd: Assuming that device has multi-user storage layout; upgrade no longer supported
+12-17 15:37:45.707   428   428 D installd: Upgrading to /data/misc/user directories
+12-17 15:37:45.774   438   438 I libc    : malloc_limit: Allocation limit enabled, max size 134217728 bytes
+12-17 15:37:45.793   434   434 I libc    : malloc_limit: Allocation limit enabled, max size 415457280 bytes
+12-17 15:37:46.504   428   437 V installd: DexInv: --- BEGIN '/apex/com.android.permission/javalib/service-permission.jar' ---
+12-17 15:37:46.540   428   437 V installd: DexInv: --- END '/apex/com.android.permission/javalib/service-permission.jar' (success) ---
+12-17 15:37:46.541   428   437 V installd: DexInv: --- BEGIN '/apex/com.android.wifi/javalib/service-wifi.jar' ---
+12-17 15:37:46.881   428   437 V installd: DexInv: --- END '/apex/com.android.wifi/javalib/service-wifi.jar' (success) ---
+12-17 15:37:46.882   428   437 V installd: DexInv: --- BEGIN '/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar' ---
+12-17 15:37:46.931   428   437 V installd: DexInv: --- END '/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar' (success) ---
+12-17 15:37:47.062   506   543 I SystemConfig: Reading permissions from /system/etc/sysconfig/preinstalled-packages-platform.xml
+12-17 15:37:47.065   506   506 D CompatConfig: Found a config file: /system/etc/compatconfig/libcore-platform-compat-config.xml
+12-17 15:37:47.075   506   543 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-platform-handheld-product.xml
+12-17 15:37:47.075   506   543 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-platform-aosp-product.xml
+12-17 15:37:47.075   506   543 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-platform-overlays.xml
+12-17 15:37:47.078   428   437 D installd: Found quota mount /dev/block/dm-5 at /data
+12-17 15:37:47.078   428   437 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-17 15:37:47.158   506   506 I SystemServerTiming: StartPackageManagerService
+12-17 15:37:47.162   506   506 I PackageManagerTiming: create package manager
+12-17 15:37:47.163   506   506 I PackageManagerTiming: createSubComponents
+12-17 15:37:47.174   506   506 D PackageManagerTiming: createSubComponents took to complete: 11ms
+12-17 15:37:47.174   506   506 I PackageManagerTiming: addSharedUsers
+12-17 15:37:47.174   506   506 D PackageManagerTiming: addSharedUsers took to complete: 0ms
+12-17 15:37:47.174   506   506 I PackageManagerTiming: get system config
+12-17 15:37:47.175   506   506 D PackageManagerTiming: get system config took to complete: 0ms
+12-17 15:37:47.175   506   506 D PackageManager: Directories scanned as system partitions: [/system:0, /vendor:524288, /odm:4194304, /oem:262144, /product:1048576, /system_ext:2097152, /apex/com.android.extservices:8388608, /apex/com.android.mediaprovider:8388608, /apex/com.android.wifi:8388608, /apex/com.android.apex.cts.shim:8388608, /apex/com.android.sdkext:8388608, /apex/com.android.cellbroadcast:8388608, /apex/com.android.runtime:8388608, /apex/com.android.permission:8388608, /apex/com.android.art:8388608, /apex/com.android.resolv:8388608, /apex/com.android.ipsec:8388608, /apex/com.android.i18n:8388608, /apex/com.android.tzdata:8388608, /apex/com.android.conscrypt:8388608, /apex/com.android.media:8388608, /apex/com.android.vndk.v30:8388608, /apex/com.android.neuralnetworks:8388608, /apex/com.android.adbd:8388608, /apex/com.android.tethering:8388608, /apex/com.android.os.statsd:8388608, /apex/com.android.media.swcodec:8388608]
+12-17 15:37:47.176   506   506 I PackageManagerTiming: loadFallbacks
+12-17 15:37:47.177   506   506 D PackageManagerTiming: loadFallbacks took to complete: 1ms
+12-17 15:37:47.177   506   506 I PackageManagerTiming: read user settings
+12-17 15:37:47.177   506   506 I PackageManager: No settings file; creating initial state
+12-17 15:37:47.177   506   506 D PackageManagerTiming: read user settings took to complete: 0ms
+12-17 15:37:48.827   506   506 D PackageManager: No files in app dir /system_ext/overlay
+12-17 15:37:48.829   506   506 I PackageManager: /product/overlay/IconPackRoundedLauncher changed; collecting certs
+12-17 15:37:48.841   506   506 I PackageManager: /product/overlay/NavigationBarModeGesturalWideBack changed; collecting certs
+12-17 15:37:48.864   506   506 I PackageManager: /product/overlay/IconPackFilledSettings changed; collecting certs
+12-17 15:37:48.864   506   506 I PackageManager: /product/overlay/EmulationPixel3XL changed; collecting certs
+12-17 15:37:48.869   506   506 I PackageManager: /product/overlay/IconShapeTaperedRect changed; collecting certs
+12-17 15:37:48.869   506   506 I PackageManager: /product/overlay/framework-res__auto_generated_rro_product.apk changed; collecting certs
+12-17 15:37:48.870   506   506 I PackageManager: /product/overlay/SystemUI__auto_generated_rro_product.apk changed; collecting certs
+12-17 15:37:48.871   506   506 I PackageManager: /product/overlay/IconPackCircularThemePicker changed; collecting certs
+12-17 15:37:48.872   506   506 I PackageManager: /product/overlay/NavigationBarModeGesturalNarrowBack changed; collecting certs
+12-17 15:37:48.872   506   506 I PackageManager: /product/overlay/SystemUIEmulationPixel4a changed; collecting certs
+12-17 15:37:48.873   506   506 I PackageManager: /product/overlay/SystemUIEmulationPixel3a changed; collecting certs
+12-17 15:37:48.874   506   506 I PackageManager: /product/overlay/DisplayCutoutEmulationTall changed; collecting certs
+12-17 15:37:48.875   506   506 I PackageManager: /product/overlay/AccentColorGreen changed; collecting certs
+12-17 15:37:48.876   506   506 I PackageManager: /product/overlay/IconPackFilledLauncher changed; collecting certs
+12-17 15:37:48.877   506   506 I PackageManager: /product/overlay/EmulationPixel4a changed; collecting certs
+12-17 15:37:48.877   506   506 I PackageManager: /product/overlay/IconPackRoundedAndroid changed; collecting certs
+12-17 15:37:48.878   506   506 I PackageManager: /product/overlay/IconPackFilledSystemUI changed; collecting certs
+12-17 15:37:48.880   506   506 I PackageManager: /product/overlay/IconPackRoundedSystemUI changed; collecting certs
+12-17 15:37:48.880   506   506 I PackageManager: /product/overlay/IconPackCircularSystemUI changed; collecting certs
+12-17 15:37:48.881   506   506 I PackageManager: /product/overlay/SystemUIEmulationPixel4XL changed; collecting certs
+12-17 15:37:48.882   506   506 I PackageManager: /product/overlay/EmulationPixel4XL changed; collecting certs
+12-17 15:37:48.885   506   506 I PackageManager: /product/overlay/DisplayCutoutEmulationHole changed; collecting certs
+12-17 15:37:48.886   506   506 I PackageManager: /product/overlay/DisplayCutoutEmulationCorner changed; collecting certs
+12-17 15:37:48.886   506   506 I PackageManager: /product/overlay/EmulatorTetheringConfigOverlay.apk changed; collecting certs
+12-17 15:37:48.887   506   506 I PackageManager: /product/overlay/NavigationBarModeGestural changed; collecting certs
+12-17 15:37:48.889   506   506 I PackageManager: /product/overlay/IconPackFilledAndroid changed; collecting certs
+12-17 15:37:48.891   506   506 I PackageManager: /product/overlay/IconPackRoundedThemePicker changed; collecting certs
+12-17 15:37:48.891   506   506 I PackageManager: /product/overlay/AccentColorSpace changed; collecting certs
+12-17 15:37:48.892   506   506 I PackageManager: /product/overlay/SystemUIEmulationPixel3aXL changed; collecting certs
+12-17 15:37:48.892   506   506 I PackageManager: /product/overlay/DisplayCutoutEmulationDouble changed; collecting certs
+12-17 15:37:48.893   506   506 I PackageManager: /product/overlay/IconPackCircularLauncher changed; collecting certs
+12-17 15:37:48.893   506   506 I PackageManager: /product/overlay/IconShapeRoundedRect changed; collecting certs
+12-17 15:37:48.894   506   506 I PackageManager: /product/overlay/IconPackRoundedSettings changed; collecting certs
+12-17 15:37:48.894   506   506 I PackageManager: /product/overlay/IconShapeSquircle changed; collecting certs
+12-17 15:37:48.895   506   506 I PackageManager: /product/overlay/SettingsProvider__auto_generated_rro_product.apk changed; collecting certs
+12-17 15:37:48.895   506   506 I PackageManager: /product/overlay/EmulationPixel5 changed; collecting certs
+12-17 15:37:48.896   506   506 I PackageManager: /product/overlay/CarrierConfig__auto_generated_rro_product.apk changed; collecting certs
+12-17 15:37:48.896   506   506 I PackageManager: /product/overlay/SystemUIEmulationPixel5 changed; collecting certs
+12-17 15:37:48.897   506   506 I PackageManager: /product/overlay/AccentColorOrchid changed; collecting certs
+12-17 15:37:48.898   506   506 I PackageManager: /product/overlay/AccentColorPurple changed; collecting certs
+12-17 15:37:48.898   506   506 I PackageManager: /product/overlay/FontNotoSerifSource changed; collecting certs
+12-17 15:37:48.899   506   506 I PackageManager: /product/overlay/EmulationPixel4 changed; collecting certs
+12-17 15:37:48.899   506   506 I PackageManager: /product/overlay/IconPackCircularAndroid changed; collecting certs
+12-17 15:37:48.900   506   506 I PackageManager: /product/overlay/IconShapeTeardrop changed; collecting certs
+12-17 15:37:48.900   506   506 I PackageManager: /product/overlay/NavigationBarMode2Button changed; collecting certs
+12-17 15:37:48.901   506   506 I PackageManager: /product/overlay/IconPackCircularSettings changed; collecting certs
+12-17 15:37:48.901   506   506 I PackageManager: /product/overlay/SystemUIEmulationPixel2XL changed; collecting certs
+12-17 15:37:48.902   506   506 I PackageManager: /product/overlay/DisplayCutoutEmulationEmu01 changed; collecting certs
+12-17 15:37:48.902   506   506 I PackageManager: /product/overlay/IconPackFilledThemePicker changed; collecting certs
+12-17 15:37:48.903   506   506 I PackageManager: /product/overlay/AccentColorBlack changed; collecting certs
+12-17 15:37:48.904   506   506 I PackageManager: /product/overlay/SystemUIEmulationPixel3 changed; collecting certs
+12-17 15:37:48.904   506   506 I PackageManager: /product/overlay/AccentColorCinnamon changed; collecting certs
+12-17 15:37:48.905   506   506 I PackageManager: /product/overlay/DisplayCutoutEmulationWaterfall changed; collecting certs
+12-17 15:37:48.905   506   506 I PackageManager: /product/overlay/EmulationPixel2XL changed; collecting certs
+12-17 15:37:48.906   506   506 I PackageManager: /product/overlay/NavigationBarModeGesturalExtraWideBack changed; collecting certs
+12-17 15:37:48.906   506   506 I PackageManager: /product/overlay/IconShapeVessel changed; collecting certs
+12-17 15:37:48.907   506   506 I PackageManager: /product/overlay/NavigationBarMode3Button changed; collecting certs
+12-17 15:37:48.907   506   506 I PackageManager: /product/overlay/AccentColorOcean changed; collecting certs
+12-17 15:37:48.908   506   506 I PackageManager: /product/overlay/SystemUIEmulationPixel3XL changed; collecting certs
+12-17 15:37:48.909   506   506 I PackageManager: /product/overlay/IconShapePebble changed; collecting certs
+12-17 15:37:48.909   506   506 I PackageManager: /product/overlay/SystemUIEmulationPixel4 changed; collecting certs
+12-17 15:37:48.910   506   506 D PackageManager: No files in app dir /oem/overlay
+12-17 15:37:48.910   506   506 D PackageManager: No files in app dir /odm/overlay
+12-17 15:37:48.910   506   506 D PackageManager: No files in app dir /vendor/overlay
+12-17 15:37:48.917   506   506 W PackageManager: Failed to parse /system/framework/x86: Missing base APK in /system/framework/x86
+12-17 15:37:48.917   506   506 W PackageManager: Failed to parse /system/framework/x86_64: Missing base APK in /system/framework/x86_64
+12-17 15:37:48.917   506   506 W PackageManager: Failed to parse /system/framework/oat: Missing base APK in /system/framework/oat
+12-17 15:37:48.926   506   506 I PackageManager: /system/framework/framework-res.apk changed; collecting certs
+12-17 15:37:48.928   506   506 E PackageManager: Adding duplicate shared id: 1000 name=android
+12-17 15:37:48.934   506   506 I PackageManager: /system/priv-app/ONS changed; collecting certs
+12-17 15:37:48.937   506   506 E PackageManager: Adding duplicate shared id: 1001 name=com.android.ons
+12-17 15:37:48.937   506   506 I PackageManager: /system/priv-app/SharedStorageBackup changed; collecting certs
+12-17 15:37:48.938   506   506 I PackageManager: /system/priv-app/VpnDialogs changed; collecting certs
+12-17 15:37:48.940   506   506 I PackageManager: /system/priv-app/SettingsProvider changed; collecting certs
+12-17 15:37:48.941   506   506 E PackageManager: Adding duplicate shared id: 1000 name=com.android.providers.settings
+12-17 15:37:48.941   506   506 I PackageManager: New shared user android.uid.shared: id=10063
+12-17 15:37:48.941   506   506 I PackageManager: /system/priv-app/BlockedNumberProvider changed; collecting certs
+12-17 15:37:48.942   506   506 E PackageManager: Adding duplicate app id: 10063 name=com.android.providers.blockednumber
+12-17 15:37:48.942   506   506 I PackageManager: /system/priv-app/CellBroadcastLegacyApp changed; collecting certs
+12-17 15:37:48.948   506   506 I PackageManager: /system/priv-app/TimeZoneUpdater changed; collecting certs
+12-17 15:37:48.950   506   506 I PackageManager: New shared user android.uid.calendar: id=10066
+12-17 15:37:48.950   506   506 I PackageManager: /system/priv-app/CalendarProvider changed; collecting certs
+12-17 15:37:48.950   506   506 E PackageManager: Adding duplicate app id: 10066 name=com.android.providers.calendar
+12-17 15:37:48.951   506   506 I PackageManager: /system/priv-app/CallLogBackup changed; collecting certs
+12-17 15:37:48.954   506   506 E PackageManager: Adding duplicate app id: 10063 name=com.android.calllogbackup
+12-17 15:37:48.959   506   506 I PackageManager: /system/priv-app/FusedLocation changed; collecting certs
+12-17 15:37:48.960   506   506 E PackageManager: Adding duplicate shared id: 1000 name=com.android.location.fused
+12-17 15:37:48.960   506   506 I PackageManager: /system/priv-app/InputDevices changed; collecting certs
+12-17 15:37:48.963   506   506 E PackageManager: Adding duplicate shared id: 1000 name=com.android.inputdevices
+12-17 15:37:48.965   506   506 I PackageManager: /system/priv-app/Shell changed; collecting certs
+12-17 15:37:48.966   506   506 E PackageManager: Adding duplicate shared id: 2000 name=com.android.shell
+12-17 15:37:48.966   506   506 I PackageManager: /system/priv-app/ExternalStorageProvider changed; collecting certs
+12-17 15:37:48.967   506   506 I PackageManager: New shared user android.media: id=10068
+12-17 15:37:48.967   506   506 I PackageManager: /system/priv-app/SoundPicker changed; collecting certs
+12-17 15:37:48.968   506   506 E PackageManager: Adding duplicate app id: 10068 name=com.android.soundpicker
+12-17 15:37:48.968   506   506 I PackageManager: /system/priv-app/ProxyHandler changed; collecting certs
+12-17 15:37:48.969   506   506 I PackageManager: /system/priv-app/PackageInstaller changed; collecting certs
+12-17 15:37:48.970   506   506 I PackageManager: /system/priv-app/TeleService changed; collecting certs
+12-17 15:37:48.971   506   506 E PackageManager: Adding duplicate shared id: 1001 name=com.android.phone
+12-17 15:37:48.971   506   506 I PackageManager: /system/priv-app/UserDictionaryProvider changed; collecting certs
+12-17 15:37:48.972   506   506 E PackageManager: Adding duplicate app id: 10063 name=com.android.providers.userdictionary
+12-17 15:37:48.972   506   506 I PackageManager: /system/priv-app/BackupRestoreConfirmation changed; collecting certs
+12-17 15:37:48.974   506   506 I PackageManager: /system/priv-app/StatementService changed; collecting certs
+12-17 15:37:48.974   506   506 I PackageManager: /system/priv-app/MmsService changed; collecting certs
+12-17 15:37:48.975   506   506 E PackageManager: Adding duplicate shared id: 1001 name=com.android.mms.service
+12-17 15:37:48.975   506   506 I PackageManager: /system/priv-app/NetworkPermissionConfig changed; collecting certs
+12-17 15:37:48.976   506   506 E PackageManager: Adding duplicate shared id: 1073 name=com.android.networkstack.permissionconfig
+12-17 15:37:48.976   506   506 I PackageManager: /system/priv-app/MediaProviderLegacy changed; collecting certs
+12-17 15:37:48.977   506   506 E PackageManager: Adding duplicate app id: 10068 name=com.android.providers.media
+12-17 15:37:48.977   506   506 I PackageManager: /system/priv-app/Tag changed; collecting certs
+12-17 15:37:48.979   506   506 I PackageManager: /system/priv-app/ManagedProvisioning changed; collecting certs
+12-17 15:37:48.981   506   506 I PackageManager: /system/priv-app/MtpService changed; collecting certs
+12-17 15:37:48.982   506   506 E PackageManager: Adding duplicate app id: 10068 name=com.android.mtp
+12-17 15:37:48.983   506   506 I PackageManager: /system/priv-app/NetworkStack changed; collecting certs
+12-17 15:37:48.985   506   506 E PackageManager: Adding duplicate shared id: 1073 name=com.android.networkstack
+12-17 15:37:48.986   506   506 I PackageManager: /system/priv-app/BuiltInPrintService changed; collecting certs
+12-17 15:37:48.989   506   506 I PackageManager: /system/priv-app/LocalTransport changed; collecting certs
+12-17 15:37:48.990   506   506 E PackageManager: Adding duplicate shared id: 1000 name=com.android.localtransport
+12-17 15:37:48.990   506   506 I PackageManager: /system/priv-app/ContactsProvider changed; collecting certs
+12-17 15:37:48.992   506   506 E PackageManager: Adding duplicate app id: 10063 name=com.android.providers.contacts
+12-17 15:37:48.992   506   506 I PackageManager: /system/priv-app/TelephonyProvider changed; collecting certs
+12-17 15:37:48.994   506   506 E PackageManager: Adding duplicate shared id: 1001 name=com.android.providers.telephony
+12-17 15:37:48.994   506   506 I PackageManager: /system/priv-app/DynamicSystemInstallationService changed; collecting certs
+12-17 15:37:48.996   506   506 E PackageManager: Adding duplicate shared id: 1000 name=com.android.dynsystem
+12-17 15:37:48.996   506   506 I PackageManager: /system/priv-app/DocumentsUI changed; collecting certs
+12-17 15:37:48.997   506   506 I PackageManager: /system/priv-app/MusicFX changed; collecting certs
+12-17 15:37:48.998   506   506 I PackageManager: /system/priv-app/DownloadProvider changed; collecting certs
+12-17 15:37:48.999   506   506 E PackageManager: Adding duplicate app id: 10068 name=com.android.providers.downloads
+12-17 15:37:48.999   506   506 I PackageManager: /system/priv-app/DownloadProviderUi changed; collecting certs
+12-17 15:37:49.000   506   506 E PackageManager: Adding duplicate app id: 10068 name=com.android.providers.downloads.ui
+12-17 15:37:49.002   506   506 I PackageManager: /system/priv-app/Telecom changed; collecting certs
+12-17 15:37:49.002   506   506 E PackageManager: Adding duplicate shared id: 1000 name=com.android.server.telecom
+12-17 15:37:49.006   506   506 I PackageManager: /system/app/PacProcessor changed; collecting certs
+12-17 15:37:49.010   506   506 I PackageManager: /system/app/SafetyRegulatoryInfo changed; collecting certs
+12-17 15:37:49.013   506   506 I PackageManager: /system/app/PresencePolling changed; collecting certs
+12-17 15:37:49.013   506   506 E PackageManager: Adding duplicate shared id: 1001 name=com.android.service.ims.presence
+12-17 15:37:49.014   506   506 I PackageManager: /system/app/BluetoothMidiService changed; collecting certs
+12-17 15:37:49.015   506   506 I PackageManager: /system/app/SecureElement changed; collecting certs
+12-17 15:37:49.015   506   506 E PackageManager: Adding duplicate shared id: 1068 name=com.android.se
+12-17 15:37:49.015   506   506 I PackageManager: /system/app/ExtShared changed; collecting certs
+12-17 15:37:49.017   506   506 I PackageManager: /system/app/PartnerBookmarksProvider changed; collecting certs
+12-17 15:37:49.019   506   506 I PackageManager: /system/app/BasicDreams changed; collecting certs
+12-17 15:37:49.025   506   506 I PackageManager: /system/app/SimAppDialog changed; collecting certs
+12-17 15:37:49.026   506   506 I PackageManager: /system/app/PrintRecommendationService changed; collecting certs
+12-17 15:37:49.030   506   506 I PackageManager: /system/app/Bluetooth changed; collecting certs
+12-17 15:37:49.033   506   506 E PackageManager: Adding duplicate shared id: 1002 name=com.android.bluetooth
+12-17 15:37:49.033   506   506 I PackageManager: /system/app/RcsService changed; collecting certs
+12-17 15:37:49.034   506   506 E PackageManager: Adding duplicate shared id: 1001 name=com.android.service.ims
+12-17 15:37:49.034   506   506 I PackageManager: /system/app/CaptivePortalLogin changed; collecting certs
+12-17 15:37:49.036   506   506 I PackageManager: /system/app/EasterEgg changed; collecting certs
+12-17 15:37:49.037   506   506 I PackageManager: /system/app/CarrierDefaultApp changed; collecting certs
+12-17 15:37:49.038   506   506 I PackageManager: /system/app/WallpaperBackup changed; collecting certs
+12-17 15:37:49.039   506   506 E PackageManager: Adding duplicate shared id: 1000 name=com.android.wallpaperbackup
+12-17 15:37:49.039   506   506 I PackageManager: /system/app/PrintSpooler changed; collecting certs
+12-17 15:37:49.049   506   506 I PackageManager: /system/app/KeyChain changed; collecting certs
+12-17 15:37:49.050   506   506 E PackageManager: Adding duplicate shared id: 1000 name=com.android.keychain
+12-17 15:37:49.050   506   506 I PackageManager: /system/app/Stk changed; collecting certs
+12-17 15:37:49.052   506   506 E PackageManager: Adding duplicate shared id: 1001 name=com.android.stk
+12-17 15:37:49.052   506   506 I PackageManager: /system/app/CertInstaller changed; collecting certs
+12-17 15:37:49.053   506   506 I PackageManager: /system/app/BookmarkProvider changed; collecting certs
+12-17 15:37:49.054   506   506 I PackageManager: /system/app/CompanionDeviceManager changed; collecting certs
+12-17 15:37:49.055   506   506 I PackageManager: /system/app/LiveWallpapersPicker changed; collecting certs
+12-17 15:37:49.056   506   506 I PackageManager: /system/app/HTMLViewer changed; collecting certs
+12-17 15:37:49.057   506   506 I PackageManager: /system/app/Traceur changed; collecting certs
+12-17 15:37:49.058   506   506 I PackageManager: /system/app/NfcNci changed; collecting certs
+12-17 15:37:49.059   506   506 E PackageManager: Adding duplicate shared id: 1027 name=com.android.nfc
+12-17 15:37:49.059   506   506 D PackageManager: No files in app dir /vendor/priv-app
+12-17 15:37:49.059   506   506 D PackageManager: No files in app dir /vendor/app
+12-17 15:37:49.059   506   506 D PackageManager: No files in app dir /odm/priv-app
+12-17 15:37:49.059   506   506 D PackageManager: No files in app dir /odm/app
+12-17 15:37:49.059   506   506 D PackageManager: No files in app dir /oem/app
+12-17 15:37:49.063   506   506 I PackageManager: /product/priv-app/SettingsIntelligence changed; collecting certs
+12-17 15:37:49.064   506   506 I PackageManager: /product/priv-app/OneTimeInitializer changed; collecting certs
+12-17 15:37:49.068   506   506 I PackageManager: /product/priv-app/Contacts changed; collecting certs
+12-17 15:37:49.073   506   506 I PackageManager: /product/priv-app/Dialer changed; collecting certs
+12-17 15:37:49.078   506   506 I PackageManager: /product/app/Browser2 changed; collecting certs
+12-17 15:37:49.084   506   506 I PackageManager: /product/app/PhotoTable changed; collecting certs
+12-17 15:37:49.087   506   506 I PackageManager: /product/app/QuickSearchBox changed; collecting certs
+12-17 15:37:49.090   506   506 I PackageManager: /product/app/messaging changed; collecting certs
+12-17 15:37:49.095   506   506 I PackageManager: /product/app/ModuleMetadata changed; collecting certs
+12-17 15:37:49.098   506   506 I PackageManager: /product/app/WallpaperPicker changed; collecting certs
+12-17 15:37:49.100   506   506 I PackageManager: /product/app/LatinIME changed; collecting certs
+12-17 15:37:49.102   506   506 I PackageManager: /product/app/Calendar changed; collecting certs
+12-17 15:37:49.103   506   506 I PackageManager: /product/app/DeskClock changed; collecting certs
+12-17 15:37:49.104   506   506 I PackageManager: /product/app/webview changed; collecting certs
+12-17 15:37:49.105   506   506 I PackageManager: /product/app/Camera2 changed; collecting certs
+12-17 15:37:49.106   506   506 I PackageManager: /product/app/Music changed; collecting certs
+12-17 15:37:49.107   506   506 I PackageManager: /product/app/Gallery2 changed; collecting certs
+12-17 15:37:49.111   506   506 I PackageManager: /system_ext/priv-app/SdkSetup changed; collecting certs
+12-17 15:37:49.121   506   506 I PackageManager: /system_ext/priv-app/WallpaperCropper changed; collecting certs
+12-17 15:37:49.122   506   506 I PackageManager: /system_ext/priv-app/CarrierConfig changed; collecting certs
+12-17 15:37:49.123   506   506 I PackageManager: /system_ext/priv-app/MultiDisplayProvider changed; collecting certs
+12-17 15:37:49.133   506   506 E PackageManager: Adding duplicate shared id: 1000 name=com.android.emulator.multidisplay
+12-17 15:37:49.134   506   506 I PackageManager: /system_ext/priv-app/Provision changed; collecting certs
+12-17 15:37:49.135   506   506 I PackageManager: /system_ext/priv-app/EmulatorRadioConfig changed; collecting certs
+12-17 15:37:49.137   506   506 I PackageManager: /system_ext/priv-app/Launcher3QuickStep changed; collecting certs
+12-17 15:37:49.138   506   506 I PackageManager: /system_ext/priv-app/StorageManager changed; collecting certs
+12-17 15:37:49.139   506   506 I PackageManager: New shared user com.android.emergency.uid: id=10120
+12-17 15:37:49.140   506   506 I PackageManager: /system_ext/priv-app/EmergencyInfo changed; collecting certs
+12-17 15:37:49.141   506   506 E PackageManager: Adding duplicate app id: 10120 name=com.android.emergency
+12-17 15:37:49.141   506   506 I PackageManager: New shared user android.uid.systemui: id=10121
+12-17 15:37:49.141   506   506 I PackageManager: /system_ext/priv-app/SystemUI changed; collecting certs
+12-17 15:37:49.142   506   506 E PackageManager: Adding duplicate app id: 10121 name=com.android.systemui
+12-17 15:37:49.156   506   506 I PackageManager: /system_ext/priv-app/Settings changed; collecting certs
+12-17 15:37:49.156   506   506 E PackageManager: Adding duplicate shared id: 1000 name=com.android.settings
+12-17 15:37:49.157   506   506 D PackageManager: No files in app dir /system_ext/app
+12-17 15:37:49.160   506   506 I PackageManager: /apex/com.android.extservices/priv-app/ExtServices changed; collecting certs
+12-17 15:37:49.161   506   506 D PackageManager: No files in app dir /apex/com.android.extservices/app
+12-17 15:37:49.165   506   506 I PackageManager: /apex/com.android.mediaprovider/priv-app/MediaProvider changed; collecting certs
+12-17 15:37:49.166   506   506 D PackageManager: No files in app dir /apex/com.android.mediaprovider/app
+12-17 15:37:49.169   506   506 I PackageManager: /apex/com.android.wifi/priv-app/ServiceWifiResources changed; collecting certs
+12-17 15:37:49.172   506   506 I PackageManager: /apex/com.android.wifi/app/OsuLogin changed; collecting certs
+12-17 15:37:49.174   506   506 I PackageManager: /apex/com.android.apex.cts.shim/priv-app/CtsShimPriv changed; collecting certs
+12-17 15:37:49.176   506   506 I PackageManager: /apex/com.android.apex.cts.shim/app/CtsShim changed; collecting certs
+12-17 15:37:49.177   506   506 D PackageManager: No files in app dir /apex/com.android.sdkext/priv-app
+12-17 15:37:49.177   506   506 D PackageManager: No files in app dir /apex/com.android.sdkext/app
+12-17 15:37:49.182   506   506 I PackageManager: /apex/com.android.cellbroadcast/priv-app/CellBroadcastServiceModule changed; collecting certs
+12-17 15:37:49.184   506   506 E PackageManager: Adding duplicate shared id: 1073 name=com.android.cellbroadcastservice
+12-17 15:37:49.188   506   506 W PackageManager: Unable to update from com.android.cellbroadcastreceiver to com.android.cellbroadcastreceiver.module: old package still exists
+12-17 15:37:49.188   506   506 I PackageManager: /apex/com.android.cellbroadcast/priv-app/CellBroadcastApp changed; collecting certs
+12-17 15:37:49.189   506   506 W PackageManager: Unable to update from com.android.cellbroadcastreceiver to com.android.cellbroadcastreceiver.module: old package still exists
+12-17 15:37:49.189   506   506 D PackageManager: No files in app dir /apex/com.android.cellbroadcast/app
+12-17 15:37:49.190   506   506 D PackageManager: No files in app dir /apex/com.android.runtime/priv-app
+12-17 15:37:49.190   506   506 D PackageManager: No files in app dir /apex/com.android.runtime/app
+12-17 15:37:49.199   506   506 I PackageManager: /apex/com.android.permission/priv-app/PermissionController changed; collecting certs
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.permission/app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.art/priv-app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.art/app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.resolv/priv-app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.resolv/app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.ipsec/priv-app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.ipsec/app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.i18n/priv-app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.i18n/app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.tzdata/priv-app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.tzdata/app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.conscrypt/priv-app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.conscrypt/app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.media/priv-app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.media/app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.vndk.v30/priv-app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.vndk.v30/app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.neuralnetworks/priv-app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.neuralnetworks/app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.adbd/priv-app
+12-17 15:37:49.200   506   506 D PackageManager: No files in app dir /apex/com.android.adbd/app
+12-17 15:37:49.203   506   506 I PackageManager: /apex/com.android.tethering/priv-app/Tethering changed; collecting certs
+12-17 15:37:49.204   506   506 E PackageManager: Adding duplicate shared id: 1073 name=com.android.networkstack.tethering
+12-17 15:37:49.205   506   506 D PackageManager: No files in app dir /apex/com.android.tethering/app
+12-17 15:37:49.205   506   506 D PackageManager: No files in app dir /apex/com.android.os.statsd/priv-app
+12-17 15:37:49.205   506   506 D PackageManager: No files in app dir /apex/com.android.os.statsd/app
+12-17 15:37:49.205   506   506 D PackageManager: No files in app dir /apex/com.android.media.swcodec/priv-app
+12-17 15:37:49.205   506   506 D PackageManager: No files in app dir /apex/com.android.media.swcodec/app
+12-17 15:37:49.208   506   506 I PackageManager: Finished scanning system apps. Time: 2031 ms, packageCount: 163 , timePerPackage: 12 , cached: 0
+12-17 15:37:49.208   506   506 D PackageManager: No files in app dir /data/app
+12-17 15:37:49.208   506   506 I PackageManager: Finished scanning non-system apps. Time: 0 ms, packageCount: 0 , timePerPackage: 0 , cached: 0
+12-17 15:37:49.211   428   437 E installd: Invalid path /apex/com.android.cellbroadcast/priv-app/CellBroadcastServiceModule: No such process
+12-17 15:37:49.212   428   437 E installd: Invalid path /system_ext/priv-app/Settings: No such file or directory
+12-17 15:37:49.212   428   437 E installd: Invalid path /system/framework/framework-res.apk: No such file or directory
+12-17 15:37:49.213   506   506 I PackageManager: Time to scan packages: 2.036 seconds
+12-17 15:37:49.213   506   506 I PackageManager: Permission ownership changed. Updating all permissions.
+12-17 15:37:49.220   506   506 V PackageManager: reconcileAppsData for null u0 0x1 migrateAppData=true
+12-17 15:37:49.242   506   506 V PackageManager: reconcileAppsData finished 21 packages
+12-17 15:37:49.242   506   506 I PackageManagerTiming: write settings
+12-17 15:37:49.251   506   506 D PackageManagerTiming: write settings took to complete: 9ms
+12-17 15:37:49.251   506   506 E PackageManager: There should probably be a verifier, but, none were found
+12-17 15:37:49.252   506   506 D PackageManager: Ephemeral resolver NOT found; no matching intent filters
+12-17 15:37:49.252   506   506 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:49.252   506   506 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:49.255   506   506 I PackageManagerTiming: GC
+12-17 15:37:49.291   506   506 D PackageManagerTiming: GC took to complete: 36ms
+12-17 15:37:49.291   506   506 D PackageManagerTiming: create package manager took to complete: 2129ms
+12-17 15:37:49.295   506   506 D SystemServerTiming: StartPackageManagerService took to complete: 2137ms
+12-17 15:37:49.465   506   569 I PackageManager: Deferred reconcileAppsData finished 142 packages
+12-17 15:37:49.523   428   521 D installd: Found quota mount /dev/block/dm-5 at /data
+12-17 15:37:49.523   428   521 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-17 15:37:49.608   506   506 I SettingsState: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-17 15:37:49.608   506   506 I SettingsState: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-17 15:37:49.608   506   506 I SettingsState: 	at android.app.ActivityThread.installSystemProviders(ActivityThread.java:7431)
+12-17 15:37:49.608   506   506 I SettingsState: 	at com.android.server.am.ActivityManagerService.installSystemProviders(ActivityManagerService.java:7917)
+12-17 15:37:49.611   506   506 I SettingsState: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-17 15:37:49.611   506   506 I SettingsState: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-17 15:37:49.611   506   506 I SettingsState: 	at android.app.ActivityThread.installSystemProviders(ActivityThread.java:7431)
+12-17 15:37:49.611   506   506 I SettingsState: 	at com.android.server.am.ActivityManagerService.installSystemProviders(ActivityManagerService.java:7917)
+12-17 15:37:49.614   506   506 I SettingsState: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-17 15:37:49.614   506   506 I SettingsState: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-17 15:37:49.614   506   506 I SettingsState: 	at android.app.ActivityThread.installSystemProviders(ActivityThread.java:7431)
+12-17 15:37:49.614   506   506 I SettingsState: 	at com.android.server.am.ActivityManagerService.installSystemProviders(ActivityManagerService.java:7917)
+12-17 15:37:49.682   506   506 I SettingsState: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-17 15:37:49.682   506   506 I SettingsState: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-17 15:37:49.682   506   506 I SettingsState: 	at android.app.ActivityThread.installSystemProviders(ActivityThread.java:7431)
+12-17 15:37:49.682   506   506 I SettingsState: 	at com.android.server.am.ActivityManagerService.installSystemProviders(ActivityManagerService.java:7917)
+12-17 15:37:49.682   506   506 I SettingsState: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-17 15:37:49.682   506   506 I SettingsState: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-17 15:37:49.682   506   506 I SettingsState: 	at android.app.ActivityThread.installSystemProviders(ActivityThread.java:7431)
+12-17 15:37:49.682   506   506 I SettingsState: 	at com.android.server.am.ActivityManagerService.installSystemProviders(ActivityManagerService.java:7917)
+12-17 15:37:49.782   428   521 D installd: Found quota mount /dev/block/dm-5 at /data
+12-17 15:37:49.782   428   521 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-17 15:37:49.784   428   521 D installd: Found quota mount /dev/block/dm-5 at /data
+12-17 15:37:49.784   428   521 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-17 15:37:49.784   428   521 D installd: Found quota mount /dev/block/dm-5 at /data
+12-17 15:37:49.784   428   521 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-17 15:37:49.809   428   521 V installd: DexInv: --- BEGIN '/apex/com.android.extservices/priv-app/ExtServices/ExtServices.apk' ---
+12-17 15:37:49.876   428   521 V installd: DexInv: --- END '/apex/com.android.extservices/priv-app/ExtServices/ExtServices.apk' (success) ---
+12-17 15:37:49.886   428   521 V installd: DexInv: --- BEGIN '/apex/com.android.permission/priv-app/PermissionController/PermissionController.apk' ---
+12-17 15:37:50.095   428   521 V installd: DexInv: --- END '/apex/com.android.permission/priv-app/PermissionController/PermissionController.apk' (success) ---
+12-17 15:37:50.150   428   521 V installd: DexInv: --- BEGIN '/apex/com.android.cellbroadcast/priv-app/CellBroadcastServiceModule/CellBroadcastServiceModule.apk' ---
+12-17 15:37:50.185   428   521 V installd: DexInv: --- END '/apex/com.android.cellbroadcast/priv-app/CellBroadcastServiceModule/CellBroadcastServiceModule.apk' (success) ---
+12-17 15:37:50.199   428   521 V installd: DexInv: --- BEGIN '/apex/com.android.tethering/priv-app/Tethering/Tethering.apk' ---
+12-17 15:37:50.254   428   521 V installd: DexInv: --- END '/apex/com.android.tethering/priv-app/Tethering/Tethering.apk' (success) ---
+12-17 15:37:50.261   428   521 V installd: DexInv: --- BEGIN '/apex/com.android.cellbroadcast/priv-app/CellBroadcastApp/CellBroadcastApp.apk' ---
+12-17 15:37:50.398   428   521 V installd: DexInv: --- END '/apex/com.android.cellbroadcast/priv-app/CellBroadcastApp/CellBroadcastApp.apk' (success) ---
+12-17 15:37:50.407   428   521 V installd: DexInv: --- BEGIN '/apex/com.android.mediaprovider/priv-app/MediaProvider/MediaProvider.apk' ---
+12-17 15:37:50.511   428   521 V installd: DexInv: --- END '/apex/com.android.mediaprovider/priv-app/MediaProvider/MediaProvider.apk' (success) ---
+12-17 15:37:50.512   428   521 V installd: DexInv: --- BEGIN '/apex/com.android.wifi/app/OsuLogin/OsuLogin.apk' ---
+12-17 15:37:50.549   428   521 V installd: DexInv: --- END '/apex/com.android.wifi/app/OsuLogin/OsuLogin.apk' (success) ---
+12-17 15:37:50.559   506   506 W PackageManager: No disk maintenance in 1797521870559; running immediately
+12-17 15:37:50.791   506   506 E AppIdleHistory: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-17 15:37:50.791   506   506 E AppIdleHistory: 	at libcore.io.Linux.open(Native Method)
+12-17 15:37:50.791   506   506 E AppIdleHistory: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-17 15:37:50.791   506   506 E AppIdleHistory: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-17 15:37:50.791   506   506 E AppIdleHistory: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-17 15:37:50.814   506   647 W FileUtils: 	at libcore.io.Linux.chmod(Native Method)
+12-17 15:37:50.814   506   647 W FileUtils: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+12-17 15:37:50.814   506   647 W FileUtils: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:80)
+12-17 15:37:50.836   506   506 I SystemServerTiming: MakePackageManagerServiceReady
+12-17 15:37:50.859   312   312 W libc    : Unable to set property "vendor.wlan.firmware.version" to "1.0": error code: 0x18
+12-17 15:37:50.863   312   312 W libc    : Unable to set property "vendor.wlan.driver.version" to "1.0": error code: 0x18
+12-17 15:37:50.865   506   506 I PackageManager: Permission ownership changed. Updating all permissions.
+12-17 15:37:50.895   506   506 D SystemServerTiming: MakePackageManagerServiceReady took to complete: 58ms
+12-17 15:37:50.971   506   534 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:50.971   506   534 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:51.011   506   640 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:51.011   506   640 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:51.013   736   736 I RuntimePermissions: observing PreinstalledUserPackageInfoLiveData for 0 in RuntimePermissionsUpgradeController
+12-17 15:37:51.013   736   773 I PreinstalledUserPackageInfos: updating PreinstalledUserPackageInfosLiveData for user 0
+12-17 15:37:51.054   506   506 I PackageManager: Permission ownership changed. Updating all permissions.
+12-17 15:37:51.126   831   831 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-17 15:37:51.153   819   819 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-17 15:37:51.260   506   506 V StorageManagerService: Package com.android.certinstaller does not have legacy storage
+12-17 15:37:51.260   506   506 V StorageManagerService: Package com.android.packageinstaller does not have legacy storage
+12-17 15:37:51.311   506   961 D PackageManager: Size of mPackageChangeObservers after registry is 1
+12-17 15:37:51.807   506   603 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:51.807   506   603 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:53.028   506   536 V PackageManager: reconcileAppsData for null u0 0x2 migrateAppData=true
+12-17 15:37:53.746   506   910 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:53.746   506   910 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:53.764   506   536 V PackageManager: reconcileAppsData finished 163 packages
+12-17 15:37:53.782   506   647 W FileUtils: 	at libcore.io.Linux.chmod(Native Method)
+12-17 15:37:53.782   506   647 W FileUtils: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+12-17 15:37:53.782   506   647 W FileUtils: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:80)
+12-17 15:37:53.783   506   647 W FileUtils: 	at libcore.io.Linux.chmod(Native Method)
+12-17 15:37:53.783   506   647 W FileUtils: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+12-17 15:37:53.783   506   647 W FileUtils: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:80)
+12-17 15:37:54.077  1449  1449 D StrictMode: 	at libcore.io.BlockGuardOs.mkdir(BlockGuardOs.java:235)
+12-17 15:37:54.077  1449  1449 D StrictMode: 	at libcore.io.ForwardingOs.mkdir(ForwardingOs.java:156)
+12-17 15:37:54.077  1449  1449 D StrictMode: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-17 15:37:54.077  1449  1449 D StrictMode: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-17 15:37:54.077  1449  1449 D StrictMode: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-17 15:37:54.077  1449  1449 D StrictMode: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:78)
+12-17 15:37:54.077  1449  1449 D StrictMode: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+12-17 15:37:54.077  1449  1449 D StrictMode: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-17 15:37:54.077  1449  1449 D StrictMode: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-17 15:37:54.077  1449  1449 D StrictMode: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:71)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:72)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:71)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:72)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:71)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:72)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:249)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:252)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.BlockGuardOs.fstat(BlockGuardOs.java:174)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.ForwardingOs.fstat(ForwardingOs.java:106)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:481)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:417)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:78)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.BlockGuardOs.stat(BlockGuardOs.java:389)
+12-17 15:37:54.711  1449  1449 D StrictMode: 	at libcore.io.ForwardingOs.stat(ForwardingOs.java:221)
+12-17 15:37:54.715   506   964 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:54.715   506   964 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:54.823   506   537 W system_server: Long monitor contention with owner PackageManager (562) at int com.android.server.am.ActivityManagerService$LocalService.broadcastIntent(android.content.Intent, android.content.IIntentReceiver, java.lang.String[], boolean, int, int[])(ActivityManagerService.java:19454) waiters=1 in void com.android.server.am.ActivityManagerService.dispatchUidsChanged() for 104ms
+12-17 15:37:54.832   506   603 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:54.832   506   603 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:55.076   506   640 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:55.076   506   640 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:55.356   506  1821 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:55.356   506  1821 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:55.635   428   437 D installd: Found quota mount /dev/block/dm-5 at /data
+12-17 15:37:55.635   428   437 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-17 15:37:55.635   428   437 D installd: Found quota mount /dev/block/dm-5 at /mnt/pass_through/0/emulated
+12-17 15:37:55.635   428   437 D installd: Found quota mount /dev/block/dm-5 at /mnt/androidwritable/0/emulated/0/Android/data
+12-17 15:37:55.635   428   437 D installd: Found quota mount /dev/block/dm-5 at /mnt/installer/0/emulated/0/Android/data
+12-17 15:37:55.635   428   437 D installd: Found quota mount /dev/block/dm-5 at /storage/emulated/0/Android/data
+12-17 15:37:55.635   428   437 D installd: Found quota mount /dev/block/dm-5 at /mnt/user/0/emulated/0/Android/data
+12-17 15:37:55.635   428   437 D installd: Found quota mount /dev/block/dm-5 at /mnt/androidwritable/0/emulated/0/Android/obb
+12-17 15:37:55.635   428   437 D installd: Found quota mount /dev/block/dm-5 at /mnt/installer/0/emulated/0/Android/obb
+12-17 15:37:55.635   428   437 D installd: Found quota mount /dev/block/dm-5 at /storage/emulated/0/Android/obb
+12-17 15:37:55.635   428   437 D installd: Found quota mount /dev/block/dm-5 at /mnt/user/0/emulated/0/Android/obb
+12-17 15:37:55.635   428   437 D installd: Found storage mount /dev/block/dm-5 at /mnt/pass_through/0/emulated
+12-17 15:37:55.647   506   999 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:55.647   506   999 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.158   506   961 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.158   506   961 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.172  1952  1952 I abb     : StartCommandInProcess(7061636b61676500696e7374616c6c00 package.install. [truncated])
+12-17 15:37:56.179   506   603 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.179   506   603 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.290   506   603 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.290   506   603 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.290   506   603 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.290   506   603 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.291   506   603 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.291   506   603 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.295   506   603 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.295   506   603 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.295   506   603 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.295   506   603 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.406   506   910 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.406   506   910 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.504   506   546 I ActivityManager: Start proc 2053:com.android.packageinstaller/u0a70 for broadcast {com.android.packageinstaller/com.android.packageinstaller.TemporaryFileManager}
+12-17 15:37:56.513  2053  2053 W ackageinstalle: Unexpected CPU variant for X86 using defaults: x86_64
+12-17 15:37:56.528  2053  2053 I ackageinstalle: The ClassLoaderContext is a special shared library.
+12-17 15:37:56.630   506  2074 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.630   506  2074 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.634   506  2074 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.634   506  2074 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.712   506  1700 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.712   506  1700 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.766   506   562 I PackageManager: Integrity check passed for file:///data/app/vmdl1756418020.tmp
+12-17 15:37:56.858   506   562 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-17 15:37:56.858   506   562 D PackageManager: Clear ephemeral installer activity
+12-17 15:37:56.866   736  2169 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-17 15:37:56.866   736  2169 E BackupHelper: 	at libcore.io.Linux.open(Native Method)
+12-17 15:37:56.866   736  2169 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-17 15:37:56.866   736  2169 E BackupHelper: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-17 15:37:56.866   736  2169 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-17 15:37:56.866   736  2169 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-17 15:37:56.869   428   437 E installd: Couldn't opendir /data/app/vmdl1756418020.tmp: No such file or directory
+12-17 15:37:56.869   428   437 E installd: Failed to delete /data/app/vmdl1756418020.tmp: No such file or directory
+12-17 15:37:56.875   506  1700 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:dev.hyc.floemshell flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-17 15:37:56.880  1471  1471 I MediaProvider: Invalidating LocalCallingIdentity cache for package dev.hyc.floemshell. Reason: package android.intent.action.PACKAGE_ADDED
+12-17 15:37:56.888   506   545 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:dev.hyc.floemshell flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-17 15:37:56.892   694   694 D AvrcpMediaPlayerList: Name of package changed: dev.hyc.floemshell
+12-17 15:37:56.968   506   603 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=dev.hyc.floemshell/android.app.NativeActivity} from uid 2000
+12-17 15:37:56.978   506   546 I ActivityManager: Start proc 2186:dev.hyc.floemshell/u0a130 for pre-top-activity {dev.hyc.floemshell/android.app.NativeActivity}
+12-17 15:37:57.128  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.128049Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m4121:[0m Failed to obtain shell environment: environment variable not found
+12-17 15:37:57.128  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.128119Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m3887:[0m No such file or directory (os error 2)
+12-17 15:37:57.128  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.128149Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m3896:[0m No such file or directory (os error 2)
+12-17 15:37:57.145  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.145212Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m408:[0m No such file or directory (os error 2)
+12-17 15:37:57.184   506   544 D ArtManagerInternalImpl: /data/misc/iorapd/dev.hyc.floemshell/1/android.app.NativeActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-17 15:37:57.214  2186  2218 D vulkan  : searching for layers in '/data/app/~~_RfOgLE8rFkTOOQAK684yg==/dev.hyc.floemshell-_VnFzkmXgBaygClV66dvhg==/lib/x86_64'
+12-17 15:37:57.214  2186  2218 D vulkan  : searching for layers in '/data/app/~~_RfOgLE8rFkTOOQAK684yg==/dev.hyc.floemshell-_VnFzkmXgBaygClV66dvhg==/base.apk!/lib/x86_64'
+12-17 15:37:57.229  2186  2218 I chatty  : uid=10130(dev.hyc.floemshell) android_main identical 2 lines
+12-17 15:37:57.230   506   544 I ActivityTaskManager: Displayed dev.hyc.floemshell/android.app.NativeActivity: +216ms
+12-17 15:37:57.250  2186  2217 I RustStdoutStderr: [floem] adapter: AdapterInfo { name: "Android Emulator OpenGL ES Translator (Google SwiftShader)", vendor: 0, device: 0, device_type: Cpu, driver: "", driver_info: "OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1)", backend: Gl } max_compute_workgroups_per_dimension=0
+12-17 15:37:57.301  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.300887Z[0m [31mERROR[0m FindGrammar [2mlapce_app::app[0m[2m:[0m [2m4025:[0m failed to obtain release info: Failed to retrieve releases for tree-sitter-grammars
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr: [2m2026-12-17T15:37:57.431317Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::plugin[0m[2m:[0m [2m395:[0m error sending request for url (https://plugins.lapce.dev/api/v1/plugins?q=&offset=0): error trying to connect: dns error: failed to lookup address information: No address associated with hostname
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr: 
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr: Caused by:
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr:     0: error trying to connect: dns error: failed to lookup address information: No address associated with hostname
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr:     1: dns error: failed to lookup address information: No address associated with hostname
+12-17 15:37:57.431  2186  2217 I RustStdoutStderr:     2: failed to lookup address information: No address associated with hostname
+12-17 15:38:01.006   506   562 I AppsFilter: interaction: PackageSetting{43d0873 dev.hyc.floemshell/10130} -> PackageSetting{281d330 com.android.camera2/10110} BLOCKED
+12-17 15:38:01.006   506   562 I AppsFilter: interaction: PackageSetting{43d0873 dev.hyc.floemshell/10130} -> PackageSetting{6bfbba9 com.android.calendar/10107} BLOCKED
+12-17 15:38:01.006   506   562 I AppsFilter: interaction: PackageSetting{43d0873 dev.hyc.floemshell/10130} -> PackageSetting{886952e com.android.gallery3d/10112} BLOCKED
+12-17 15:38:01.006   506   562 I AppsFilter: interaction: PackageSetting{43d0873 dev.hyc.floemshell/10130} -> PackageSetting{255b8cf com.android.inputmethod.latin/10106} BLOCKED
+12-17 15:38:01.006   506   562 I AppsFilter: interaction: PackageSetting{43d0873 dev.hyc.floemshell/10130} -> PackageSetting{be8f25c com.android.cellbroadcastreceiver.module/10128} BLOCKED
+12-17 15:38:33.109   506   647 E WifiHealthMonitor:  Hit PackageManager exception
+12-17 15:38:33.109   506   647 E WifiHealthMonitor: android.content.pm.PackageManager$NameNotFoundException: com.google.android.wifi
+12-17 15:38:33.109   506   647 E WifiHealthMonitor: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:206)
+12-17 15:38:33.109   506   647 E WifiHealthMonitor: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:178)

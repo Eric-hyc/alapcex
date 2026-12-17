@@ -1,0 +1,2417 @@
+    Building arm64-v8a (aarch64-linux-android)
+[1m[92m    Updating[0m git repository `https://github.com/lapce/lsp-types`
+[1m[92m    Updating[0m git repository `https://github.com/bytecodealliance/regalloc2`
+[1m[92m    Updating[0m crates.io index
+[1m[92m    Updating[0m git repository `https://github.com/tauri-apps/muda`
+[1m[92m    Updating[0m git repository `https://github.com/alacritty/alacritty`
+[1m[92m    Updating[0m git repository `https://github.com/lapce/structdesc`
+[1m[92m    Updating[0m git repository `https://github.com/tokio-rs/tracing`
+[1m[92m    Updating[0m git repository `https://github.com/lapce/vger-rs.git`
+[1m[92m    Updating[0m git repository `https://github.com/lapce/psp-types`
+[1m[92m    Updating[0m git repository `https://github.com/lapce/locale_config.git`
+[1m[92m    Updating[0m git repository `https://github.com/dragazo/human-sort`
+[1m[92m     Locking[0m 739 packages to highest compatible versions
+[1m[92m      Adding[0m generic-array v0.14.7 [1m[33m(available: v0.14.9)[0m
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m android-properties v0.2.2
+[1m[92m  Downloaded[0m async-trait v0.1.92
+[1m[92m  Downloaded[0m anyhow v1.0.105
+[1m[92m  Downloaded[0m base64 v0.22.1
+[1m[92m  Downloaded[0m cpufeatures v0.2.17
+[1m[92m  Downloaded[0m cursor-icon v1.2.0
+[1m[92m  Downloaded[0m linebender_resource_handle v0.1.1
+[1m[92m  Downloaded[0m ndk-context v0.1.1
+[1m[92m  Downloaded[0m ittapi v0.3.5
+[1m[92m  Downloaded[0m ab_glyph_rasterizer v0.1.10
+[1m[92m  Downloaded[0m deranged v0.5.9
+[1m[92m  Downloaded[0m Inflector v0.11.4
+[1m[92m  Downloaded[0m addr2line v0.27.1
+[1m[92m  Downloaded[0m bincode v1.3.3
+[1m[92m  Downloaded[0m bumpalo v3.20.4
+[1m[92m  Downloaded[0m darling_macro v0.14.4
+[1m[92m  Downloaded[0m aho-corasick v1.1.5
+[1m[92m  Downloaded[0m arrayvec v0.7.9
+[1m[92m  Downloaded[0m base64 v0.21.7
+[1m[92m  Downloaded[0m jni-macros v0.22.5
+[1m[92m  Downloaded[0m target-lexicon v0.12.16
+[1m[92m  Downloaded[0m android_system_properties v0.1.7
+[1m[92m  Downloaded[0m ash v0.38.0+1.3.281
+[1m[92m  Downloaded[0m async-task v4.8.0
+[1m[92m  Downloaded[0m backtrace v0.3.77
+[1m[92m  Downloaded[0m bitflags v1.3.2
+[1m[92m  Downloaded[0m unicode-ccc v0.2.0
+[1m[92m  Downloaded[0m ambient-authority v0.0.2
+[1m[92m  Downloaded[0m atomic-waker v1.1.2
+[1m[92m  Downloaded[0m allocator-api2 v0.2.22
+[1m[92m  Downloaded[0m io-lifetimes v2.0.4
+[1m[92m  Downloaded[0m kurbo v0.11.3
+[1m[92m  Downloaded[0m adler2 v2.0.1
+[1m[92m  Downloaded[0m bit-set v0.8.0
+[1m[92m  Downloaded[0m jni-sys v0.3.1
+[1m[92m  Downloaded[0m arbitrary v1.5.0
+[1m[92m  Downloaded[0m bitflags v2.13.2
+[1m[92m  Downloaded[0m byteorder v1.5.1
+[1m[92m  Downloaded[0m android-activity v0.6.1
+[1m[92m  Downloaded[0m cap-net-ext v2.0.2
+[1m[92m  Downloaded[0m color_quant v1.1.0
+[1m[92m  Downloaded[0m anstyle v1.0.15
+[1m[92m  Downloaded[0m bit-vec v0.8.0
+[1m[92m  Downloaded[0m cranelift-codegen-meta v0.101.4
+[1m[92m  Downloaded[0m imagesize v0.13.0
+[1m[92m  Downloaded[0m clap_derive v4.6.9
+[1m[92m  Downloaded[0m ctor v0.10.1
+[1m[92m  Downloaded[0m include_dir_macros v0.7.4
+[1m[92m  Downloaded[0m peniko v0.4.1
+[1m[92m  Downloaded[0m addr2line v0.21.0
+[1m[92m  Downloaded[0m blocking v1.7.0
+[1m[92m  Downloaded[0m multiversion_no_op v1.0.0
+[1m[92m  Downloaded[0m wayland-protocols v0.32.13
+[1m[92m  Downloaded[0m arrayref v0.3.9
+[1m[92m  Downloaded[0m cranelift-codegen-shared v0.101.4
+[1m[92m  Downloaded[0m block-buffer v0.10.4
+[1m[92m  Downloaded[0m block2 v0.6.2
+[1m[92m  Downloaded[0m cap-fs-ext v2.0.2
+[1m[92m  Downloaded[0m arc-swap v1.9.5
+[1m[92m  Downloaded[0m bytes v1.12.2
+[1m[92m  Downloaded[0m cap-time-ext v2.0.2
+[1m[92m  Downloaded[0m cfg_aliases v0.2.2
+[1m[92m  Downloaded[0m ab_glyph v0.2.33
+[1m[92m  Downloaded[0m chrono v0.4.46
+[1m[92m  Downloaded[0m debugid v0.8.0
+[1m[92m  Downloaded[0m clap v4.6.10
+[1m[92m  Downloaded[0m core_detect v1.0.0
+[1m[92m  Downloaded[0m cpp_demangle v0.3.5
+[1m[92m  Downloaded[0m miniz_oxide v0.8.9
+[1m[92m  Downloaded[0m crossbeam-utils v0.8.23
+[1m[92m  Downloaded[0m autocfg v1.5.2
+[1m[92m  Downloaded[0m cap-rand v2.0.2
+[1m[92m  Downloaded[0m cap-std v2.0.2
+[1m[92m  Downloaded[0m color v0.3.3
+[1m[92m  Downloaded[0m config v0.13.4
+[1m[92m  Downloaded[0m crypto-common v0.1.7
+[1m[92m  Downloaded[0m copypasta v0.10.2
+[1m[92m  Downloaded[0m cranelift-codegen v0.101.4
+[1m[92m  Downloaded[0m ittapi-sys v0.3.5
+[1m[92m  Downloaded[0m lazy_static v1.5.1
+[1m[92m  Downloaded[0m darling v0.14.4
+[1m[92m  Downloaded[0m interprocess v1.2.1
+[1m[92m  Downloaded[0m calloop-wayland-source v0.4.2
+[1m[92m  Downloaded[0m cranelift-control v0.101.4
+[1m[92m  Downloaded[0m ahash v0.8.17
+[1m[92m  Downloaded[0m jni-sys-macros v0.4.1
+[1m[92m  Downloaded[0m image v0.25.10
+[1m[92m  Downloaded[0m cranelift-bforest v0.101.4
+[1m[92m  Downloaded[0m crossbeam-channel v0.5.17
+[1m[92m  Downloaded[0m libm v0.2.16
+[1m[92m  Downloaded[0m bytecount v0.6.9
+[1m[92m  Downloaded[0m tiny-xlib v0.2.5
+[1m[92m  Downloaded[0m crossbeam-deque v0.8.8
+[1m[92m  Downloaded[0m pico-args v0.5.0
+[1m[92m  Downloaded[0m nu-ansi-term v0.46.0
+[1m[92m  Downloaded[0m borsh v1.9.0
+[1m[92m  Downloaded[0m bytemuck_derive v1.12.1
+[1m[92m  Downloaded[0m byteorder-lite v0.1.0
+[1m[92m  Downloaded[0m core_maths v0.1.1
+[1m[92m  Downloaded[0m itoa v1.0.19
+[1m[92m  Downloaded[0m jsonrpc-lite v0.6.1
+[1m[92m  Downloaded[0m nom v7.1.3
+[1m[92m  Downloaded[0m num_enum_derive v0.7.6
+[1m[92m  Downloaded[0m cranelift-native v0.101.4
+[1m[92m  Downloaded[0m itertools v0.10.5
+[1m[92m  Downloaded[0m memoffset v0.9.1
+[1m[92m  Downloaded[0m data-url v0.3.2
+[1m[92m  Downloaded[0m digest v0.10.7
+[1m[92m  Downloaded[0m inotify v0.9.6
+[1m[92m  Downloaded[0m font-types v0.12.7
+[1m[92m  Downloaded[0m codespan-reporting v0.11.1
+[1m[92m  Downloaded[0m cranelift-entity v0.101.4
+[1m[92m  Downloaded[0m cranelift-frontend v0.101.4
+[1m[92m  Downloaded[0m cc v1.14.0
+[1m[92m  Downloaded[0m crc32fast v1.5.6
+[1m[92m  Downloaded[0m darling_core v0.14.4
+[1m[92m  Downloaded[0m async-channel v2.5.0
+[1m[92m  Downloaded[0m bytemuck v1.25.2
+[1m[92m  Downloaded[0m futures-lite v2.7.0
+[1m[92m  Downloaded[0m toml_writer v1.2.0+spec-1.1.0
+[1m[92m  Downloaded[0m cap-primitives v2.0.2
+[1m[92m  Downloaded[0m tracing-core v0.1.37
+[1m[92m  Downloaded[0m as-raw-xcb-connection v1.0.1
+[1m[92m  Downloaded[0m clap_builder v4.6.10
+[1m[92m  Downloaded[0m image-webp v0.2.5
+[1m[92m  Downloaded[0m log v0.4.35
+[1m[92m  Downloaded[0m memchr v2.8.4
+[1m[92m  Downloaded[0m miniz_oxide v0.9.1
+[1m[92m  Downloaded[0m im-rc v15.1.0
+[1m[92m  Downloaded[0m inotify-sys v0.1.8
+[1m[92m  Downloaded[0m paste v1.0.15
+[1m[92m  Downloaded[0m rustybuzz v0.20.1
+[1m[92m  Downloaded[0m jni v0.22.5
+[1m[92m  Downloaded[0m once_cell v1.21.4
+[1m[92m  Downloaded[0m openssl-sys v0.9.118
+[1m[92m  Downloaded[0m litemap v0.8.3
+[1m[92m  Downloaded[0m memfd v0.6.6
+[1m[92m  Downloaded[0m ordered-float v4.6.0
+[1m[92m  Downloaded[0m jni-sys v0.4.1
+[1m[92m  Downloaded[0m ndk-sys v0.5.0+25.2.9519653
+[1m[92m  Downloaded[0m leb128fmt v0.1.0
+[1m[92m  Downloaded[0m is-wsl v0.4.0
+[1m[92m  Downloaded[0m nucleo-matcher v0.3.1
+[1m[92m  Downloaded[0m stable_deref_trait v1.2.1
+[1m[92m  Downloaded[0m dlib v0.5.3
+[1m[92m  Downloaded[0m drm-ffi v0.9.1
+[1m[92m  Downloaded[0m include_dir v0.7.4
+[1m[92m  Downloaded[0m khronos-egl v6.0.0
+[1m[92m  Downloaded[0m memmap2 v0.9.12
+[1m[92m  Downloaded[0m lapce-xi-rope v0.3.2
+[1m[92m  Downloaded[0m libloading v0.8.9
+[1m[92m  Downloaded[0m objc2-core-foundation v0.3.2
+[1m[92m  Downloaded[0m objc2-encode v4.1.0
+[1m[92m  Downloaded[0m notify v5.2.0
+[1m[92m  Downloaded[0m sys-locale v0.3.2
+[1m[92m  Downloaded[0m tokio-util v0.7.20
+[1m[92m  Downloaded[0m rayon-core v1.13.0
+[1m[92m  Downloaded[0m simdutf8 v0.1.5
+[1m[92m  Downloaded[0m directories v4.0.1
+[1m[92m  Downloaded[0m wasmtime-wmemcheck v14.0.4
+[1m[92m  Downloaded[0m cfg-if v1.0.5
+[1m[92m  Downloaded[0m clap_lex v1.1.2
+[1m[92m  Downloaded[0m dirs v4.0.0
+[1m[92m  Downloaded[0m dyn-clone v1.0.20
+[1m[92m  Downloaded[0m leb128 v0.2.7
+[1m[92m  Downloaded[0m pulldown-cmark-escape v0.11.0
+[1m[92m  Downloaded[0m jobserver v0.1.36
+[1m[92m  Downloaded[0m thiserror-impl v2.0.21
+[1m[92m  Downloaded[0m wasmtime-types v14.0.4
+[1m[92m  Downloaded[0m bitmaps v2.1.0
+[1m[92m  Downloaded[0m concurrent-queue v2.5.0
+[1m[92m  Downloaded[0m intmap v0.7.1
+[1m[92m  Downloaded[0m object v0.40.0
+[1m[92m  Downloaded[0m rect_packer v0.2.1
+[1m[92m  Downloaded[0m is-docker v0.2.0
+[1m[92m  Downloaded[0m parking_lot_core v0.9.12
+[1m[92m  Downloaded[0m icu_collections v2.4.0
+[1m[92m  Downloaded[0m litrs v1.1.0
+[1m[92m  Downloaded[0m unicase v2.10.0
+[1m[92m  Downloaded[0m wasmtime-wit-bindgen v14.0.4
+[1m[92m  Downloaded[0m zerofrom v0.1.8
+[1m[92m  Downloaded[0m zune-core v0.4.12
+[1m[92m  Downloaded[0m simplecss v0.2.2
+[1m[92m  Downloaded[0m mio v0.8.11
+[1m[92m  Downloaded[0m crossbeam-epoch v0.9.21
+[1m[92m  Downloaded[0m mime v0.3.18
+[1m[92m  Downloaded[0m mio v1.2.6
+[1m[92m  Downloaded[0m moxcms v0.8.2
+[1m[92m  Downloaded[0m unicode-ident v1.0.27
+[1m[92m  Downloaded[0m parking_lot v0.12.5
+[1m[92m  Downloaded[0m directories-next v2.0.0
+[1m[92m  Downloaded[0m ipnet v2.12.3
+[1m[92m  Downloaded[0m wast v35.0.2
+[1m[92m  Downloaded[0m fxprof-processed-profile v0.6.0
+[1m[92m  Downloaded[0m openssl-probe v0.2.2
+[1m[92m  Downloaded[0m pathdiff v0.2.3
+[1m[92m  Downloaded[0m tinystr v0.8.5
+[1m[92m  Downloaded[0m unicode-ccc v0.4.0
+[1m[92m  Downloaded[0m home v0.5.12
+[1m[92m  Downloaded[0m keyboard-types v0.8.3
+[1m[92m  Downloaded[0m openssl-macros v0.1.2
+[1m[92m  Downloaded[0m itertools v0.14.0
+[1m[92m  Downloaded[0m num-conv v0.2.2
+[1m[92m  Downloaded[0m wiggle-macro v14.0.4
+[1m[92m  Downloaded[0m open v5.4.5
+[1m[92m  Downloaded[0m event-listener-strategy v0.5.4
+[1m[92m  Downloaded[0m io-extras v0.18.4
+[1m[92m  Downloaded[0m native-tls v0.2.18
+[1m[92m  Downloaded[0m ndk v0.9.0
+[1m[92m  Downloaded[0m ndk-sys v0.6.0+11769913
+[1m[92m  Downloaded[0m naga v24.0.0
+[1m[92m  Downloaded[0m wasmtime-asm-macros v14.0.4
+[1m[92m  Downloaded[0m openssl v0.10.82
+[1m[92m  Downloaded[0m thread_local v1.1.10
+[1m[92m  Downloaded[0m fxhash v0.2.1
+[1m[92m  Downloaded[0m xkbcommon-dl v0.4.2
+[1m[92m  Downloaded[0m foldhash v0.1.5
+[1m[92m  Downloaded[0m foldhash v0.2.0
+[1m[92m  Downloaded[0m parking v2.2.1
+[1m[92m  Downloaded[0m serde_urlencoded v0.7.1
+[1m[92m  Downloaded[0m spinning v0.1.1
+[1m[92m  Downloaded[0m wasmtime-cranelift-shared v14.0.4
+[1m[92m  Downloaded[0m writeable v0.6.4
+[1m[92m  Downloaded[0m zerofrom-derive v0.1.8
+[1m[92m  Downloaded[0m cranelift-isle v0.101.4
+[1m[92m  Downloaded[0m dirs-sys-next v0.1.2
+[1m[92m  Downloaded[0m encoding_rs_io v0.1.8
+[1m[92m  Downloaded[0m fallible-iterator v0.3.0
+[1m[92m  Downloaded[0m globset v0.4.22
+[1m[92m  Downloaded[0m gpu-alloc v0.6.2
+[1m[92m  Downloaded[0m grid v0.17.0
+[1m[92m  Downloaded[0m hexf-parse v0.2.1
+[1m[92m  Downloaded[0m num_enum v0.7.6
+[1m[92m  Downloaded[0m pin-project-lite v0.2.19
+[1m[92m  Downloaded[0m piper v0.2.5
+[1m[92m  Downloaded[0m quick-error v2.0.1
+[1m[92m  Downloaded[0m raw-window-handle v0.6.2
+[1m[92m  Downloaded[0m rustversion v1.0.23
+[1m[92m  Downloaded[0m slab v0.4.12
+[1m[92m  Downloaded[0m tempfile v3.27.0
+[1m[92m  Downloaded[0m toml v0.5.11
+[1m[92m  Downloaded[0m toml v1.2.3+spec-1.1.0
+[1m[92m  Downloaded[0m url v2.5.9
+[1m[92m  Downloaded[0m vte v0.13.1
+[1m[92m  Downloaded[0m wasmtime-cranelift v14.0.4
+[1m[92m  Downloaded[0m wasmtime-jit v14.0.4
+[1m[92m  Downloaded[0m weezl v0.1.12
+[1m[92m  Downloaded[0m zerovec-derive v0.11.7
+[1m[92m  Downloaded[0m calloop v0.14.5
+[1m[92m  Downloaded[0m cranelift-wasm v0.101.4
+[1m[92m  Downloaded[0m dispatch2 v0.3.1
+[1m[92m  Downloaded[0m educe v0.6.0
+[1m[92m  Downloaded[0m fastrand v2.5.0
+[1m[92m  Downloaded[0m icu_normalizer_data v2.4.0
+[1m[92m  Downloaded[0m nucleo v0.5.0
+[1m[92m  Downloaded[0m percent-encoding v2.3.2
+[1m[92m  Downloaded[0m rangemap v1.9.0
+[1m[92m  Downloaded[0m rustc-demangle v0.1.28
+[1m[92m  Downloaded[0m syn v2.0.119
+[1m[92m  Downloaded[0m tar v0.4.47
+[1m[92m  Downloaded[0m wgpu-types v24.0.0
+[1m[92m  Downloaded[0m yoke v0.8.4
+[1m[92m  Downloaded[0m icu_locale_core v2.4.0
+[1m[92m  Downloaded[0m pkg-config v0.3.34
+[1m[92m  Downloaded[0m http v0.2.12
+[1m[92m  Downloaded[0m minimal-lexical v0.2.1
+[1m[92m  Downloaded[0m wayland-protocols-wlr v0.3.12
+[1m[92m  Downloaded[0m zune-jpeg v0.4.21
+[1m[92m  Downloaded[0m tokio-socks v0.5.3
+[1m[92m  Downloaded[0m sptr v0.3.2
+[1m[92m  Downloaded[0m tower-service v0.3.3
+[1m[92m  Downloaded[0m maybe-owned v0.3.4
+[1m[92m  Downloaded[0m lock_api v0.4.14
+[1m[92m  Downloaded[0m dtor v0.8.1
+[1m[92m  Downloaded[0m wasi-common v14.0.4
+[1m[92m  Downloaded[0m libc v0.2.191
+[1m[92m  Downloaded[0m itertools v0.12.1
+[1m[92m  Downloaded[0m object v0.32.2
+[1m[92m  Downloaded[0m objc2 v0.6.5
+[1m[92m  Downloaded[0m drm-sys v0.8.1
+[1m[92m  Downloaded[0m spirv v0.3.0+sdk-1.3.268.0
+[1m[92m  Downloaded[0m witx v0.9.1
+[1m[92m  Downloaded[0m zmij v1.0.23
+[1m[92m  Downloaded[0m wasmparser v0.121.2
+[1m[92m  Downloaded[0m indexmap v2.15.0
+[1m[92m  Downloaded[0m renderdoc-sys v1.1.0
+[1m[92m  Downloaded[0m tracing v0.1.45
+[1m[92m  Downloaded[0m wayland-scanner v0.31.11
+[1m[92m  Downloaded[0m zerotrie v0.2.5
+[1m[92m  Downloaded[0m futures-util v0.3.34
+[1m[92m  Downloaded[0m glow v0.16.0
+[1m[92m  Downloaded[0m owned_ttf_parser v0.25.3
+[1m[92m  Downloaded[0m ttf-parser v0.20.0
+[1m[92m  Downloaded[0m wasmtime-environ v14.0.4
+[1m[92m  Downloaded[0m wayland-protocols-plasma v0.3.12
+[1m[92m  Downloaded[0m wiggle-generate v14.0.4
+[1m[92m  Downloaded[0m wit-parser v0.12.2
+[1m[92m  Downloaded[0m bstr v1.14.0
+[1m[92m  Downloaded[0m libz-sys v1.1.33
+[1m[92m  Downloaded[0m linux-raw-sys v0.9.4
+[1m[92m  Downloaded[0m wasmtime-cache v14.0.4
+[1m[92m  Downloaded[0m wasmtime-component-macro v14.0.4
+[1m[92m  Downloaded[0m wayland-protocols-experimental v20250721.0.1
+[1m[92m  Downloaded[0m futures-sink v0.3.34
+[1m[92m  Downloaded[0m libgit2-sys v0.18.9+1.9.8
+[1m[92m  Downloaded[0m linux-raw-sys v0.4.15
+[1m[92m  Downloaded[0m remain v0.2.16
+[1m[92m  Downloaded[0m rayon v1.12.0
+[1m[92m  Downloaded[0m softbuffer v0.4.8
+[1m[92m  Downloaded[0m toml_edit v0.20.7
+[1m[92m  Downloaded[0m zerovec v0.11.9
+[1m[92m  Downloaded[0m rustybuzz v0.14.1
+[1m[92m  Downloaded[0m serde_spanned v1.1.3
+[1m[92m  Downloaded[0m swash v0.2.11
+[1m[92m  Downloaded[0m vcpkg v0.2.15
+[1m[92m  Downloaded[0m wasmtime-jit-debug v14.0.4
+[1m[92m  Downloaded[0m toml_parser v1.1.7+spec-1.1.0
+[1m[92m  Downloaded[0m winnow v1.0.5
+[1m[92m  Downloaded[0m strict-num v0.1.1
+[1m[92m  Downloaded[0m ryu v1.0.23
+[1m[92m  Downloaded[0m wasmtime-winch v14.0.4
+[1m[92m  Downloaded[0m zeno v0.3.3
+[1m[92m  Downloaded[0m rgb v0.8.53
+[1m[92m  Downloaded[0m unicode-segmentation v1.14.0
+[1m[92m  Downloaded[0m tiny-skia v0.11.4
+[1m[92m  Downloaded[0m time v0.3.55
+[1m[92m  Downloaded[0m simd_cesu8 v1.2.1
+[1m[92m  Downloaded[0m tiny-skia v0.12.0
+[1m[92m  Downloaded[0m zlib-rs v0.6.10
+[1m[92m  Downloaded[0m gimli v0.34.1
+[1m[92m  Downloaded[0m regex-syntax v0.8.12
+[1m[92m  Downloaded[0m toml_datetime v1.1.3+spec-1.1.0
+[1m[92m  Downloaded[0m icu_normalizer v2.4.0
+[1m[92m  Downloaded[0m rustix-openpty v0.1.1
+[1m[92m  Downloaded[0m grep-regex v0.1.15
+[1m[92m  Downloaded[0m idna_adapter v1.2.2
+[1m[92m  Downloaded[0m wasmprinter v0.2.80
+[1m[92m  Downloaded[0m thiserror v2.0.21
+[1m[92m  Downloaded[0m idna v1.1.0
+[1m[92m  Downloaded[0m wasi-cap-std-sync v14.0.4
+[1m[92m  Downloaded[0m smithay-client-toolkit v0.20.0
+[1m[92m  Downloaded[0m static_assertions v1.1.0
+[1m[92m  Downloaded[0m gif v0.13.3
+[1m[92m  Downloaded[0m hashbrown v0.15.5
+[1m[92m  Downloaded[0m fontconfig-parser v0.5.9
+[1m[92m  Downloaded[0m wayland-csd-frame v0.3.0
+[1m[92m  Downloaded[0m flate2 v1.1.11
+[1m[92m  Downloaded[0m scoped-tls v1.0.1
+[1m[92m  Downloaded[0m socket2 v0.5.10
+[1m[92m  Downloaded[0m gpu-alloc-types v0.3.1
+[1m[92m  Downloaded[0m sha2 v0.10.9
+[1m[92m  Downloaded[0m equivalent v1.0.3
+[1m[92m  Downloaded[0m unicode-properties v0.1.5
+[1m[92m  Downloaded[0m wasmparser v0.264.0
+[1m[92m  Downloaded[0m overload v0.1.1
+[1m[92m  Downloaded[0m unicode-vo v0.1.0
+[1m[92m  Downloaded[0m heck v0.4.1
+[1m[92m  Downloaded[0m h2 v0.3.27
+[1m[92m  Downloaded[0m polling v3.12.0
+[1m[92m  Downloaded[0m zip v0.6.6
+[1m[92m  Downloaded[0m fontdb v0.23.0
+[1m[92m  Downloaded[0m smallvec v1.16.6
+[1m[92m  Downloaded[0m wasm-encoder v0.35.0
+[1m[92m  Downloaded[0m yoke-derive v0.8.4
+[1m[92m  Downloaded[0m unicode-linebreak v0.1.5
+[1m[92m  Downloaded[0m futures-executor v0.3.34
+[1m[92m  Downloaded[0m zune-core v0.5.5
+[1m[92m  Downloaded[0m find-msvc-tools v0.1.18
+[1m[92m  Downloaded[0m wasmtime-component-util v14.0.4
+[1m[92m  Downloaded[0m filetime v0.2.30
+[1m[92m  Downloaded[0m proc-macro-crate v3.5.0
+[1m[92m  Downloaded[0m serde_core v1.0.230
+[1m[92m  Downloaded[0m strum v0.27.2
+[1m[92m  Downloaded[0m powerfmt v0.2.1
+[1m[92m  Downloaded[0m slice-group-by v0.3.1
+[1m[92m  Downloaded[0m semver v1.0.28
+[1m[92m  Downloaded[0m serde_repr v0.1.21
+[1m[92m  Downloaded[0m iana-time-zone v0.1.65
+[1m[92m  Downloaded[0m resvg v0.45.1
+[1m[92m  Downloaded[0m rustls-pemfile v1.0.4
+[1m[92m  Downloaded[0m same-file v1.0.6
+[1m[92m  Downloaded[0m unicode-bidi v0.3.18
+[1m[92m  Downloaded[0m dirs-sys v0.3.7
+[1m[92m  Downloaded[0m png v0.17.16
+[1m[92m  Downloaded[0m socket2 v0.6.7
+[1m[92m  Downloaded[0m x11-dl v2.21.0
+[1m[92m  Downloaded[0m enum-ordinalize v4.4.2
+[1m[92m  Downloaded[0m form_urlencoded v1.2.3
+[1m[92m  Downloaded[0m fs-set-times v0.20.4
+[1m[92m  Downloaded[0m time-core v0.1.9
+[1m[92m  Downloaded[0m httparse v1.10.1
+[1m[92m  Downloaded[0m wasmtime-jit-icache-coherence v14.0.4
+[1m[92m  Downloaded[0m uuid v1.29.3
+[1m[92m  Downloaded[0m wasmtime v14.0.4
+[1m[92m  Downloaded[0m xmlwriter v0.1.0
+[1m[92m  Downloaded[0m foreign-types-shared v0.1.1
+[1m[92m  Downloaded[0m generic-array v0.14.7
+[1m[92m  Downloaded[0m gethostname v1.1.0
+[1m[92m  Downloaded[0m read-fonts v0.47.0
+[1m[92m  Downloaded[0m document-features v0.2.12
+[1m[92m  Downloaded[0m zstd v0.11.2+zstd.1.5.2
+[1m[92m  Downloaded[0m futures-macro v0.3.34
+[1m[92m  Downloaded[0m strum v0.26.3
+[1m[92m  Downloaded[0m unicode-bidi-mirroring v0.4.0
+[1m[92m  Downloaded[0m try-lock v0.2.5
+[1m[92m  Downloaded[0m futures-task v0.3.34
+[1m[92m  Downloaded[0m futures-core v0.3.34
+[1m[92m  Downloaded[0m wayland-cursor v0.31.14
+[1m[92m  Downloaded[0m downcast-rs v1.2.1
+[1m[92m  Downloaded[0m futures-channel v0.3.34
+[1m[92m  Downloaded[0m wasmtime-fiber v14.0.4
+[1m[92m  Downloaded[0m getrandom v0.4.4
+[1m[92m  Downloaded[0m simd-adler32 v0.3.10
+[1m[92m  Downloaded[0m x11-clipboard v0.9.3
+[1m[92m  Downloaded[0m displaydoc v0.2.7
+[1m[92m  Downloaded[0m gpu-descriptor-types v0.2.0
+[1m[92m  Downloaded[0m id-arena v2.3.0
+[1m[92m  Downloaded[0m profiling v1.0.18
+[1m[92m  Downloaded[0m rand_xoshiro v0.6.0
+[1m[92m  Downloaded[0m scopeguard v1.2.0
+[1m[92m  Downloaded[0m synstructure v0.14.0
+[1m[92m  Downloaded[0m vte_generate_state_changes v0.1.2
+[1m[92m  Downloaded[0m rustc-hash v1.1.0
+[1m[92m  Downloaded[0m unicode-script v0.5.9
+[1m[92m  Downloaded[0m grep-searcher v0.1.18
+[1m[92m  Downloaded[0m tiny-skia-path v0.11.4
+[1m[92m  Downloaded[0m fdeflate v0.3.7
+[1m[92m  Downloaded[0m unicode-bidi-mirroring v0.2.0
+[1m[92m  Downloaded[0m httpdate v1.0.4
+[1m[92m  Downloaded[0m tree-sitter v0.22.6
+[1m[92m  Downloaded[0m smol_str v0.3.7
+[1m[92m  Downloaded[0m toml_edit v0.25.22+spec-1.1.0
+[1m[92m  Downloaded[0m self_cell v1.3.0
+[1m[92m  Downloaded[0m sync_wrapper v0.1.2
+[1m[92m  Downloaded[0m wasm-encoder v0.264.0
+[1m[92m  Downloaded[0m either v1.19.0
+[1m[92m  Downloaded[0m ppv-lite86 v0.2.21
+[1m[92m  Downloaded[0m futures-io v0.3.34
+[1m[92m  Downloaded[0m float-cmp v0.9.0
+[1m[92m  Downloaded[0m want v0.3.2
+[1m[92m  Downloaded[0m xattr v1.7.0
+[1m[92m  Downloaded[0m yazi v0.2.2
+[1m[92m  Downloaded[0m to_method v1.1.0
+[1m[92m  Downloaded[0m foreign-types v0.3.2
+[1m[92m  Downloaded[0m tokio-macros v2.7.2
+[1m[92m  Downloaded[0m hyper-tls v0.5.0
+[1m[92m  Downloaded[0m serde_derive v1.0.230
+[1m[92m  Downloaded[0m potential_utf v0.1.6
+[1m[92m  Downloaded[0m smithay-clipboard v0.7.3
+[1m[92m  Downloaded[0m trash v3.3.1
+[1m[92m  Downloaded[0m walkdir v2.5.1
+[1m[92m  Downloaded[0m xcursor v0.3.12
+[1m[92m  Downloaded[0m signal-hook-registry v1.4.9
+[1m[92m  Downloaded[0m strsim v0.10.0
+[1m[92m  Downloaded[0m utf8_iter v1.1.0
+[1m[92m  Downloaded[0m wayland-protocols-misc v0.3.12
+[1m[92m  Downloaded[0m icu_properties v2.4.0
+[1m[92m  Downloaded[0m siphasher v1.0.5
+[1m[92m  Downloaded[0m enum-ordinalize-derive v4.4.2
+[1m[92m  Downloaded[0m shlex v2.0.1
+[1m[92m  Downloaded[0m smol_str v0.2.2
+[1m[92m  Downloaded[0m rand v0.8.8
+[1m[92m  Downloaded[0m rand_core v0.6.4
+[1m[92m  Downloaded[0m signal-hook v0.3.18
+[1m[92m  Downloaded[0m utf_types v1.0.0
+[1m[92m  Downloaded[0m proc-macro2 v1.0.107
+[1m[92m  Downloaded[0m fnv v1.0.7
+[1m[92m  Downloaded[0m hashbrown v0.14.5
+[1m[92m  Downloaded[0m system-interface v0.26.1
+[1m[92m  Downloaded[0m serde_json v1.0.157
+[1m[92m  Downloaded[0m slotmap v1.1.1
+[1m[92m  Downloaded[0m hashbrown v0.17.2
+[1m[92m  Downloaded[0m errno v0.3.15
+[1m[92m  Downloaded[0m wat v1.264.0
+[1m[92m  Downloaded[0m ident_case v1.0.1
+[1m[92m  Downloaded[0m ttf-parser v0.21.1
+[1m[92m  Downloaded[0m rustix v0.38.44
+[1m[92m  Downloaded[0m sctk-adwaita v0.11.1
+[1m[92m  Downloaded[0m tinyvec v1.13.3
+[1m[92m  Downloaded[0m strum_macros v0.27.2
+[1m[92m  Downloaded[0m wasmtime-wasi v14.0.4
+[1m[92m  Downloaded[0m quote v1.0.47
+[1m[92m  Downloaded[0m drm v0.14.1
+[1m[92m  Downloaded[0m pulldown-cmark v0.11.3
+[1m[92m  Downloaded[0m wayland-backend v0.3.17
+[1m[92m  Downloaded[0m png v0.18.1
+[1m[92m  Downloaded[0m serde v1.0.230
+[1m[92m  Downloaded[0m icu_properties_data v2.4.0
+[1m[92m  Downloaded[0m typenum v1.20.1
+[1m[92m  Downloaded[0m usvg v0.45.1
+[1m[92m  Downloaded[0m wayland-client v0.31.15
+[1m[92m  Downloaded[0m rustix v1.1.6
+[1m[92m  Downloaded[0m wasmtime-versioned-export-macros v14.0.4
+[1m[92m  Downloaded[0m xkeysym v0.2.1
+[1m[92m  Downloaded[0m zstd-safe v5.0.2+zstd.1.5.2
+[1m[92m  Downloaded[0m getopts v0.2.24
+[1m[92m  Downloaded[0m gpu-descriptor v0.3.2
+[1m[92m  Downloaded[0m http-body v0.4.6
+[1m[92m  Downloaded[0m hyper v0.14.32
+[1m[92m  Downloaded[0m zerocopy v0.8.66
+[1m[92m  Downloaded[0m quick-xml v0.41.0
+[1m[92m  Downloaded[0m wgpu-core v24.0.5
+[1m[92m  Downloaded[0m wgpu-hal v24.0.4
+[1m[92m  Downloaded[0m linux-raw-sys v0.12.1
+[1m[92m  Downloaded[0m regex-automata v0.4.19
+[1m[92m  Downloaded[0m wayland-sys v0.31.11
+[1m[92m  Downloaded[0m grep-matcher v0.1.10
+[1m[92m  Downloaded[0m serde_bytes v0.11.19
+[1m[92m  Downloaded[0m tokio v1.54.2
+[1m[92m  Downloaded[0m rand_chacha v0.3.1
+[1m[92m  Downloaded[0m rustc_version v0.4.1
+[1m[92m  Downloaded[0m drm-fourcc v2.2.0
+[1m[92m  Downloaded[0m fontdue v0.9.5
+[1m[92m  Downloaded[0m rustc-hash v2.1.5
+[1m[92m  Downloaded[0m git2 v0.21.0
+[1m[92m  Downloaded[0m tiny-skia-path v0.12.0
+[1m[92m  Downloaded[0m strum_macros v0.26.4
+[1m[92m  Downloaded[0m shellexpand v2.1.2
+[1m[92m  Downloaded[0m openssl-src v300.6.1+3.6.3
+[1m[92m  Downloaded[0m getrandom v0.2.17
+[1m[92m  Downloaded[0m sized-chunks v0.6.5
+[1m[92m  Downloaded[0m time-macros v0.2.32
+[1m[92m  Downloaded[0m tokio-native-tls v0.3.1
+[1m[92m  Downloaded[0m svgtypes v0.15.3
+[1m[92m  Downloaded[0m tracing-attributes v0.1.32
+[1m[92m  Downloaded[0m event-listener v5.4.2
+[1m[92m  Downloaded[0m icu_provider v2.4.0
+[1m[92m  Downloaded[0m sharded-slab v0.1.7
+[1m[92m  Downloaded[0m roxmltree v0.21.3
+[1m[92m  Downloaded[0m pxfm v0.2.2
+[1m[92m  Downloaded[0m roxmltree v0.20.0
+[1m[92m  Downloaded[0m futures v0.3.34
+[1m[92m  Downloaded[0m ttf-parser v0.25.1
+[1m[92m  Downloaded[0m winch-codegen v0.12.4
+[1m[92m  Downloaded[0m ignore v0.4.35
+[1m[92m  Downloaded[0m zune-jpeg v0.5.17
+[1m[92m  Downloaded[0m euclid v0.22.14
+[1m[92m  Downloaded[0m wasmparser v0.115.0
+[1m[92m  Downloaded[0m fontdb v0.16.2
+[1m[92m  Downloaded[0m im v15.1.0
+[1m[92m  Downloaded[0m x11rb v0.13.2
+[1m[92m  Downloaded[0m unicode-width v0.1.14
+[1m[92m  Downloaded[0m regex v1.13.2
+[1m[92m  Downloaded[0m reqwest v0.11.27
+[1m[92m  Downloaded[0m taffy v0.8.3
+[1m[92m  Downloaded[0m winnow v0.5.40
+[1m[92m  Downloaded[0m gimli v0.28.1
+[1m[92m  Downloaded[0m wgpu v24.0.5
+[1m[92m  Downloaded[0m wasmtime-runtime v14.0.4
+[1m[92m  Downloaded[0m wast v264.0.0
+[1m[92m  Downloaded[0m syn v1.0.109
+[1m[92m  Downloaded[0m unicode-width v0.2.3
+[1m[92m  Downloaded[0m syn v3.0.10
+[1m[92m  Downloaded[0m skrifa v0.50.0
+[1m[92m  Downloaded[0m encoding_rs v0.8.44
+[1m[92m  Downloaded[0m cosmic-text v0.14.2
+[1m[92m  Downloaded[0m x11rb-protocol v0.13.2
+[1m[92m  Downloaded[0m zstd-sys v2.2.0+zstd.1.6.0
+[1m[92m  Downloaded[0m wiggle v14.0.4
+[1m[92m   Compiling[0m proc-macro2 v1.0.107
+[1m[92m   Compiling[0m unicode-ident v1.0.27
+[1m[92m   Compiling[0m quote v1.0.47
+[1m[92m   Compiling[0m serde_core v1.0.230
+[1m[92m   Compiling[0m libc v0.2.191
+[1m[92m   Compiling[0m cfg-if v1.0.5
+[1m[92m   Compiling[0m serde v1.0.230
+[1m[92m   Compiling[0m syn v3.0.10
+[1m[92m   Compiling[0m syn v2.0.119
+[1m[92m   Compiling[0m log v0.4.35
+[1m[92m   Compiling[0m bitflags v2.13.2
+[1m[92m   Compiling[0m once_cell v1.21.4
+[1m[92m   Compiling[0m memchr v2.8.4
+[1m[92m   Compiling[0m jobserver v0.1.36
+[1m[92m   Compiling[0m shlex v2.0.1
+[1m[92m   Compiling[0m find-msvc-tools v0.1.18
+[1m[92m   Compiling[0m version_check v0.9.5
+[1m[92m   Compiling[0m cc v1.14.0
+[1m[92m   Compiling[0m equivalent v1.0.3
+[1m[92m   Compiling[0m hashbrown v0.17.2
+[1m[92m   Compiling[0m indexmap v2.15.0
+[1m[92m   Compiling[0m errno v0.3.15
+[1m[92m   Compiling[0m scopeguard v1.2.0
+[1m[92m   Compiling[0m rustversion v1.0.23
+[1m[92m   Compiling[0m pin-project-lite v0.2.19
+[1m[92m   Compiling[0m serde_derive v1.0.230
+[1m[92m   Compiling[0m thiserror v1.0.69
+[1m[92m   Compiling[0m itoa v1.0.19
+[1m[92m   Compiling[0m thiserror-impl v1.0.69
+[1m[92m   Compiling[0m synstructure v0.14.0
+[1m[92m   Compiling[0m allocator-api2 v0.2.22
+[1m[92m   Compiling[0m zerofrom-derive v0.1.8
+[1m[92m   Compiling[0m pkg-config v0.3.34
+[1m[92m   Compiling[0m anyhow v1.0.105
+[1m[92m   Compiling[0m yoke-derive v0.8.4
+[1m[92m   Compiling[0m stable_deref_trait v1.2.1
+[1m[92m   Compiling[0m autocfg v1.5.2
+[1m[92m   Compiling[0m zerofrom v0.1.8
+[1m[92m   Compiling[0m crc32fast v1.5.6
+[1m[92m   Compiling[0m zerocopy v0.8.66
+[1m[92m   Compiling[0m yoke v0.8.4
+[1m[92m   Compiling[0m lock_api v0.4.14
+[1m[92m   Compiling[0m smallvec v1.16.6
+[1m[92m   Compiling[0m parking_lot_core v0.9.12
+[1m[92m   Compiling[0m getrandom v0.4.4
+[1m[92m   Compiling[0m semver v1.0.28
+[1m[92m   Compiling[0m rustc-hash v1.1.0
+[1m[92m   Compiling[0m rustix v1.1.6
+[1m[92m   Compiling[0m crossbeam-utils v0.8.23
+[1m[92m   Compiling[0m parking_lot v0.12.5
+[1m[92m   Compiling[0m bytemuck_derive v1.12.1
+[1m[92m   Compiling[0m ahash v0.8.17
+[1m[92m   Compiling[0m zmij v1.0.23
+[1m[92m   Compiling[0m linux-raw-sys v0.12.1
+[1m[92m   Compiling[0m bytemuck v1.25.2
+[1m[92m   Compiling[0m simdutf8 v0.1.5
+[1m[92m   Compiling[0m futures-core v0.3.34
+[1m[92m   Compiling[0m serde_json v1.0.157
+[1m[92m   Compiling[0m rustix v0.38.44
+[1m[92m   Compiling[0m cfg_aliases v0.2.2
+[1m[92m   Compiling[0m linux-raw-sys v0.4.15
+[1m[92m   Compiling[0m hashbrown v0.14.5
+[1m[92m   Compiling[0m zerovec-derive v0.11.7
+[1m[92m   Compiling[0m android_system_properties v0.1.7
+[1m[92m   Compiling[0m either v1.19.0
+[1m[92m   Compiling[0m cranelift-entity v0.101.4
+[1m[92m   Compiling[0m displaydoc v0.2.7
+[1m[92m   Compiling[0m zerovec v0.11.9
+[1m[92m   Compiling[0m tracing-attributes v0.1.32
+[1m[92m   Compiling[0m jni-sys-macros v0.4.1
+[1m[92m   Compiling[0m futures-io v0.3.34
+[1m[92m   Compiling[0m typenum v1.20.1
+[1m[92m   Compiling[0m heck v0.5.0
+[1m[92m   Compiling[0m tracing-core v0.1.37
+[1m[92m   Compiling[0m target-lexicon v0.12.16
+[1m[92m   Compiling[0m vcpkg v0.2.15
+[1m[92m   Compiling[0m tracing v0.1.45
+[1m[92m   Compiling[0m jni-sys v0.4.1
+[1m[92m   Compiling[0m gimli v0.28.1
+[1m[92m   Compiling[0m getrandom v0.2.17
+[1m[92m   Compiling[0m jni-sys v0.3.1
+[1m[92m   Compiling[0m simd-adler32 v0.3.10
+[1m[92m   Compiling[0m cranelift-isle v0.101.4
+[1m[92m   Compiling[0m futures-sink v0.3.34
+[1m[92m   Compiling[0m rand_core v0.6.4
+[1m[92m   Compiling[0m wasmtime-versioned-export-macros v14.0.4
+[1m[92m   Compiling[0m aho-corasick v1.1.5
+[1m[92m   Compiling[0m adler2 v2.0.1
+[1m[92m   Compiling[0m arrayvec v0.7.9
+[1m[92m   Compiling[0m regex-syntax v0.8.12
+[1m[92m   Compiling[0m libm v0.2.16
+[1m[92m   Compiling[0m cranelift-codegen-shared v0.101.4
+[1m[92m   Compiling[0m cranelift-codegen-meta v0.101.4
+[1m[92m   Compiling[0m regex-automata v0.4.19
+[1m[92m   Compiling[0m futures-channel v0.3.34
+[1m[92m   Compiling[0m tinystr v0.8.5
+[1m[92m   Compiling[0m rustc_version v0.4.1
+[1m[92m   Compiling[0m num-traits v0.2.19
+[1m[92m   Compiling[0m futures-macro v0.3.34
+[1m[92m   Compiling[0m openssl-src v300.6.1+3.6.3
+[1m[92m   Compiling[0m slotmap v1.1.1
+[1m[92m   Compiling[0m generic-array v0.14.7
+[1m[92m   Compiling[0m futures-task v0.3.34
+[1m[92m   Compiling[0m writeable v0.6.4
+[1m[92m   Compiling[0m io-lifetimes v2.0.4
+[1m[92m   Compiling[0m utf_types v1.0.0
+[1m[92m   Compiling[0m litemap v0.8.3
+[1m[92m   Compiling[0m bumpalo v3.20.4
+[1m[92m   Compiling[0m thiserror v2.0.21
+[1m[92m   Compiling[0m slab v0.4.12
+[1m[92m   Compiling[0m utf8_iter v1.1.0
+[1m[92m   Compiling[0m futures-util v0.3.34
+[1m[92m   Compiling[0m icu_locale_core v2.4.0
+[1m[92m   Compiling[0m openssl-sys v0.9.118
+[1m[92m   Compiling[0m cranelift-codegen v0.101.4
+[1m[92m   Compiling[0m miniz_oxide v0.9.1
+[1m[92m   Compiling[0m wasmparser v0.115.0
+[1m[92m   Compiling[0m potential_utf v0.1.6
+[1m[92m   Compiling[0m zerotrie v0.2.5
+[1m[92m   Compiling[0m encoding_rs v0.8.44
+[1m[92m   Compiling[0m thiserror-impl v2.0.21
+[1m[92m   Compiling[0m winnow v1.0.5
+[1m[92m   Compiling[0m slice-group-by v0.3.1
+[1m[92m   Compiling[0m crossbeam-epoch v0.9.21
+[1m[92m   Compiling[0m icu_properties_data v2.4.0
+[1m[92m   Compiling[0m bitflags v1.3.2
+[1m[92m   Compiling[0m icu_normalizer_data v2.4.0
+[1m[92m   Compiling[0m arbitrary v1.5.0
+[1m[92m   Compiling[0m raw-window-handle v0.6.2
+[1m[92m   Compiling[0m regalloc2 v0.9.3 (https://github.com/bytecodealliance/regalloc2?rev=5d79e12d0a93b10fc181f4da409b4671dd365228#5d79e12d)
+[1m[92m   Compiling[0m toml_parser v1.1.7+spec-1.1.0
+[1m[92m   Compiling[0m cranelift-control v0.101.4
+[1m[92m   Compiling[0m icu_provider v2.4.0
+[1m[92m   Compiling[0m icu_collections v2.4.0
+[1m[92m   Compiling[0m wasmtime-types v14.0.4
+[1m[92m   Compiling[0m wasmparser v0.121.2
+[1m[92m   Compiling[0m cranelift-bforest v0.101.4
+[1m[92m   Compiling[0m object v0.32.2
+[1m[92m   Compiling[0m zstd-sys v2.2.0+zstd.1.6.0
+[1m[92m   Compiling[0m signal-hook-registry v1.4.9
+[1m[92m   Compiling[0m leb128 v0.2.7
+[1m[92m   Compiling[0m multiversion_no_op v1.0.0
+[1m[92m   Compiling[0m bytes v1.12.2
+[1m[92m   Compiling[0m toml_datetime v1.1.3+spec-1.1.0
+[1m[92m   Compiling[0m crossbeam-deque v0.8.8
+[1m[92m   Compiling[0m unicode-segmentation v1.14.0
+[1m[92m   Compiling[0m io-extras v0.18.4
+[1m[92m   Compiling[0m toml_edit v0.25.22+spec-1.1.0
+[1m[92m   Compiling[0m wasmprinter v0.2.80
+[1m[92m   Compiling[0m wasm-encoder v0.35.0
+[1m[92m   Compiling[0m flate2 v1.1.11
+[1m[92m   Compiling[0m ppv-lite86 v0.2.21
+[1m[92m   Compiling[0m memmap2 v0.9.12
+[1m[92m   Compiling[0m libloading v0.8.9
+[1m[92m   Compiling[0m ipnet v2.12.3
+[1m[92m   Compiling[0m unicode-width v0.1.14
+[1m[92m   Compiling[0m ambient-authority v0.0.2
+[1m[92m   Compiling[0m cap-primitives v2.0.2
+[1m[92m   Compiling[0m wasmtime-component-util v14.0.4
+[1m[92m   Compiling[0m wasmtime-environ v14.0.4
+[1m[92m   Compiling[0m rand_chacha v0.3.1
+[1m[92m   Compiling[0m icu_normalizer v2.4.0
+[1m[92m   Compiling[0m icu_properties v2.4.0
+[1m[92m   Compiling[0m proc-macro-crate v3.5.0
+[1m[92m   Compiling[0m fs-set-times v0.20.4
+[1m[92m   Compiling[0m block-buffer v0.10.4
+[1m[92m   Compiling[0m crypto-common v0.1.7
+[1m[92m   Compiling[0m core_maths v0.1.1
+[1m[92m   Compiling[0m wasmtime-fiber v14.0.4
+[1m[92m   Compiling[0m memoffset v0.9.1
+[1m[92m   Compiling[0m tokio-macros v2.7.2
+[1m[92m   Compiling[0m socket2 v0.6.7
+[1m[92m   Compiling[0m mio v1.2.6
+[1m[92m   Compiling[0m zstd-safe v5.0.2+zstd.1.5.2
+[1m[92m   Compiling[0m rayon-core v1.13.0
+[1m[92m   Compiling[0m heck v0.4.1
+[1m[92m   Compiling[0m percent-encoding v2.3.2
+[1m[92m   Compiling[0m foldhash v0.1.5
+[1m[92m   Compiling[0m unicode-width v0.2.3
+[1m[92m   Compiling[0m maybe-owned v0.3.4
+[1m[92m   Compiling[0m paste v1.0.15
+[1m[92m   Compiling[0m hashbrown v0.15.5
+[1m[92m   Compiling[0m form_urlencoded v1.2.3
+[1m[92m   Compiling[0m tokio v1.54.2
+[1m[92m   Compiling[0m ttf-parser v0.25.1
+[1m[92m   Compiling[0m digest v0.10.7
+[1m[92m   Compiling[0m num_enum_derive v0.7.6
+[1m[92m   Compiling[0m idna_adapter v1.2.2
+[1m[92m   Compiling[0m rand v0.8.8
+[1m[92m   Compiling[0m jni-macros v0.22.5
+[1m[92m   Compiling[0m wasmtime-runtime v14.0.4
+[1m[92m   Compiling[0m strum_macros v0.26.4
+[1m[92m   Compiling[0m naga v24.0.0
+[1m[92m   Compiling[0m cursor-icon v1.2.0
+[1m[92m   Compiling[0m dirs-sys v0.3.7
+[1m[92m   Compiling[0m cpufeatures v0.2.17
+[1m[92m   Compiling[0m wasmtime-asm-macros v14.0.4
+[1m[92m   Compiling[0m id-arena v2.3.0
+[1m[92m   Compiling[0m unicode-xid v0.2.6
+[1m[92m   Compiling[0m bit-vec v0.8.0
+[1m[92m   Compiling[0m unicode-script v0.5.9
+[1m[92m   Compiling[0m cpp_demangle v0.3.5
+[1m[92m   Compiling[0m termcolor v1.4.1
+[1m[92m   Compiling[0m leb128fmt v0.1.0
+[1m[92m   Compiling[0m ash v0.38.0+1.3.281
+[1m[92m   Compiling[0m khronos-egl v6.0.0
+[1m[92m   Compiling[0m cap-std v2.0.2
+[1m[92m   Compiling[0m byteorder v1.5.1
+[1m[92m   Compiling[0m unicode-properties v0.1.5
+[1m[92m   Compiling[0m tinyvec v1.13.3
+[1m[92m   Compiling[0m base64 v0.21.7
+[1m[92m   Compiling[0m wast v35.0.2
+[1m[92m   Compiling[0m simd_cesu8 v1.2.1
+[1m[92m   Compiling[0m codespan-reporting v0.11.1
+[1m[92m   Compiling[0m wasm-encoder v0.264.0
+[1m[92m   Compiling[0m strum v0.26.3
+[1m[92m   Compiling[0m bit-set v0.8.0
+[1m[92m   Compiling[0m wit-parser v0.12.2
+[1m[92m   Compiling[0m sha2 v0.10.9
+[1m[92m   Compiling[0m dirs v4.0.0
+[1m[92m   Compiling[0m idna v1.1.0
+[1m[92m   Compiling[0m num_enum v0.7.6
+[1m[92m   Compiling[0m cranelift-frontend v0.101.4
+[1m[92m   Compiling[0m cranelift-native v0.101.4
+[1m[92m   Compiling[0m wasmtime-jit-debug v14.0.4
+[1m[92m   Compiling[0m ndk-sys v0.6.0+11769913
+[1m[92m   Compiling[0m miniz_oxide v0.8.9
+[1m[92m   Compiling[0m fdeflate v0.3.7
+[1m[92m   Compiling[0m memfd v0.6.6
+[1m[92m   Compiling[0m itertools v0.10.5
+[1m[92m   Compiling[0m wgpu-hal v24.0.4
+[1m[92m   Compiling[0m font-types v0.12.7
+[1m[92m   Compiling[0m toml v0.5.11
+[1m[92m   Compiling[0m bincode v1.3.3
+[1m[92m   Compiling[0m gpu-alloc-types v0.3.1
+[1m[92m   Compiling[0m spirv v0.3.0+sdk-1.3.268.0
+[1m[92m   Compiling[0m gpu-descriptor-types v0.2.0
+[1m[92m   Compiling[0m dirs-sys-next v0.1.2
+[1m[92m   Compiling[0m float-cmp v0.9.0
+[1m[92m   Compiling[0m jni v0.22.5
+[1m[92m   Compiling[0m wasmtime-wmemcheck v14.0.4
+[1m[92m   Compiling[0m hexf-parse v0.2.1
+[1m[92m   Compiling[0m foldhash v0.2.0
+[1m[92m   Compiling[0m sptr v0.3.2
+[1m[92m   Compiling[0m rustc-demangle v0.1.28
+[1m[92m   Compiling[0m uuid v1.29.3
+[1m[92m   Compiling[0m wasmtime-cache v14.0.4
+[1m[92m   Compiling[0m debugid v0.8.0
+[1m[92m   Compiling[0m read-fonts v0.47.0
+[1m[92m   Compiling[0m strict-num v0.1.1
+[1m[92m   Compiling[0m directories-next v2.0.0
+[1m[92m   Compiling[0m gpu-descriptor v0.3.2
+[1m[92m   Compiling[0m cranelift-wasm v0.101.4
+[1m[92m   Compiling[0m gpu-alloc v0.6.2
+[1m[92m   Compiling[0m ndk v0.9.0
+[1m[92m   Compiling[0m wasmtime-cranelift-shared v14.0.4
+[1m[92m   Compiling[0m rayon v1.12.0
+[1m[92m   Compiling[0m url v2.5.9
+[1m[92m   Compiling[0m zstd v0.11.2+zstd.1.5.2
+[1m[92m   Compiling[0m wasmtime-wit-bindgen v14.0.4
+[1m[92m   Compiling[0m witx v0.9.1
+[1m[92m   Compiling[0m shellexpand v2.1.2
+[1m[92m   Compiling[0m wast v264.0.0
+[1m[92m   Compiling[0m fxhash v0.2.1
+[1m[92m   Compiling[0m ordered-float v4.6.0
+[1m[92m   Compiling[0m futures-executor v0.3.34
+[1m[92m   Compiling[0m regex v1.13.2
+[1m[92m   Compiling[0m ndk-sys v0.5.0+25.2.9519653
+[1m[92m   Compiling[0m addr2line v0.21.0
+[1m[92m   Compiling[0m kurbo v0.11.3
+[1m[92m   Compiling[0m wgpu-core v24.0.5
+[1m[92m   Compiling[0m android-activity v0.6.1
+[1m[92m   Compiling[0m async-trait v0.1.92
+[1m[92m   Compiling[0m wgpu-types v24.0.0
+[1m[92m   Compiling[0m wasmtime-jit-icache-coherence v14.0.4
+[1m[92m   Compiling[0m renderdoc-sys v1.1.0
+[1m[92m   Compiling[0m base64 v0.22.1
+[1m[92m   Compiling[0m arrayref v0.3.9
+[1m[92m   Compiling[0m unicode-bidi v0.3.18
+[1m[92m   Compiling[0m foreign-types-shared v0.1.1
+[1m[92m   Compiling[0m fnv v1.0.7
+[1m[92m   Compiling[0m glow v0.16.0
+[1m[92m   Compiling[0m profiling v1.0.18
+[1m[92m   Compiling[0m openssl v0.10.82
+[1m[92m   Compiling[0m litrs v1.1.0
+[1m[92m   Compiling[0m document-features v0.2.12
+[1m[92m   Compiling[0m http v0.2.12
+[1m[92m   Compiling[0m foreign-types v0.3.2
+[1m[92m   Compiling[0m tiny-skia-path v0.11.4
+[1m[92m   Compiling[0m wasmtime-component-macro v14.0.4
+[1m[92m   Compiling[0m wasmtime-jit v14.0.4
+[1m[92m   Compiling[0m futures v0.3.34
+[1m[92m   Compiling[0m fxprof-processed-profile v0.6.0
+[1m[92m   Compiling[0m wat v1.264.0
+[1m[92m   Compiling[0m wiggle-generate v14.0.4
+[1m[92m   Compiling[0m skrifa v0.50.0
+[1m[92m   Compiling[0m wasmtime-cranelift v14.0.4
+[1m[92m   Compiling[0m wgpu v24.0.5
+[1m[92m   Compiling[0m dpi v0.1.2 (/home/runner/work/alapcex/alapcex/winit/dpi)
+[1m[92m   Compiling[0m keyboard-types v0.8.3
+[1m[92m   Compiling[0m openssl-macros v0.1.2
+[1m[92m   Compiling[0m tracing-core v0.2.0 (https://github.com/tokio-rs/tracing?rev=908cc432a5994f6e17c8f36e13c217dc40085704#908cc432)
+[1m[92m   Compiling[0m smol_str v0.3.7
+[1m[92m   Compiling[0m siphasher v1.0.5
+[1m[92m   Compiling[0m zeno v0.3.3
+[1m[92m   Compiling[0m yazi v0.2.2
+[1m[92m   Compiling[0m unicode-bidi-mirroring v0.4.0
+[1m[92m   Compiling[0m wasi-common v14.0.4
+[1m[92m   Compiling[0m unicode-ccc v0.4.0
+[1m[92m   Compiling[0m ndk-context v0.1.1
+[1m[92m   Compiling[0m native-tls v0.2.18
+[1m[92m   Compiling[0m byteorder-lite v0.1.0
+[1m[92m   Compiling[0m httparse v1.10.1
+[1m[92m   Compiling[0m quick-error v2.0.1
+[1m[92m   Compiling[0m ttf-parser v0.20.0
+[1m[92m   Compiling[0m ttf-parser v0.21.1
+[1m[92m   Compiling[0m unicode-bidi-mirroring v0.2.0
+[1m[92m   Compiling[0m unicode-ccc v0.2.0
+[1m[92m   Compiling[0m android-properties v0.2.2
+[1m[92m   Compiling[0m rustybuzz v0.14.1
+[1m[92m   Compiling[0m fontdb v0.16.2
+[1m[92m   Compiling[0m image-webp v0.2.5
+[1m[92m   Compiling[0m rustybuzz v0.20.1
+[1m[92m   Compiling[0m swash v0.2.11
+[1m[92m   Compiling[0m svgtypes v0.15.3
+[1m[92m   Compiling[0m floem-winit-core v25.10.0 (/home/runner/work/alapcex/alapcex/winit/winit-core)
+[1m[92m   Compiling[0m wasmtime v14.0.4
+[1m[92m   Compiling[0m wiggle-macro v14.0.4
+[1m[92m   Compiling[0m png v0.17.16
+[1m[92m   Compiling[0m fontdb v0.23.0
+[1m[92m   Compiling[0m tokio-util v0.7.20
+[1m[92m   Compiling[0m libz-sys v1.1.33
+[1m[92m   Compiling[0m iana-time-zone v0.1.65
+[1m[92m   Compiling[0m floem-winit v25.10.0 (/home/runner/work/alapcex/alapcex/winit/winit)
+[1m[92m   Compiling[0m serde_bytes v0.11.19
+[1m[92m   Compiling[0m simplecss v0.2.2
+[1m[92m   Compiling[0m sys-locale v0.3.2
+[1m[92m   Compiling[0m zune-core v0.4.12
+[1m[92m   Compiling[0m data-url v0.3.2
+[1m[92m   Compiling[0m syn v1.0.109
+[1m[92m   Compiling[0m rangemap v1.9.0
+[1m[92m   Compiling[0m pico-args v0.5.0
+[1m[92m   Compiling[0m parking v2.2.1
+[1m[92m   Compiling[0m openssl-probe v0.2.2
+[1m[92m   Compiling[0m self_cell v1.3.0
+[1m[92m   Compiling[0m roxmltree v0.20.0
+[1m[92m   Compiling[0m bytecount v0.6.9
+[1m[92m   Compiling[0m smol_str v0.2.2
+[1m[92m   Compiling[0m unicode-vo v0.1.0
+[1m[92m   Compiling[0m system-interface v0.26.1
+[1m[92m   Compiling[0m try-lock v0.2.5
+[1m[92m   Compiling[0m xmlwriter v0.1.0
+[1m[92m   Compiling[0m imagesize v0.13.0
+[1m[92m   Compiling[0m static_assertions v1.1.0
+[1m[92m   Compiling[0m unicode-linebreak v0.1.5
+[1m[92m   Compiling[0m weezl v0.1.12
+[1m[92m   Compiling[0m cap-fs-ext v2.0.2
+[1m[92m   Compiling[0m color_quant v1.1.0
+[1m[92m   Compiling[0m gif v0.13.3
+[1m[92m   Compiling[0m cosmic-text v0.14.2
+[1m[92m   Compiling[0m usvg v0.45.1
+[1m[92m   Compiling[0m want v0.3.2
+[1m[92m   Compiling[0m lapce-xi-rope v0.3.2
+[1m[92m   Compiling[0m event-listener v5.4.2
+[1m[92m   Compiling[0m zune-jpeg v0.4.21
+[1m[92m   Compiling[0m linebender_resource_handle v0.1.1
+[1m[92m   Compiling[0m wiggle v14.0.4
+[1m[92m   Compiling[0m h2 v0.3.27
+[1m[92m   Compiling[0m tiny-skia v0.11.4
+[1m[92m   Compiling[0m floem-winit-android v25.10.0 (/home/runner/work/alapcex/alapcex/winit/winit-android)
+[1m[92m   Compiling[0m http-body v0.4.6
+[1m[92m   Compiling[0m cap-rand v2.0.2
+[1m[92m   Compiling[0m bstr v1.14.0
+[1m[92m   Compiling[0m strum_macros v0.27.2
+[1m[92m   Compiling[0m rgb v0.8.53
+[1m[92m   Compiling[0m crossbeam-channel v0.5.17
+[1m[92m   Compiling[0m color v0.3.3
+[1m[92m   Compiling[0m tree-sitter v0.22.6
+[1m[92m   Compiling[0m serde_repr v0.1.21
+[1m[92m   Compiling[0m socket2 v0.5.10
+[1m[92m   Compiling[0m httpdate v1.0.4
+[1m[92m   Compiling[0m lazy_static v1.5.1
+[1m[92m   Compiling[0m tower-service v0.3.3
+[1m[92m   Compiling[0m filetime v0.2.30
+[1m[92m   Compiling[0m inotify-sys v0.1.8
+[1m[92m   Compiling[0m fastrand v2.5.0
+[1m[92m   Compiling[0m hyper v0.14.32
+[1m[92m   Compiling[0m lsp-types v0.95.1 (https://github.com/lapce/lsp-types?rev=feaa1e2ec80975c9dadd400a238ceacf071058e6#feaa1e2e)
+[1m[92m   Compiling[0m strum v0.27.2
+[1m[92m   Compiling[0m peniko v0.4.1
+[1m[92m   Compiling[0m resvg v0.45.1
+[1m[92m   Compiling[0m event-listener-strategy v0.5.4
+[1m[92m   Compiling[0m cap-time-ext v2.0.2
+[1m[92m   Compiling[0m bitmaps v2.1.0
+[1m[92m   Compiling[0m itertools v0.14.0
+[1m[92m   Compiling[0m concurrent-queue v2.5.0
+[1m[92m   Compiling[0m libgit2-sys v0.18.9+1.9.8
+[1m[92m   Compiling[0m tracing-attributes v0.2.0 (https://github.com/tokio-rs/tracing?rev=908cc432a5994f6e17c8f36e13c217dc40085704#908cc432)
+[1m[92m   Compiling[0m atomic-waker v1.1.2
+[1m[92m   Compiling[0m ident_case v1.0.1
+[1m[92m   Compiling[0m pxfm v0.2.2
+[1m[92m   Compiling[0m signal-hook v0.3.18
+[1m[92m   Compiling[0m wasmtime-wasi v14.0.4
+[1m[92m   Compiling[0m zune-core v0.5.5
+[1m[92m   Compiling[0m ryu v1.0.23
+[1m[92m   Compiling[0m strsim v0.10.0
+[1m[92m   Compiling[0m same-file v1.0.6
+[1m[92m   Compiling[0m walkdir v2.5.1
+[1m[92m   Compiling[0m darling_core v0.14.4
+[1m[92m   Compiling[0m moxcms v0.8.2
+[1m[92m   Compiling[0m serde_urlencoded v0.7.1
+[1m[92m   Compiling[0m zune-jpeg v0.5.17
+[1m[92m   Compiling[0m tracing v0.2.0 (https://github.com/tokio-rs/tracing?rev=908cc432a5994f6e17c8f36e13c217dc40085704#908cc432)
+[1m[92m   Compiling[0m piper v0.2.5
+[1m[92m   Compiling[0m floem-editor-core v0.2.0 (/home/runner/work/alapcex/alapcex/floem/editor-core)
+[1m[92m   Compiling[0m wasi-cap-std-sync v14.0.4
+[1m[92m   Compiling[0m async-channel v2.5.0
+[1m[92m   Compiling[0m sized-chunks v0.6.5
+[1m[92m   Compiling[0m floem_renderer v0.2.0 (/home/runner/work/alapcex/alapcex/floem/renderer)
+[1m[92m   Compiling[0m tracing-log v0.2.0 (https://github.com/tokio-rs/tracing?rev=908cc432a5994f6e17c8f36e13c217dc40085704#908cc432)
+[1m[92m   Compiling[0m cap-net-ext v2.0.2
+[1m[92m   Compiling[0m png v0.18.1
+[1m[92m   Compiling[0m rustls-pemfile v1.0.4
+[1m[92m   Compiling[0m tokio-socks v0.5.3
+[1m[92m   Compiling[0m fontdue v0.9.5
+[1m[92m   Compiling[0m euclid v0.22.14
+[1m[92m   Compiling[0m interprocess v1.2.1
+[1m[92m   Compiling[0m lapce-core v0.4.6 (/home/runner/work/alapcex/alapcex/lapce/lapce-core)
+[1m[92m   Compiling[0m rand_xoshiro v0.6.0
+[1m[92m   Compiling[0m futures-lite v2.7.0
+[1m[92m   Compiling[0m enum-ordinalize-derive v4.4.2
+[1m[92m   Compiling[0m im v15.1.0
+[1m[92m   Compiling[0m im-rc v15.1.0
+[1m[92m   Compiling[0m grep-matcher v0.1.10
+[1m[92m   Compiling[0m include_dir_macros v0.7.4
+[1m[92m   Compiling[0m vte_generate_state_changes v0.1.2
+[1m[92m   Compiling[0m rect_packer v0.2.1
+[1m[92m   Compiling[0m overload v0.1.1
+[1m[92m   Compiling[0m sync_wrapper v0.1.2
+[1m[92m   Compiling[0m async-task v4.8.0
+[1m[92m   Compiling[0m human-sort v0.2.2 (https://github.com/dragazo/human-sort?rev=1e74db1e09e8194ba88ad983723cf6f8b0c365da#1e74db1e)
+[1m[92m   Compiling[0m anstyle v1.0.15
+[1m[92m   Compiling[0m mime v0.3.18
+[1m[92m   Compiling[0m clap_lex v1.1.2
+[1m[92m   Compiling[0m utf8parse v0.2.2
+[1m[92m   Compiling[0m clap_builder v4.6.10
+[1m[92m   Compiling[0m vte v0.13.1
+[1m[92m   Compiling[0m blocking v1.7.0
+[1m[92m   Compiling[0m lapce-rpc v0.4.6 (/home/runner/work/alapcex/alapcex/lapce/lapce-rpc)
+[1m[92m   Compiling[0m nu-ansi-term v0.46.0
+[1m[92m   Compiling[0m floem-vger v0.3.1 (https://github.com/lapce/vger-rs.git?rev=3206d47ec1e30b645ddcb0687036ba3e1f0d98ec#3206d47e)
+[1m[92m   Compiling[0m include_dir v0.7.4
+[1m[92m   Compiling[0m directories v4.0.1
+[1m[92m   Compiling[0m enum-ordinalize v4.4.2
+[1m[33mwarning[0m: lapce-core@0.4.6: Compiling meta: ReleaseInfo { version: "0.4.6+Nightly.48c9364", branch: "Nightly" }
+[1m[92m   Compiling[0m image v0.25.10
+[1m[92m   Compiling[0m inotify v0.9.6
+[1m[92m   Compiling[0m darling_macro v0.14.4
+[1m[92m   Compiling[0m sharded-slab v0.1.7
+[1m[92m   Compiling[0m globset v0.4.22
+[1m[92m   Compiling[0m softbuffer v0.4.8
+[1m[92m   Compiling[0m encoding_rs_io v0.1.8
+[1m[92m   Compiling[0m rustix-openpty v0.1.1
+[1m[92m   Compiling[0m clap_derive v4.6.9
+[1m[92m   Compiling[0m polling v3.12.0
+[1m[92m   Compiling[0m xattr v1.7.0
+[1m[92m   Compiling[0m itertools v0.12.1
+[1m[92m   Compiling[0m spinning v0.1.1
+[1m[92m   Compiling[0m arc-swap v1.9.5
+[1m[92m   Compiling[0m remain v0.2.16
+[1m[92m   Compiling[0m is-docker v0.2.0
+[1m[92m   Compiling[0m serde_spanned v1.1.3
+[1m[92m   Compiling[0m mio v0.8.11
+[1m[92m   Compiling[0m thread_local v1.1.10
+[1m[92m   Compiling[0m to_method v1.1.0
+[1m[92m   Compiling[0m num-conv v0.2.2
+[1m[92m   Compiling[0m powerfmt v0.2.1
+[1m[92m   Compiling[0m time-core v0.1.9
+[1m[92m   Compiling[0m grid v0.17.0
+[1m[92m   Compiling[0m intmap v0.7.1
+[1m[92m   Compiling[0m gimli v0.34.1
+[1m[92m   Compiling[0m home v0.5.12
+[1m[92m   Compiling[0m deranged v0.5.9
+[1m[92m   Compiling[0m minimal-lexical v0.2.1
+[1m[92m   Compiling[0m pulldown-cmark v0.11.3
+[1m[92m   Compiling[0m toml_writer v1.2.0+spec-1.1.0
+[1m[92m   Compiling[0m toml v1.2.3+spec-1.1.0
+[1m[92m   Compiling[0m addr2line v0.27.1
+[1m[92m   Compiling[0m nom v7.1.3
+[1m[92m   Compiling[0m time v0.3.55
+[1m[92m   Compiling[0m alacritty_terminal v0.24.1-dev (https://github.com/alacritty/alacritty?rev=cacdb5bb3b72bad2c729227537979d95af75978f#cacdb5bb)
+[1m[92m   Compiling[0m taffy v0.8.3
+[1m[92m   Compiling[0m tracing-subscriber v0.3.0 (https://github.com/tokio-rs/tracing?rev=908cc432a5994f6e17c8f36e13c217dc40085704#908cc432)
+[1m[92m   Compiling[0m notify v5.2.0
+[1m[33mwarning[0m[1m: unused import: `BaseDirs`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-core/src/directory.rs:3:19
+  [1m[94m|[0m
+[1m[94m3[0m [1m[94m|[0m use directories::{BaseDirs, ProjectDirs};
+  [1m[94m|[0m                   [1m[33m^^^^^^^^[0m
+  [1m[94m|[0m
+  [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: use of deprecated struct `slotmap::HopSlotMap`: Use `SlotMap` or `DenseSlotMap` instead, the `HopSlotMap` is no longer maintained and will be removed in 2.0.[0m
+  [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-core/src/syntax/mod.rs:27:38
+   [1m[94m|[0m
+[1m[94m27[0m [1m[94m|[0m use slotmap::{DefaultKey as LayerId, HopSlotMap};
+   [1m[94m|[0m                                      [1m[33m^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+
+[1m[33mwarning[0m[1m: use of deprecated struct `slotmap::HopSlotMap`: Use `SlotMap` or `DenseSlotMap` instead, the `HopSlotMap` is no longer maintained and will be removed in 2.0.[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-core/src/syntax/mod.rs:461:13
+    [1m[94m|[0m
+[1m[94m461[0m [1m[94m|[0m     layers: HopSlotMap<LayerId, LanguageLayer>,
+    [1m[94m|[0m             [1m[33m^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated struct `slotmap::HopSlotMap`: Use `SlotMap` or `DenseSlotMap` instead, the `HopSlotMap` is no longer maintained and will be removed in 2.0.[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-core/src/syntax/mod.rs:487:26
+    [1m[94m|[0m
+[1m[94m487[0m [1m[94m|[0m         let mut layers = HopSlotMap::default();
+    [1m[94m|[0m                          [1m[33m^^^^^^^^^^[0m
+
+[1m[92m   Compiling[0m is-wsl v0.4.0
+[1m[92m   Compiling[0m tar v0.4.47
+[1m[92m   Compiling[0m clap v4.6.10
+[1m[92m   Compiling[0m grep-searcher v0.1.18
+[1m[92m   Compiling[0m floem_tiny_skia_renderer v0.2.0 (/home/runner/work/alapcex/alapcex/floem/tiny_skia)
+[1m[92m   Compiling[0m ignore v0.4.35
+[1m[33mwarning[0m: `lapce-core` (lib) generated 4 warnings (run `cargo fix --lib -p lapce-core` to apply 1 suggestion)
+[1m[92m   Compiling[0m darling v0.14.4
+[1m[92m   Compiling[0m floem_vger_renderer v0.2.0 (/home/runner/work/alapcex/alapcex/floem/vger)
+[1m[92m   Compiling[0m educe v0.6.0
+[1m[92m   Compiling[0m grep-regex v0.1.15
+[1m[92m   Compiling[0m psp-types v0.1.0 (https://github.com/lapce/psp-types?rev=f7fea28f59e7b2d6faa1034a21679ad49b3524ad#f7fea28f)
+[1m[92m   Compiling[0m getopts v0.2.24
+[1m[92m   Compiling[0m nucleo-matcher v0.3.1
+[1m[92m   Compiling[0m jsonrpc-lite v0.6.1
+[1m[92m   Compiling[0m floem_reactive v0.2.0 (/home/runner/work/alapcex/alapcex/floem/reactive)
+[1m[92m   Compiling[0m serde_spanned v0.6.9
+[1m[92m   Compiling[0m toml_datetime v0.6.11
+[1m[92m   Compiling[0m object v0.40.0
+[1m[92m   Compiling[0m pathdiff v0.2.3
+[1m[92m   Compiling[0m copypasta v0.10.2
+[1m[92m   Compiling[0m pulldown-cmark-escape v0.11.0
+[1m[92m   Compiling[0m dyn-clone v1.0.20
+[1m[92m   Compiling[0m unicase v2.10.0
+[1m[92m   Compiling[0m rustc-hash v2.1.5
+[1m[92m   Compiling[0m winnow v0.5.40
+[1m[92m   Compiling[0m toml_edit v0.20.7
+[1m[92m   Compiling[0m floem v0.2.0 (/home/runner/work/alapcex/alapcex/floem)
+[1m[33mwarning[0m[1m: unused import: `parking_lot::Mutex`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/clipboard.rs:1:5
+  [1m[94m|[0m
+[1m[94m1[0m [1m[94m|[0m use parking_lot::Mutex;
+  [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^[0m
+  [1m[94m|[0m
+  [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused import: `std::path::PathBuf`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/file_action.rs:1:5
+  [1m[94m|[0m
+[1m[94m1[0m [1m[94m|[0m use std::path::PathBuf;
+  [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `floem_reactive::Scope`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/file_action.rs:3:5
+  [1m[94m|[0m
+[1m[94m3[0m [1m[94m|[0m use floem_reactive::Scope;
+  [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `ext_event::create_ext_action`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/file_action.rs:6:5
+  [1m[94m|[0m
+[1m[94m6[0m [1m[94m|[0m     ext_event::create_ext_action,
+  [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `NamedKey`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/view.rs:8:32
+  [1m[94m|[0m
+[1m[94m8[0m [1m[94m|[0m     keyboard::{Key, Modifiers, NamedKey},
+  [1m[94m|[0m                                [1m[33m^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem_winit::keyboard::NamedKey::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:107:36
+    [1m[94m|[0m
+[1m[94m107[0m [1m[94m|[0m             "hyper" => (Key::Named(Hyper), PhysicalKey::Code(KeyCode::Hyper)),
+    [1m[94m|[0m                                    [1m[33m^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem_winit::keyboard::KeyCode::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:107:71
+    [1m[94m|[0m
+[1m[94m107[0m [1m[94m|[0m             "hyper" => (Key::Named(Hyper), PhysicalKey::Code(KeyCode::Hyper)),
+    [1m[94m|[0m                                                                       [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem_winit::keyboard::NamedKey::Super`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:108:36
+    [1m[94m|[0m
+[1m[94m108[0m [1m[94m|[0m             "super" => (Key::Named(Super), PhysicalKey::Code(KeyCode::MetaLeft)),
+    [1m[94m|[0m                                    [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem_winit::keyboard::KeyCode::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:723:44
+    [1m[94m|[0m
+[1m[94m723[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::Hyper) => f.write_str("Hyper"),
+    [1m[94m|[0m                                            [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem_winit::keyboard::KeyCode::Turbo`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:724:44
+    [1m[94m|[0m
+[1m[94m724[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::Turbo) => f.write_str("Turbo"),
+    [1m[94m|[0m                                            [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/inspector/view.rs:326:24
+    [1m[94m|[0m
+[1m[94m326[0m [1m[94m|[0m             .flex_grow(1.0)
+    [1m[94m|[0m                        [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+    [1m[94m= [0m[1mnote[0m: `#[warn(float_literal_f32_fallback)]` (part of `#[warn(future_incompatible)]`) on by default
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/inspector/view.rs:402:84
+    [1m[94m|[0m
+[1m[94m402[0m [1m[94m|[0m     let tree = tree.style(|s| s.height_full().min_width(0).flex_basis(0).flex_grow(1.0));
+    [1m[94m|[0m                                                                                    [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/inspector/view.rs:431:28
+    [1m[94m|[0m
+[1m[94m431[0m [1m[94m|[0m     .style(|s| s.flex_grow(1.0).size_full())
+    [1m[94m|[0m                            [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:109:75
+    [1m[94m|[0m
+[1m[94m109[0m [1m[94m|[0m                 static_label(format!("Frame #{i}")).style(|s| s.flex_grow(1.0)),
+    [1m[94m|[0m                                                                           [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:162:28
+    [1m[94m|[0m
+[1m[94m162[0m [1m[94m|[0m                 .flex_grow(1.0)
+    [1m[94m|[0m                            [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:217:81
+    [1m[94m|[0m
+[1m[94m217[0m [1m[94m|[0m                 .style(|s| s.height_full().min_width(0).flex_basis(0).flex_grow(1.0))
+    [1m[94m|[0m                                                                                 [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:238:24
+    [1m[94m|[0m
+[1m[94m238[0m [1m[94m|[0m             .flex_grow(1.0)
+    [1m[94m|[0m                        [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:243:59
+    [1m[94m|[0m
+[1m[94m243[0m [1m[94m|[0m         .style(|s| s.min_width(0).flex_basis(0).flex_grow(1.0));
+    [1m[94m|[0m                                                           [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:298:69
+    [1m[94m|[0m
+[1m[94m298[0m [1m[94m|[0m     .style(|s| s.width_full().min_height(0).flex_basis(0).flex_grow(1.0));
+    [1m[94m|[0m                                                                     [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+  [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/inspector/view.rs:74:72
+   [1m[94m|[0m
+[1m[94m74[0m [1m[94m|[0m                 .style(|s| s.flex_basis(0.0).min_height(0.0).flex_grow(1.0));
+   [1m[94m|[0m                                                                        [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/resizable.rs:390:60
+    [1m[94m|[0m
+[1m[94m390[0m [1m[94m|[0m                         .apply_if(is_last, |s| s.flex_grow(1.)),
+    [1m[94m|[0m                                                            [1m[33m^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/resizable.rs:406:60
+    [1m[94m|[0m
+[1m[94m406[0m [1m[94m|[0m                         .apply_if(is_last, |s| s.flex_grow(1.)),
+    [1m[94m|[0m                                                            [1m[33m^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/resizable.rs:439:60
+    [1m[94m|[0m
+[1m[94m439[0m [1m[94m|[0m                         .apply_if(is_last, |s| s.flex_grow(1.)),
+    [1m[94m|[0m                                                            [1m[33m^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/resizable.rs:455:60
+    [1m[94m|[0m
+[1m[94m455[0m [1m[94m|[0m                         .apply_if(is_last, |s| s.flex_grow(1.)),
+    [1m[94m|[0m                                                            [1m[33m^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: use of deprecated method `floem_winit::window::Window::set_ime_allowed`: use Window::request_ime_update instead[0m
+    [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/window_handle.rs:1050:36
+     [1m[94m|[0m
+[1m[94m1050[0m [1m[94m|[0m [1m[94m...[0m                   window.set_ime_allowed(allowed);
+     [1m[94m|[0m                              [1m[33m^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated method `floem_winit::window::Window::set_ime_cursor_area`: use Window::request_ime_update instead[0m
+    [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/window_handle.rs:1055:36
+     [1m[94m|[0m
+[1m[94m1055[0m [1m[94m|[0m [1m[94m...[0m                   window.set_ime_cursor_area(
+     [1m[94m|[0m                              [1m[33m^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: value assigned to `elapsed` is never read[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/animate.rs:860:17
+    [1m[94m|[0m
+[1m[94m860[0m [1m[94m|[0m                 mut elapsed,
+    [1m[94m|[0m                 [1m[33m^^^^^^^^^^^[0m [1m[33mthis value is reassigned later and never used[0m
+[1m[94m...[0m
+[1m[94m864[0m [1m[94m|[0m                 elapsed = duration;
+    [1m[94m|[0m                 [1m[94m------------------[0m [1m[94m`elapsed` is overwritten here before the previous value is read[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:718:17
+    [1m[94m|[0m
+[1m[94m624[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::MetaLeft) => match std::env::consts::OS {
+    [1m[94m|[0m                 [1m[94m------------------------------------[0m [1m[94mmatches all the relevant values[0m
+[1m[94m...[0m
+[1m[94m718[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::MetaLeft) => match std::env::consts::OS {
+    [1m[94m|[0m                 [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mno value can reach this[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unreachable_patterns)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+  [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/press.rs:47:23
+   [1m[94m|[0m
+[1m[94m46[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::MetaLeft)
+   [1m[94m|[0m                 [1m[94m------------------------------------[0m [1m[94mmatches all the relevant values[0m
+[1m[94m47[0m [1m[94m|[0m                     | PhysicalKey::Code(KeyCode::MetaLeft)
+   [1m[94m|[0m                       [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mno value can reach this[0m
+
+[1m[92m   Compiling[0m backtrace v0.3.77
+[1m[33mwarning[0m[1m: unused variable: `pos`[0m
+    [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/window_handle.rs:1025:60
+     [1m[94m|[0m
+[1m[94m1025[0m [1m[94m|[0m                     UpdateMessage::ShowContextMenu { menu, pos } => {
+     [1m[94m|[0m                                                            [1m[33m^^^[0m [1m[33mhelp: try ignoring the field: `pos: _`[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: variant `MenuAction` is never constructed[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/app.rs:122:5
+    [1m[94m|[0m
+[1m[94m101[0m [1m[94m|[0m pub(crate) enum AppUpdateEvent {
+    [1m[94m|[0m                 [1m[94m--------------[0m [1m[94mvariant in this enum[0m
+[1m[94m...[0m
+[1m[94m122[0m [1m[94m|[0m     MenuAction {
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: field `title` is never read[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/menu.rs:100:16
+    [1m[94m|[0m
+[1m[94m 98[0m [1m[94m|[0m pub struct MenuItem {
+    [1m[94m|[0m            [1m[94m--------[0m [1m[94mfield in this struct[0m
+[1m[94m 99[0m [1m[94m|[0m     pub(crate) id: String,
+[1m[94m100[0m [1m[94m|[0m     pub(crate) title: String,
+    [1m[94m|[0m                [1m[33m^^^^^[0m
+
+[1m[92m   Compiling[0m config v0.13.4
+[1m[92m   Compiling[0m nucleo v0.5.0
+[1m[92m   Compiling[0m structdesc v0.1.0 (https://github.com/lapce/structdesc?rev=bb56969f22fdb2c2d6c03f158fd4a2bdc983b659#bb56969f)
+[1m[92m   Compiling[0m open v5.4.5
+[1m[92m   Compiling[0m tracing-appender v0.2.0 (https://github.com/tokio-rs/tracing?rev=908cc432a5994f6e17c8f36e13c217dc40085704#908cc432)
+[1m[92m   Compiling[0m tempfile v3.27.0
+[1m[92m   Compiling[0m Inflector v0.11.4
+[1m[92m   Compiling[0m chrono v0.4.46
+[1m[92m   Compiling[0m zip v0.6.6
+[1m[33mwarning[0m: `floem` (lib) generated 32 warnings (run `cargo fix --lib -p floem` to apply 20 suggestions)
+[1m[92m   Compiling[0m tokio-native-tls v0.3.1
+[1m[92m   Compiling[0m hyper-tls v0.5.0
+[1m[92m   Compiling[0m reqwest v0.11.27
+[1m[92m   Compiling[0m wasi-experimental-http-wasmtime v0.10.0 (/home/runner/work/alapcex/alapcex/wasi-experimental-http/crates/wasi-experimental-http-wasmtime)
+[1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/wasi-experimental-http/crates/wasi-experimental-http-wasmtime/src/lib.rs:136:13
+    [1m[94m|[0m
+[1m[94m136[0m [1m[94m|[0m         let mut body = &mut st.responses.get_mut(&handle).unwrap().body;
+    [1m[94m|[0m             [1m[94m----[0m[1m[33m^^^^[0m
+    [1m[94m|[0m             [1m[94m|[0m
+    [1m[94m|[0m             [1m[94mhelp: remove this `mut`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `wasi-experimental-http-wasmtime` (lib) generated 1 warning (run `cargo fix --lib -p wasi-experimental-http-wasmtime` to apply 1 suggestion)
+[1m[92m   Compiling[0m git2 v0.21.0
+[1m[92m   Compiling[0m lapce-proxy v0.4.6 (/home/runner/work/alapcex/alapcex/lapce/lapce-proxy)
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:152:21
+    [1m[94m|[0m
+[1m[94m140[0m [1m[94m|[0m                     PTY_CHILD_EVENT_TOKEN => {
+    [1m[94m|[0m                     [1m[94m---------------------[0m [1m[94mmatches any value[0m
+[1m[94m...[0m
+[1m[94m152[0m [1m[94m|[0m                     PTY_READ_WRITE_TOKEN => {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^[0m [1m[33mno value can reach this[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unreachable_patterns)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:188:21
+    [1m[94m|[0m
+[1m[94m140[0m [1m[94m|[0m                     PTY_CHILD_EVENT_TOKEN => {
+    [1m[94m|[0m                     [1m[94m---------------------[0m [1m[94mmatches any value[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m                     _ => (),
+    [1m[94m|[0m                     [1m[33m^[0m [1m[33mno value can reach this[0m
+
+[1m[33mwarning[0m[1m: unused variable: `PTY_CHILD_EVENT_TOKEN`[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:140:21
+    [1m[94m|[0m
+[1m[94m140[0m [1m[94m|[0m                     PTY_CHILD_EVENT_TOKEN => {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_PTY_CHILD_EVENT_TOKEN`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `PTY_READ_WRITE_TOKEN`[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:152:21
+    [1m[94m|[0m
+[1m[94m152[0m [1m[94m|[0m                     PTY_READ_WRITE_TOKEN => {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_PTY_READ_WRITE_TOKEN`[0m
+
+[1m[33mwarning[0m[1m: variable `PTY_CHILD_EVENT_TOKEN` should have a snake case name[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:140:21
+    [1m[94m|[0m
+[1m[94m140[0m [1m[94m|[0m                     PTY_CHILD_EVENT_TOKEN => {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: convert the identifier to snake case: `pty_child_event_token`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+[1m[33mwarning[0m[1m: variable `PTY_READ_WRITE_TOKEN` should have a snake case name[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:152:21
+    [1m[94m|[0m
+[1m[94m152[0m [1m[94m|[0m                     PTY_READ_WRITE_TOKEN => {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: convert the identifier to snake case: `pty_read_write_token`[0m
+
+[1m[92m   Compiling[0m lapce-app v0.4.6 (/home/runner/work/alapcex/alapcex/lapce/lapce-app)
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::NamedKey::Super`: marked as legacy in the spec, use Meta instead[0m
+  [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:78:33
+   [1m[94m|[0m
+[1m[94m78[0m [1m[94m|[0m                     | NamedKey::Super
+   [1m[94m|[0m                                 [1m[33m^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::KeyCode::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:181:37
+    [1m[94m|[0m
+[1m[94m181[0m [1m[94m|[0m                 "hyper" => KeyCode::Hyper,
+    [1m[94m|[0m                                     [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::NamedKey::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:259:49
+    [1m[94m|[0m
+[1m[94m259[0m [1m[94m|[0m                 "hyper" => Key::Named(NamedKey::Hyper),
+    [1m[94m|[0m                                                 [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::KeyCode::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:602:48
+    [1m[94m|[0m
+[1m[94m602[0m [1m[94m|[0m                     PhysicalKey::Code(KeyCode::Hyper) => f.write_str("Hyper"),
+    [1m[94m|[0m                                                [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::KeyCode::Turbo`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:603:48
+    [1m[94m|[0m
+[1m[94m603[0m [1m[94m|[0m                     PhysicalKey::Code(KeyCode::Turbo) => f.write_str("Turbo"),
+    [1m[94m|[0m                                                [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::NamedKey::Super`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:675:31
+    [1m[94m|[0m
+[1m[94m675[0m [1m[94m|[0m                     NamedKey::Super => f.write_str("Meta"),
+    [1m[94m|[0m                               [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused variable: `res`[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/app/logging.rs:140:9
+    [1m[94m|[0m
+[1m[94m140[0m [1m[94m|[0m     let res = std::process::Command::new("notify-send")
+    [1m[94m|[0m         [1m[33m^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_res`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+  [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:65:23
+   [1m[94m|[0m
+[1m[94m64[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::MetaLeft)
+   [1m[94m|[0m                 [1m[94m------------------------------------[0m [1m[94mmatches all the relevant values[0m
+[1m[94m65[0m [1m[94m|[0m                     | PhysicalKey::Code(KeyCode::MetaLeft)
+   [1m[94m|[0m                       [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mno value can reach this[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unreachable_patterns)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:597:21
+    [1m[94m|[0m
+[1m[94m431[0m [1m[94m|[0m                     PhysicalKey::Code(KeyCode::MetaLeft) => f.write_str("Meta"),
+    [1m[94m|[0m                     [1m[94m------------------------------------[0m [1m[94mmatches all the relevant values[0m
+[1m[94m...[0m
+[1m[94m597[0m [1m[94m|[0m                     PhysicalKey::Code(KeyCode::MetaLeft) => match std::env::consts::OS {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mno value can reach this[0m
+
+[1m[33mwarning[0m: `lapce-proxy` (lib) generated 6 warnings (run `cargo fix --lib -p lapce-proxy` to apply 2 suggestions)
+[1m[33mwarning[0m: `lapce-app` (lib) generated 9 warnings (run `cargo fix --lib -p lapce-app` to apply 1 suggestion)
+[1m[92m   Compiling[0m lapce-android v0.1.0 (/home/runner/work/alapcex/alapcex/lapce-android)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 5m 48s
+    Building x86_64 (x86_64-linux-android)
+[1m[92m   Compiling[0m serde_core v1.0.230
+[1m[92m   Compiling[0m libc v0.2.191
+[1m[92m   Compiling[0m cfg-if v1.0.5
+[1m[92m   Compiling[0m serde v1.0.230
+[1m[92m   Compiling[0m log v0.4.35
+[1m[92m   Compiling[0m once_cell v1.21.4
+[1m[92m   Compiling[0m memchr v2.8.4
+[1m[92m   Compiling[0m equivalent v1.0.3
+[1m[92m   Compiling[0m hashbrown v0.17.2
+[1m[92m   Compiling[0m scopeguard v1.2.0
+[1m[92m   Compiling[0m pin-project-lite v0.2.19
+[1m[92m   Compiling[0m errno v0.3.15
+[1m[92m   Compiling[0m itoa v1.0.19
+[1m[92m   Compiling[0m allocator-api2 v0.2.22
+[1m[92m   Compiling[0m zerofrom v0.1.8
+[1m[92m   Compiling[0m stable_deref_trait v1.2.1
+[1m[92m   Compiling[0m thiserror v1.0.69
+[1m[92m   Compiling[0m yoke v0.8.4
+[1m[92m   Compiling[0m crc32fast v1.5.6
+[1m[92m   Compiling[0m zerocopy v0.8.66
+[1m[92m   Compiling[0m lock_api v0.4.14
+[1m[92m   Compiling[0m parking_lot_core v0.9.12
+[1m[92m   Compiling[0m getrandom v0.4.4
+[1m[92m   Compiling[0m rustc-hash v1.1.0
+[1m[92m   Compiling[0m rustix v1.1.6
+[1m[92m   Compiling[0m crossbeam-utils v0.8.23
+[1m[92m   Compiling[0m linux-raw-sys v0.12.1
+[1m[92m   Compiling[0m bytemuck v1.25.2
+[1m[92m   Compiling[0m ahash v0.8.17
+[1m[92m   Compiling[0m simdutf8 v0.1.5
+[1m[92m   Compiling[0m futures-core v0.3.34
+[1m[92m   Compiling[0m bitflags v2.13.2
+[1m[92m   Compiling[0m indexmap v2.15.0
+[1m[92m   Compiling[0m smallvec v1.16.6
+[1m[92m   Compiling[0m rustix v0.38.44
+[1m[92m   Compiling[0m parking_lot v0.12.5
+[1m[92m   Compiling[0m anyhow v1.0.105
+[1m[92m   Compiling[0m linux-raw-sys v0.4.15
+[1m[92m   Compiling[0m android_system_properties v0.1.7
+[1m[92m   Compiling[0m either v1.19.0
+[1m[92m   Compiling[0m zerovec v0.11.9
+[1m[92m   Compiling[0m cranelift-entity v0.101.4
+[1m[92m   Compiling[0m tracing-core v0.1.37
+[1m[92m   Compiling[0m hashbrown v0.14.5
+[1m[92m   Compiling[0m futures-io v0.3.34
+[1m[92m   Compiling[0m typenum v1.20.1
+[1m[92m   Compiling[0m target-lexicon v0.12.16
+[1m[92m   Compiling[0m tracing v0.1.45
+[1m[92m   Compiling[0m jni-sys v0.4.1
+[1m[92m   Compiling[0m gimli v0.28.1
+[1m[92m   Compiling[0m getrandom v0.2.17
+[1m[92m   Compiling[0m futures-sink v0.3.34
+[1m[92m   Compiling[0m simd-adler32 v0.3.10
+[1m[92m   Compiling[0m semver v1.0.28
+[1m[92m   Compiling[0m jni-sys v0.3.1
+[1m[92m   Compiling[0m rand_core v0.6.4
+[1m[92m   Compiling[0m zmij v1.0.23
+[1m[92m   Compiling[0m aho-corasick v1.1.5
+[1m[92m   Compiling[0m arrayvec v0.7.9
+[1m[92m   Compiling[0m regex-syntax v0.8.12
+[1m[92m   Compiling[0m adler2 v2.0.1
+[1m[92m   Compiling[0m libm v0.2.16
+[1m[92m   Compiling[0m regex-automata v0.4.19
+[1m[92m   Compiling[0m futures-channel v0.3.34
+[1m[92m   Compiling[0m tinystr v0.8.5
+[1m[92m   Compiling[0m serde_json v1.0.157
+[1m[92m   Compiling[0m litemap v0.8.3
+[1m[92m   Compiling[0m futures-task v0.3.34
+[1m[92m   Compiling[0m utf_types v1.0.0
+[1m[92m   Compiling[0m writeable v0.6.4
+[1m[92m   Compiling[0m bumpalo v3.20.4
+[1m[92m   Compiling[0m slab v0.4.12
+[1m[92m   Compiling[0m futures-util v0.3.34
+[1m[92m   Compiling[0m thiserror v2.0.21
+[1m[92m   Compiling[0m icu_locale_core v2.4.0
+[1m[92m   Compiling[0m utf8_iter v1.1.0
+[1m[92m   Compiling[0m io-lifetimes v2.0.4
+[1m[92m   Compiling[0m slotmap v1.1.1
+[1m[92m   Compiling[0m generic-array v0.14.7
+[1m[92m   Compiling[0m num-traits v0.2.19
+[1m[92m   Compiling[0m miniz_oxide v0.9.1
+[1m[92m   Compiling[0m wasmparser v0.115.0
+[1m[92m   Compiling[0m zerotrie v0.2.5
+[1m[92m   Compiling[0m potential_utf v0.1.6
+[1m[92m   Compiling[0m slice-group-by v0.3.1
+[1m[92m   Compiling[0m bitflags v1.3.2
+[1m[92m   Compiling[0m raw-window-handle v0.6.2
+[1m[92m   Compiling[0m arbitrary v1.5.0
+[1m[92m   Compiling[0m icu_normalizer_data v2.4.0
+[1m[92m   Compiling[0m crossbeam-epoch v0.9.21
+[1m[92m   Compiling[0m icu_properties_data v2.4.0
+[1m[92m   Compiling[0m regalloc2 v0.9.3 (https://github.com/bytecodealliance/regalloc2?rev=5d79e12d0a93b10fc181f4da409b4671dd365228#5d79e12d)
+[1m[92m   Compiling[0m cranelift-control v0.101.4
+[1m[92m   Compiling[0m icu_provider v2.4.0
+[1m[92m   Compiling[0m encoding_rs v0.8.44
+[1m[92m   Compiling[0m icu_collections v2.4.0
+[1m[92m   Compiling[0m cranelift-codegen v0.101.4
+[1m[92m   Compiling[0m wasmtime-types v14.0.4
+[1m[92m   Compiling[0m openssl-sys v0.9.118
+[1m[92m   Compiling[0m wasmparser v0.121.2
+[1m[92m   Compiling[0m object v0.32.2
+[1m[92m   Compiling[0m cranelift-bforest v0.101.4
+[1m[92m   Compiling[0m signal-hook-registry v1.4.9
+[1m[92m   Compiling[0m cranelift-codegen-shared v0.101.4
+[1m[92m   Compiling[0m unicode-segmentation v1.14.0
+[1m[92m   Compiling[0m bytes v1.12.2
+[1m[92m   Compiling[0m core_detect v1.0.0
+[1m[92m   Compiling[0m leb128 v0.2.7
+[1m[92m   Compiling[0m wasm-encoder v0.35.0
+[1m[92m   Compiling[0m io-extras v0.18.4
+[1m[92m   Compiling[0m wasmprinter v0.2.80
+[1m[92m   Compiling[0m crossbeam-deque v0.8.8
+[1m[92m   Compiling[0m zstd-sys v2.2.0+zstd.1.6.0
+[1m[92m   Compiling[0m flate2 v1.1.11
+[1m[92m   Compiling[0m ppv-lite86 v0.2.21
+[1m[92m   Compiling[0m memmap2 v0.9.12
+[1m[92m   Compiling[0m libloading v0.8.9
+[1m[92m   Compiling[0m unicode-width v0.1.14
+[1m[92m   Compiling[0m ambient-authority v0.0.2
+[1m[92m   Compiling[0m ipnet v2.12.3
+[1m[92m   Compiling[0m wasmtime-component-util v14.0.4
+[1m[92m   Compiling[0m wasmtime-environ v14.0.4
+[1m[92m   Compiling[0m cap-primitives v2.0.2
+[1m[92m   Compiling[0m rand_chacha v0.3.1
+[1m[92m   Compiling[0m icu_normalizer v2.4.0
+[1m[92m   Compiling[0m icu_properties v2.4.0
+[1m[92m   Compiling[0m fs-set-times v0.20.4
+[1m[92m   Compiling[0m crypto-common v0.1.7
+[1m[92m   Compiling[0m block-buffer v0.10.4
+[1m[92m   Compiling[0m core_maths v0.1.1
+[1m[92m   Compiling[0m socket2 v0.6.7
+[1m[92m   Compiling[0m mio v1.2.6
+[1m[92m   Compiling[0m percent-encoding v2.3.2
+[1m[92m   Compiling[0m foldhash v0.1.5
+[1m[92m   Compiling[0m unicode-width v0.2.3
+[1m[92m   Compiling[0m maybe-owned v0.3.4
+[1m[92m   Compiling[0m tokio v1.54.2
+[1m[92m   Compiling[0m hashbrown v0.15.5
+[1m[92m   Compiling[0m form_urlencoded v1.2.3
+[1m[92m   Compiling[0m rayon-core v1.13.0
+[1m[92m   Compiling[0m zstd-safe v5.0.2+zstd.1.5.2
+[1m[92m   Compiling[0m memoffset v0.9.1
+[1m[92m   Compiling[0m wasmtime-fiber v14.0.4
+[1m[92m   Compiling[0m ttf-parser v0.25.1
+[1m[92m   Compiling[0m digest v0.10.7
+[1m[92m   Compiling[0m idna_adapter v1.2.2
+[1m[92m   Compiling[0m rand v0.8.8
+[1m[92m   Compiling[0m cursor-icon v1.2.0
+[1m[92m   Compiling[0m wasmtime-asm-macros v14.0.4
+[1m[92m   Compiling[0m cpufeatures v0.2.17
+[1m[92m   Compiling[0m bit-vec v0.8.0
+[1m[92m   Compiling[0m leb128fmt v0.1.0
+[1m[92m   Compiling[0m base64 v0.21.7
+[1m[92m   Compiling[0m byteorder v1.5.1
+[1m[92m   Compiling[0m unicode-script v0.5.9
+[1m[92m   Compiling[0m tinyvec v1.13.3
+[1m[92m   Compiling[0m unicode-properties v0.1.5
+[1m[92m   Compiling[0m termcolor v1.4.1
+[1m[92m   Compiling[0m codespan-reporting v0.11.1
+[1m[92m   Compiling[0m cap-std v2.0.2
+[1m[92m   Compiling[0m khronos-egl v6.0.0
+[1m[92m   Compiling[0m wasm-encoder v0.264.0
+[1m[92m   Compiling[0m ash v0.38.0+1.3.281
+[1m[92m   Compiling[0m cpp_demangle v0.3.5
+[1m[92m   Compiling[0m bit-set v0.8.0
+[1m[92m   Compiling[0m sha2 v0.10.9
+[1m[92m   Compiling[0m naga v24.0.0
+[1m[92m   Compiling[0m strum v0.26.3
+[1m[92m   Compiling[0m wasmtime-runtime v14.0.4
+[1m[92m   Compiling[0m idna v1.1.0
+[1m[92m   Compiling[0m num_enum v0.7.6
+[1m[92m   Compiling[0m cranelift-frontend v0.101.4
+[1m[92m   Compiling[0m cranelift-native v0.101.4
+[1m[92m   Compiling[0m wasmtime-jit-debug v14.0.4
+[1m[92m   Compiling[0m ndk-sys v0.6.0+11769913
+[1m[92m   Compiling[0m miniz_oxide v0.8.9
+[1m[92m   Compiling[0m fdeflate v0.3.7
+[1m[92m   Compiling[0m memfd v0.6.6
+[1m[92m   Compiling[0m itertools v0.10.5
+[1m[92m   Compiling[0m toml v0.5.11
+[1m[92m   Compiling[0m bincode v1.3.3
+[1m[92m   Compiling[0m gpu-alloc-types v0.3.1
+[1m[92m   Compiling[0m gpu-descriptor-types v0.2.0
+[1m[92m   Compiling[0m spirv v0.3.0+sdk-1.3.268.0
+[1m[92m   Compiling[0m font-types v0.12.7
+[1m[92m   Compiling[0m dirs-sys-next v0.1.2
+[1m[92m   Compiling[0m unicode-xid v0.2.6
+[1m[92m   Compiling[0m hexf-parse v0.2.1
+[1m[92m   Compiling[0m wasmtime-wmemcheck v14.0.4
+[1m[92m   Compiling[0m rustc-demangle v0.1.28
+[1m[92m   Compiling[0m float-cmp v0.9.0
+[1m[92m   Compiling[0m sptr v0.3.2
+[1m[92m   Compiling[0m uuid v1.29.3
+[1m[92m   Compiling[0m foldhash v0.2.0
+[1m[92m   Compiling[0m wasmtime-cache v14.0.4
+[1m[92m   Compiling[0m read-fonts v0.47.0
+[1m[92m   Compiling[0m debugid v0.8.0
+[1m[92m   Compiling[0m strict-num v0.1.1
+[1m[92m   Compiling[0m jni v0.22.5
+[1m[92m   Compiling[0m directories-next v2.0.0
+[1m[92m   Compiling[0m cranelift-wasm v0.101.4
+[1m[92m   Compiling[0m gpu-descriptor v0.3.2
+[1m[92m   Compiling[0m gpu-alloc v0.6.2
+[1m[92m   Compiling[0m ndk v0.9.0
+[1m[92m   Compiling[0m wgpu-hal v24.0.4
+[1m[92m   Compiling[0m wasmtime-cranelift-shared v14.0.4
+[1m[92m   Compiling[0m rayon v1.12.0
+[1m[92m   Compiling[0m url v2.5.9
+[1m[92m   Compiling[0m zstd v0.11.2+zstd.1.5.2
+[1m[92m   Compiling[0m wast v264.0.0
+[1m[92m   Compiling[0m fxhash v0.2.1
+[1m[92m   Compiling[0m ordered-float v4.6.0
+[1m[92m   Compiling[0m futures-executor v0.3.34
+[1m[92m   Compiling[0m regex v1.13.2
+[1m[92m   Compiling[0m ndk-sys v0.5.0+25.2.9519653
+[1m[92m   Compiling[0m addr2line v0.21.0
+[1m[92m   Compiling[0m kurbo v0.11.3
+[1m[92m   Compiling[0m wgpu-types v24.0.0
+[1m[92m   Compiling[0m simd_cesu8 v1.2.1
+[1m[92m   Compiling[0m wasmtime-jit-icache-coherence v14.0.4
+[1m[92m   Compiling[0m arrayref v0.3.9
+[1m[92m   Compiling[0m renderdoc-sys v1.1.0
+[1m[92m   Compiling[0m base64 v0.22.1
+[1m[92m   Compiling[0m foreign-types-shared v0.1.1
+[1m[92m   Compiling[0m fnv v1.0.7
+[1m[92m   Compiling[0m glow v0.16.0
+[1m[92m   Compiling[0m unicode-bidi v0.3.18
+[1m[92m   Compiling[0m profiling v1.0.18
+[1m[92m   Compiling[0m http v0.2.12
+[1m[92m   Compiling[0m foreign-types v0.3.2
+[1m[92m   Compiling[0m tiny-skia-path v0.11.4
+[1m[92m   Compiling[0m android-activity v0.6.1
+[1m[92m   Compiling[0m wasmtime-jit v14.0.4
+[1m[92m   Compiling[0m wgpu-core v24.0.5
+[1m[92m   Compiling[0m futures v0.3.34
+[1m[92m   Compiling[0m fxprof-processed-profile v0.6.0
+[1m[92m   Compiling[0m wat v1.264.0
+[1m[92m   Compiling[0m skrifa v0.50.0
+[1m[92m   Compiling[0m wasmtime-cranelift v14.0.4
+[1m[92m   Compiling[0m keyboard-types v0.8.3
+[1m[92m   Compiling[0m dpi v0.1.2 (/home/runner/work/alapcex/alapcex/winit/dpi)
+[1m[92m   Compiling[0m smol_str v0.3.7
+[1m[92m   Compiling[0m tracing-core v0.2.0 (https://github.com/tokio-rs/tracing?rev=908cc432a5994f6e17c8f36e13c217dc40085704#908cc432)
+[1m[92m   Compiling[0m unicode-ccc v0.2.0
+[1m[92m   Compiling[0m siphasher v1.0.5
+[1m[92m   Compiling[0m zeno v0.3.3
+[1m[92m   Compiling[0m ttf-parser v0.20.0
+[1m[92m   Compiling[0m unicode-bidi-mirroring v0.4.0
+[1m[92m   Compiling[0m yazi v0.2.2
+[1m[92m   Compiling[0m unicode-ccc v0.4.0
+[1m[92m   Compiling[0m byteorder-lite v0.1.0
+[1m[92m   Compiling[0m quick-error v2.0.1
+[1m[92m   Compiling[0m android-properties v0.2.2
+[1m[92m   Compiling[0m ttf-parser v0.21.1
+[1m[92m   Compiling[0m ndk-context v0.1.1
+[1m[92m   Compiling[0m unicode-bidi-mirroring v0.2.0
+[1m[92m   Compiling[0m rustybuzz v0.14.1
+[1m[92m   Compiling[0m fontdb v0.16.2
+[1m[92m   Compiling[0m image-webp v0.2.5
+[1m[92m   Compiling[0m swash v0.2.11
+[1m[92m   Compiling[0m rustybuzz v0.20.1
+[1m[92m   Compiling[0m httparse v1.10.1
+[1m[92m   Compiling[0m wasi-common v14.0.4
+[1m[92m   Compiling[0m svgtypes v0.15.3
+[1m[92m   Compiling[0m floem-winit-core v25.10.0 (/home/runner/work/alapcex/alapcex/winit/winit-core)
+[1m[92m   Compiling[0m wgpu v24.0.5
+[1m[92m   Compiling[0m wasmtime v14.0.4
+[1m[92m   Compiling[0m png v0.17.16
+[1m[92m   Compiling[0m tokio-util v0.7.20
+[1m[92m   Compiling[0m fontdb v0.23.0
+[1m[92m   Compiling[0m iana-time-zone v0.1.65
+[1m[92m   Compiling[0m serde_bytes v0.11.19
+[1m[92m   Compiling[0m sys-locale v0.3.2
+[1m[92m   Compiling[0m simplecss v0.2.2
+[1m[92m   Compiling[0m parking v2.2.1
+[1m[92m   Compiling[0m color_quant v1.1.0
+[1m[92m   Compiling[0m data-url v0.3.2
+[1m[92m   Compiling[0m zune-core v0.4.12
+[1m[92m   Compiling[0m pico-args v0.5.0
+[1m[92m   Compiling[0m bytecount v0.6.9
+[1m[92m   Compiling[0m rangemap v1.9.0
+[1m[92m   Compiling[0m try-lock v0.2.5
+[1m[92m   Compiling[0m roxmltree v0.20.0
+[1m[92m   Compiling[0m openssl-probe v0.2.2
+[1m[92m   Compiling[0m imagesize v0.13.0
+[1m[92m   Compiling[0m unicode-vo v0.1.0
+[1m[92m   Compiling[0m xmlwriter v0.1.0
+[1m[92m   Compiling[0m self_cell v1.3.0
+[1m[92m   Compiling[0m smol_str v0.2.2
+[1m[92m   Compiling[0m static_assertions v1.1.0
+[1m[92m   Compiling[0m weezl v0.1.12
+[1m[92m   Compiling[0m unicode-linebreak v0.1.5
+[1m[92m   Compiling[0m cosmic-text v0.14.2
+[1m[92m   Compiling[0m gif v0.13.3
+[1m[92m   Compiling[0m cap-fs-ext v2.0.2
+[1m[92m   Compiling[0m usvg v0.45.1
+[1m[92m   Compiling[0m system-interface v0.26.1
+[1m[92m   Compiling[0m want v0.3.2
+[1m[92m   Compiling[0m wiggle v14.0.4
+[1m[92m   Compiling[0m lapce-xi-rope v0.3.2
+[1m[92m   Compiling[0m zune-jpeg v0.4.21
+[1m[92m   Compiling[0m event-listener v5.4.2
+[1m[92m   Compiling[0m linebender_resource_handle v0.1.1
+[1m[92m   Compiling[0m floem-winit v25.10.0 (/home/runner/work/alapcex/alapcex/winit/winit)
+[1m[92m   Compiling[0m libz-sys v1.1.33
+[1m[92m   Compiling[0m h2 v0.3.27
+[1m[92m   Compiling[0m tiny-skia v0.11.4
+[1m[92m   Compiling[0m floem-winit-android v25.10.0 (/home/runner/work/alapcex/alapcex/winit/winit-android)
+[1m[92m   Compiling[0m http-body v0.4.6
+[1m[92m   Compiling[0m cap-rand v2.0.2
+[1m[92m   Compiling[0m bstr v1.14.0
+[1m[92m   Compiling[0m color v0.3.3
+[1m[92m   Compiling[0m crossbeam-channel v0.5.17
+[1m[92m   Compiling[0m rgb v0.8.53
+[1m[92m   Compiling[0m socket2 v0.5.10
+[1m[92m   Compiling[0m httpdate v1.0.4
+[1m[92m   Compiling[0m tower-service v0.3.3
+[1m[92m   Compiling[0m fastrand v2.5.0
+[1m[92m   Compiling[0m lazy_static v1.5.1
+[1m[92m   Compiling[0m hyper v0.14.32
+[1m[92m   Compiling[0m inotify-sys v0.1.8
+[1m[92m   Compiling[0m filetime v0.2.30
+[1m[92m   Compiling[0m lsp-types v0.95.1 (https://github.com/lapce/lsp-types?rev=feaa1e2ec80975c9dadd400a238ceacf071058e6#feaa1e2e)
+[1m[92m   Compiling[0m tree-sitter v0.22.6
+[1m[92m   Compiling[0m resvg v0.45.1
+[1m[92m   Compiling[0m peniko v0.4.1
+[1m[92m   Compiling[0m strum v0.27.2
+[1m[92m   Compiling[0m event-listener-strategy v0.5.4
+[1m[92m   Compiling[0m cap-time-ext v2.0.2
+[1m[92m   Compiling[0m bitmaps v2.1.0
+[1m[92m   Compiling[0m itertools v0.14.0
+[1m[92m   Compiling[0m concurrent-queue v2.5.0
+[1m[92m   Compiling[0m same-file v1.0.6
+[1m[92m   Compiling[0m zune-core v0.5.5
+[1m[92m   Compiling[0m ryu v1.0.23
+[1m[92m   Compiling[0m atomic-waker v1.1.2
+[1m[92m   Compiling[0m pxfm v0.2.2
+[1m[92m   Compiling[0m piper v0.2.5
+[1m[92m   Compiling[0m serde_urlencoded v0.7.1
+[1m[92m   Compiling[0m wasmtime-wasi v14.0.4
+[1m[92m   Compiling[0m signal-hook v0.3.18
+[1m[92m   Compiling[0m zune-jpeg v0.5.17
+[1m[92m   Compiling[0m wasi-cap-std-sync v14.0.4
+[1m[92m   Compiling[0m moxcms v0.8.2
+[1m[92m   Compiling[0m walkdir v2.5.1
+[1m[92m   Compiling[0m tracing v0.2.0 (https://github.com/tokio-rs/tracing?rev=908cc432a5994f6e17c8f36e13c217dc40085704#908cc432)
+[1m[92m   Compiling[0m async-channel v2.5.0
+[1m[92m   Compiling[0m floem-editor-core v0.2.0 (/home/runner/work/alapcex/alapcex/floem/editor-core)
+[1m[92m   Compiling[0m sized-chunks v0.6.5
+[1m[92m   Compiling[0m floem_renderer v0.2.0 (/home/runner/work/alapcex/alapcex/floem/renderer)
+[1m[92m   Compiling[0m tracing-log v0.2.0 (https://github.com/tokio-rs/tracing?rev=908cc432a5994f6e17c8f36e13c217dc40085704#908cc432)
+[1m[92m   Compiling[0m cap-net-ext v2.0.2
+[1m[92m   Compiling[0m png v0.18.1
+[1m[92m   Compiling[0m tokio-socks v0.5.3
+[1m[92m   Compiling[0m fontdue v0.9.5
+[1m[92m   Compiling[0m rustls-pemfile v1.0.4
+[1m[92m   Compiling[0m euclid v0.22.14
+[1m[92m   Compiling[0m rand_xoshiro v0.6.0
+[1m[92m   Compiling[0m futures-lite v2.7.0
+[1m[92m   Compiling[0m dirs-sys v0.3.7
+[1m[92m   Compiling[0m grep-matcher v0.1.10
+[1m[92m   Compiling[0m overload v0.1.1
+[1m[92m   Compiling[0m async-task v4.8.0
+[1m[92m   Compiling[0m sync_wrapper v0.1.2
+[1m[92m   Compiling[0m rect_packer v0.2.1
+[1m[92m   Compiling[0m anstyle v1.0.15
+[1m[92m   Compiling[0m clap_lex v1.1.2
+[1m[92m   Compiling[0m human-sort v0.2.2 (https://github.com/dragazo/human-sort?rev=1e74db1e09e8194ba88ad983723cf6f8b0c365da#1e74db1e)
+[1m[92m   Compiling[0m utf8parse v0.2.2
+[1m[92m   Compiling[0m winnow v1.0.5
+[1m[92m   Compiling[0m mime v0.3.18
+[1m[92m   Compiling[0m vte v0.13.1
+[1m[92m   Compiling[0m toml_parser v1.1.7+spec-1.1.0
+[1m[92m   Compiling[0m lapce-rpc v0.4.6 (/home/runner/work/alapcex/alapcex/lapce/lapce-rpc)
+[1m[92m   Compiling[0m clap_builder v4.6.10
+[1m[92m   Compiling[0m blocking v1.7.0
+[1m[92m   Compiling[0m floem-vger v0.3.1 (https://github.com/lapce/vger-rs.git?rev=3206d47ec1e30b645ddcb0687036ba3e1f0d98ec#3206d47e)
+[1m[92m   Compiling[0m nu-ansi-term v0.46.0
+[1m[92m   Compiling[0m include_dir v0.7.4
+[1m[92m   Compiling[0m im v15.1.0
+[1m[92m   Compiling[0m im-rc v15.1.0
+[1m[92m   Compiling[0m directories v4.0.1
+[1m[92m   Compiling[0m lapce-core v0.4.6 (/home/runner/work/alapcex/alapcex/lapce/lapce-core)
+[1m[33mwarning[0m: lapce-core@0.4.6: Compiling meta: ReleaseInfo { version: "0.4.6+Nightly.48c9364", branch: "Nightly" }
+[1m[92m   Compiling[0m interprocess v1.2.1
+[1m[92m   Compiling[0m image v0.25.10
+[1m[92m   Compiling[0m inotify v0.9.6
+[1m[92m   Compiling[0m sharded-slab v0.1.7
+[1m[92m   Compiling[0m globset v0.4.22
+[1m[92m   Compiling[0m softbuffer v0.4.8
+[1m[92m   Compiling[0m encoding_rs_io v0.1.8
+[1m[92m   Compiling[0m rustix-openpty v0.1.1
+[1m[92m   Compiling[0m polling v3.12.0
+[1m[92m   Compiling[0m xattr v1.7.0
+[1m[92m   Compiling[0m itertools v0.12.1
+[1m[92m   Compiling[0m toml_datetime v1.1.3+spec-1.1.0
+[1m[92m   Compiling[0m serde_spanned v1.1.3
+[1m[92m   Compiling[0m spinning v0.1.1
+[1m[92m   Compiling[0m arc-swap v1.9.5
+[1m[92m   Compiling[0m mio v0.8.11
+[1m[92m   Compiling[0m is-docker v0.2.0
+[1m[92m   Compiling[0m thread_local v1.1.10
+[1m[92m   Compiling[0m toml_writer v1.2.0+spec-1.1.0
+[1m[92m   Compiling[0m grid v0.17.0
+[1m[92m   Compiling[0m gimli v0.34.1
+[1m[92m   Compiling[0m intmap v0.7.1
+[1m[92m   Compiling[0m num-conv v0.2.2
+[1m[92m   Compiling[0m powerfmt v0.2.1
+[1m[92m   Compiling[0m minimal-lexical v0.2.1
+[1m[92m   Compiling[0m time-core v0.1.9
+[1m[92m   Compiling[0m deranged v0.5.9
+[1m[92m   Compiling[0m home v0.5.12
+[1m[92m   Compiling[0m to_method v1.1.0
+[1m[92m   Compiling[0m alacritty_terminal v0.24.1-dev (https://github.com/alacritty/alacritty?rev=cacdb5bb3b72bad2c729227537979d95af75978f#cacdb5bb)
+[1m[92m   Compiling[0m pulldown-cmark v0.11.3
+[1m[92m   Compiling[0m time v0.3.55
+[1m[92m   Compiling[0m addr2line v0.27.1
+[1m[92m   Compiling[0m nom v7.1.3
+[1m[92m   Compiling[0m taffy v0.8.3
+[1m[92m   Compiling[0m toml v1.2.3+spec-1.1.0
+[1m[33mwarning[0m[1m: unused import: `BaseDirs`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-core/src/directory.rs:3:19
+  [1m[94m|[0m
+[1m[94m3[0m [1m[94m|[0m use directories::{BaseDirs, ProjectDirs};
+  [1m[94m|[0m                   [1m[33m^^^^^^^^[0m
+  [1m[94m|[0m
+  [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: use of deprecated struct `slotmap::HopSlotMap`: Use `SlotMap` or `DenseSlotMap` instead, the `HopSlotMap` is no longer maintained and will be removed in 2.0.[0m
+  [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-core/src/syntax/mod.rs:27:38
+   [1m[94m|[0m
+[1m[94m27[0m [1m[94m|[0m use slotmap::{DefaultKey as LayerId, HopSlotMap};
+   [1m[94m|[0m                                      [1m[33m^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+
+[1m[33mwarning[0m[1m: use of deprecated struct `slotmap::HopSlotMap`: Use `SlotMap` or `DenseSlotMap` instead, the `HopSlotMap` is no longer maintained and will be removed in 2.0.[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-core/src/syntax/mod.rs:461:13
+    [1m[94m|[0m
+[1m[94m461[0m [1m[94m|[0m     layers: HopSlotMap<LayerId, LanguageLayer>,
+    [1m[94m|[0m             [1m[33m^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated struct `slotmap::HopSlotMap`: Use `SlotMap` or `DenseSlotMap` instead, the `HopSlotMap` is no longer maintained and will be removed in 2.0.[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-core/src/syntax/mod.rs:487:26
+    [1m[94m|[0m
+[1m[94m487[0m [1m[94m|[0m         let mut layers = HopSlotMap::default();
+    [1m[94m|[0m                          [1m[33m^^^^^^^^^^[0m
+
+[1m[92m   Compiling[0m tracing-subscriber v0.3.0 (https://github.com/tokio-rs/tracing?rev=908cc432a5994f6e17c8f36e13c217dc40085704#908cc432)
+[1m[92m   Compiling[0m is-wsl v0.4.0
+[1m[92m   Compiling[0m notify v5.2.0
+[1m[92m   Compiling[0m tar v0.4.47
+[1m[33mwarning[0m: `lapce-core` (lib) generated 4 warnings (run `cargo fix --lib -p lapce-core` to apply 1 suggestion)
+[1m[92m   Compiling[0m clap v4.6.10
+[1m[92m   Compiling[0m grep-searcher v0.1.18
+[1m[92m   Compiling[0m floem_tiny_skia_renderer v0.2.0 (/home/runner/work/alapcex/alapcex/floem/tiny_skia)
+[1m[92m   Compiling[0m ignore v0.4.35
+[1m[92m   Compiling[0m floem_vger_renderer v0.2.0 (/home/runner/work/alapcex/alapcex/floem/vger)
+[1m[92m   Compiling[0m grep-regex v0.1.15
+[1m[92m   Compiling[0m psp-types v0.1.0 (https://github.com/lapce/psp-types?rev=f7fea28f59e7b2d6faa1034a21679ad49b3524ad#f7fea28f)
+[1m[92m   Compiling[0m getopts v0.2.24
+[1m[92m   Compiling[0m nucleo-matcher v0.3.1
+[1m[92m   Compiling[0m jsonrpc-lite v0.6.1
+[1m[92m   Compiling[0m floem_reactive v0.2.0 (/home/runner/work/alapcex/alapcex/floem/reactive)
+[1m[92m   Compiling[0m serde_spanned v0.6.9
+[1m[92m   Compiling[0m toml_datetime v0.6.11
+[1m[92m   Compiling[0m object v0.40.0
+[1m[92m   Compiling[0m rustc-hash v2.1.5
+[1m[92m   Compiling[0m dyn-clone v1.0.20
+[1m[92m   Compiling[0m pulldown-cmark-escape v0.11.0
+[1m[92m   Compiling[0m unicase v2.10.0
+[1m[92m   Compiling[0m winnow v0.5.40
+[1m[92m   Compiling[0m pathdiff v0.2.3
+[1m[92m   Compiling[0m copypasta v0.10.2
+[1m[92m   Compiling[0m floem v0.2.0 (/home/runner/work/alapcex/alapcex/floem)
+[1m[33mwarning[0m[1m: unused import: `parking_lot::Mutex`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/clipboard.rs:1:5
+  [1m[94m|[0m
+[1m[94m1[0m [1m[94m|[0m use parking_lot::Mutex;
+  [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^[0m
+  [1m[94m|[0m
+  [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused import: `std::path::PathBuf`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/file_action.rs:1:5
+  [1m[94m|[0m
+[1m[94m1[0m [1m[94m|[0m use std::path::PathBuf;
+  [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `floem_reactive::Scope`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/file_action.rs:3:5
+  [1m[94m|[0m
+[1m[94m3[0m [1m[94m|[0m use floem_reactive::Scope;
+  [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `ext_event::create_ext_action`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/file_action.rs:6:5
+  [1m[94m|[0m
+[1m[94m6[0m [1m[94m|[0m     ext_event::create_ext_action,
+  [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused import: `NamedKey`[0m
+ [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/view.rs:8:32
+  [1m[94m|[0m
+[1m[94m8[0m [1m[94m|[0m     keyboard::{Key, Modifiers, NamedKey},
+  [1m[94m|[0m                                [1m[33m^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem_winit::keyboard::NamedKey::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:107:36
+    [1m[94m|[0m
+[1m[94m107[0m [1m[94m|[0m             "hyper" => (Key::Named(Hyper), PhysicalKey::Code(KeyCode::Hyper)),
+    [1m[94m|[0m                                    [1m[33m^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem_winit::keyboard::KeyCode::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:107:71
+    [1m[94m|[0m
+[1m[94m107[0m [1m[94m|[0m             "hyper" => (Key::Named(Hyper), PhysicalKey::Code(KeyCode::Hyper)),
+    [1m[94m|[0m                                                                       [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem_winit::keyboard::NamedKey::Super`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:108:36
+    [1m[94m|[0m
+[1m[94m108[0m [1m[94m|[0m             "super" => (Key::Named(Super), PhysicalKey::Code(KeyCode::MetaLeft)),
+    [1m[94m|[0m                                    [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem_winit::keyboard::KeyCode::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:723:44
+    [1m[94m|[0m
+[1m[94m723[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::Hyper) => f.write_str("Hyper"),
+    [1m[94m|[0m                                            [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem_winit::keyboard::KeyCode::Turbo`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:724:44
+    [1m[94m|[0m
+[1m[94m724[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::Turbo) => f.write_str("Turbo"),
+    [1m[94m|[0m                                            [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/inspector/view.rs:326:24
+    [1m[94m|[0m
+[1m[94m326[0m [1m[94m|[0m             .flex_grow(1.0)
+    [1m[94m|[0m                        [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+    [1m[94m= [0m[1mnote[0m: `#[warn(float_literal_f32_fallback)]` (part of `#[warn(future_incompatible)]`) on by default
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/inspector/view.rs:402:84
+    [1m[94m|[0m
+[1m[94m402[0m [1m[94m|[0m     let tree = tree.style(|s| s.height_full().min_width(0).flex_basis(0).flex_grow(1.0));
+    [1m[94m|[0m                                                                                    [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/inspector/view.rs:431:28
+    [1m[94m|[0m
+[1m[94m431[0m [1m[94m|[0m     .style(|s| s.flex_grow(1.0).size_full())
+    [1m[94m|[0m                            [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:109:75
+    [1m[94m|[0m
+[1m[94m109[0m [1m[94m|[0m                 static_label(format!("Frame #{i}")).style(|s| s.flex_grow(1.0)),
+    [1m[94m|[0m                                                                           [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:162:28
+    [1m[94m|[0m
+[1m[94m162[0m [1m[94m|[0m                 .flex_grow(1.0)
+    [1m[94m|[0m                            [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:217:81
+    [1m[94m|[0m
+[1m[94m217[0m [1m[94m|[0m                 .style(|s| s.height_full().min_width(0).flex_basis(0).flex_grow(1.0))
+    [1m[94m|[0m                                                                                 [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:238:24
+    [1m[94m|[0m
+[1m[94m238[0m [1m[94m|[0m             .flex_grow(1.0)
+    [1m[94m|[0m                        [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:243:59
+    [1m[94m|[0m
+[1m[94m243[0m [1m[94m|[0m         .style(|s| s.min_width(0).flex_basis(0).flex_grow(1.0));
+    [1m[94m|[0m                                                           [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/profiler.rs:298:69
+    [1m[94m|[0m
+[1m[94m298[0m [1m[94m|[0m     .style(|s| s.width_full().min_height(0).flex_basis(0).flex_grow(1.0));
+    [1m[94m|[0m                                                                     [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+  [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/inspector/view.rs:74:72
+   [1m[94m|[0m
+[1m[94m74[0m [1m[94m|[0m                 .style(|s| s.flex_basis(0.0).min_height(0.0).flex_grow(1.0));
+   [1m[94m|[0m                                                                        [1m[33m^^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1.0_f32`[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[92m   Compiling[0m toml_edit v0.20.7
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/resizable.rs:390:60
+    [1m[94m|[0m
+[1m[94m390[0m [1m[94m|[0m                         .apply_if(is_last, |s| s.flex_grow(1.)),
+    [1m[94m|[0m                                                            [1m[33m^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/resizable.rs:406:60
+    [1m[94m|[0m
+[1m[94m406[0m [1m[94m|[0m                         .apply_if(is_last, |s| s.flex_grow(1.)),
+    [1m[94m|[0m                                                            [1m[33m^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/resizable.rs:439:60
+    [1m[94m|[0m
+[1m[94m439[0m [1m[94m|[0m                         .apply_if(is_last, |s| s.flex_grow(1.)),
+    [1m[94m|[0m                                                            [1m[33m^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: falling back to `f32` as the trait bound `f32: From<f64>` is not satisfied[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/resizable.rs:455:60
+    [1m[94m|[0m
+[1m[94m455[0m [1m[94m|[0m                         .apply_if(is_last, |s| s.flex_grow(1.)),
+    [1m[94m|[0m                                                            [1m[33m^^[0m [1m[33mhelp: explicitly specify the type as `f32`: `1_f32`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mwarning[0m: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    [1m[94m= [0m[1mnote[0m: for more information, see issue #154024 <https://github.com/rust-lang/rust/issues/154024>
+
+[1m[33mwarning[0m[1m: use of deprecated method `floem_winit::window::Window::set_ime_allowed`: use Window::request_ime_update instead[0m
+    [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/window_handle.rs:1050:36
+     [1m[94m|[0m
+[1m[94m1050[0m [1m[94m|[0m [1m[94m...[0m                   window.set_ime_allowed(allowed);
+     [1m[94m|[0m                              [1m[33m^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated method `floem_winit::window::Window::set_ime_cursor_area`: use Window::request_ime_update instead[0m
+    [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/window_handle.rs:1055:36
+     [1m[94m|[0m
+[1m[94m1055[0m [1m[94m|[0m [1m[94m...[0m                   window.set_ime_cursor_area(
+     [1m[94m|[0m                              [1m[33m^^^^^^^^^^^^^^^^^^^[0m
+
+[1m[33mwarning[0m[1m: value assigned to `elapsed` is never read[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/animate.rs:860:17
+    [1m[94m|[0m
+[1m[94m860[0m [1m[94m|[0m                 mut elapsed,
+    [1m[94m|[0m                 [1m[33m^^^^^^^^^^^[0m [1m[33mthis value is reassigned later and never used[0m
+[1m[94m...[0m
+[1m[94m864[0m [1m[94m|[0m                 elapsed = duration;
+    [1m[94m|[0m                 [1m[94m------------------[0m [1m[94m`elapsed` is overwritten here before the previous value is read[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/key.rs:718:17
+    [1m[94m|[0m
+[1m[94m624[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::MetaLeft) => match std::env::consts::OS {
+    [1m[94m|[0m                 [1m[94m------------------------------------[0m [1m[94mmatches all the relevant values[0m
+[1m[94m...[0m
+[1m[94m718[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::MetaLeft) => match std::env::consts::OS {
+    [1m[94m|[0m                 [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mno value can reach this[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unreachable_patterns)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+  [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/views/editor/keypress/press.rs:47:23
+   [1m[94m|[0m
+[1m[94m46[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::MetaLeft)
+   [1m[94m|[0m                 [1m[94m------------------------------------[0m [1m[94mmatches all the relevant values[0m
+[1m[94m47[0m [1m[94m|[0m                     | PhysicalKey::Code(KeyCode::MetaLeft)
+   [1m[94m|[0m                       [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mno value can reach this[0m
+
+[1m[33mwarning[0m[1m: unused variable: `pos`[0m
+    [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/window_handle.rs:1025:60
+     [1m[94m|[0m
+[1m[94m1025[0m [1m[94m|[0m                     UpdateMessage::ShowContextMenu { menu, pos } => {
+     [1m[94m|[0m                                                            [1m[33m^^^[0m [1m[33mhelp: try ignoring the field: `pos: _`[0m
+     [1m[94m|[0m
+     [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: variant `MenuAction` is never constructed[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/app.rs:122:5
+    [1m[94m|[0m
+[1m[94m101[0m [1m[94m|[0m pub(crate) enum AppUpdateEvent {
+    [1m[94m|[0m                 [1m[94m--------------[0m [1m[94mvariant in this enum[0m
+[1m[94m...[0m
+[1m[94m122[0m [1m[94m|[0m     MenuAction {
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: field `title` is never read[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/floem/src/menu.rs:100:16
+    [1m[94m|[0m
+[1m[94m 98[0m [1m[94m|[0m pub struct MenuItem {
+    [1m[94m|[0m            [1m[94m--------[0m [1m[94mfield in this struct[0m
+[1m[94m 99[0m [1m[94m|[0m     pub(crate) id: String,
+[1m[94m100[0m [1m[94m|[0m     pub(crate) title: String,
+    [1m[94m|[0m                [1m[33m^^^^^[0m
+
+[1m[92m   Compiling[0m backtrace v0.3.77
+[1m[92m   Compiling[0m config v0.13.4
+[1m[92m   Compiling[0m nucleo v0.5.0
+[1m[92m   Compiling[0m open v5.4.5
+[1m[92m   Compiling[0m tracing-appender v0.2.0 (https://github.com/tokio-rs/tracing?rev=908cc432a5994f6e17c8f36e13c217dc40085704#908cc432)
+[1m[92m   Compiling[0m tempfile v3.27.0
+[1m[92m   Compiling[0m Inflector v0.11.4
+[1m[92m   Compiling[0m chrono v0.4.46
+[1m[92m   Compiling[0m zip v0.6.6
+[1m[33mwarning[0m: `floem` (lib) generated 32 warnings (run `cargo fix --lib -p floem` to apply 20 suggestions)
+[1m[92m   Compiling[0m openssl v0.10.82
+[1m[92m   Compiling[0m native-tls v0.2.18
+[1m[92m   Compiling[0m libgit2-sys v0.18.9+1.9.8
+[1m[92m   Compiling[0m tokio-native-tls v0.3.1
+[1m[92m   Compiling[0m hyper-tls v0.5.0
+[1m[92m   Compiling[0m reqwest v0.11.27
+[1m[92m   Compiling[0m wasi-experimental-http-wasmtime v0.10.0 (/home/runner/work/alapcex/alapcex/wasi-experimental-http/crates/wasi-experimental-http-wasmtime)
+[1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/wasi-experimental-http/crates/wasi-experimental-http-wasmtime/src/lib.rs:136:13
+    [1m[94m|[0m
+[1m[94m136[0m [1m[94m|[0m         let mut body = &mut st.responses.get_mut(&handle).unwrap().body;
+    [1m[94m|[0m             [1m[94m----[0m[1m[33m^^^^[0m
+    [1m[94m|[0m             [1m[94m|[0m
+    [1m[94m|[0m             [1m[94mhelp: remove this `mut`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `wasi-experimental-http-wasmtime` (lib) generated 1 warning (run `cargo fix --lib -p wasi-experimental-http-wasmtime` to apply 1 suggestion)
+[1m[92m   Compiling[0m git2 v0.21.0
+[1m[92m   Compiling[0m lapce-proxy v0.4.6 (/home/runner/work/alapcex/alapcex/lapce/lapce-proxy)
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:152:21
+    [1m[94m|[0m
+[1m[94m140[0m [1m[94m|[0m                     PTY_CHILD_EVENT_TOKEN => {
+    [1m[94m|[0m                     [1m[94m---------------------[0m [1m[94mmatches any value[0m
+[1m[94m...[0m
+[1m[94m152[0m [1m[94m|[0m                     PTY_READ_WRITE_TOKEN => {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^[0m [1m[33mno value can reach this[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unreachable_patterns)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:188:21
+    [1m[94m|[0m
+[1m[94m140[0m [1m[94m|[0m                     PTY_CHILD_EVENT_TOKEN => {
+    [1m[94m|[0m                     [1m[94m---------------------[0m [1m[94mmatches any value[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m                     _ => (),
+    [1m[94m|[0m                     [1m[33m^[0m [1m[33mno value can reach this[0m
+
+[1m[33mwarning[0m[1m: unused variable: `PTY_CHILD_EVENT_TOKEN`[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:140:21
+    [1m[94m|[0m
+[1m[94m140[0m [1m[94m|[0m                     PTY_CHILD_EVENT_TOKEN => {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_PTY_CHILD_EVENT_TOKEN`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `PTY_READ_WRITE_TOKEN`[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:152:21
+    [1m[94m|[0m
+[1m[94m152[0m [1m[94m|[0m                     PTY_READ_WRITE_TOKEN => {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_PTY_READ_WRITE_TOKEN`[0m
+
+[1m[33mwarning[0m[1m: variable `PTY_CHILD_EVENT_TOKEN` should have a snake case name[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:140:21
+    [1m[94m|[0m
+[1m[94m140[0m [1m[94m|[0m                     PTY_CHILD_EVENT_TOKEN => {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: convert the identifier to snake case: `pty_child_event_token`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(non_snake_case)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+[1m[33mwarning[0m[1m: variable `PTY_READ_WRITE_TOKEN` should have a snake case name[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-proxy/src/terminal.rs:152:21
+    [1m[94m|[0m
+[1m[94m152[0m [1m[94m|[0m                     PTY_READ_WRITE_TOKEN => {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^[0m [1m[33mhelp: convert the identifier to snake case: `pty_read_write_token`[0m
+
+[1m[92m   Compiling[0m lapce-app v0.4.6 (/home/runner/work/alapcex/alapcex/lapce/lapce-app)
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::NamedKey::Super`: marked as legacy in the spec, use Meta instead[0m
+  [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:78:33
+   [1m[94m|[0m
+[1m[94m78[0m [1m[94m|[0m                     | NamedKey::Super
+   [1m[94m|[0m                                 [1m[33m^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::KeyCode::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:181:37
+    [1m[94m|[0m
+[1m[94m181[0m [1m[94m|[0m                 "hyper" => KeyCode::Hyper,
+    [1m[94m|[0m                                     [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::NamedKey::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:259:49
+    [1m[94m|[0m
+[1m[94m259[0m [1m[94m|[0m                 "hyper" => Key::Named(NamedKey::Hyper),
+    [1m[94m|[0m                                                 [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::KeyCode::Hyper`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:602:48
+    [1m[94m|[0m
+[1m[94m602[0m [1m[94m|[0m                     PhysicalKey::Code(KeyCode::Hyper) => f.write_str("Hyper"),
+    [1m[94m|[0m                                                [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::KeyCode::Turbo`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:603:48
+    [1m[94m|[0m
+[1m[94m603[0m [1m[94m|[0m                     PhysicalKey::Code(KeyCode::Turbo) => f.write_str("Turbo"),
+    [1m[94m|[0m                                                [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: use of deprecated unit variant `floem::keyboard::NamedKey::Super`: marked as legacy in the spec, use Meta instead[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:675:31
+    [1m[94m|[0m
+[1m[94m675[0m [1m[94m|[0m                     NamedKey::Super => f.write_str("Meta"),
+    [1m[94m|[0m                               [1m[33m^^^^^[0m
+
+[1m[33mwarning[0m[1m: unused variable: `res`[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/app/logging.rs:140:9
+    [1m[94m|[0m
+[1m[94m140[0m [1m[94m|[0m     let res = std::process::Command::new("notify-send")
+    [1m[94m|[0m         [1m[33m^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_res`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+  [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:65:23
+   [1m[94m|[0m
+[1m[94m64[0m [1m[94m|[0m                 PhysicalKey::Code(KeyCode::MetaLeft)
+   [1m[94m|[0m                 [1m[94m------------------------------------[0m [1m[94mmatches all the relevant values[0m
+[1m[94m65[0m [1m[94m|[0m                     | PhysicalKey::Code(KeyCode::MetaLeft)
+   [1m[94m|[0m                       [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mno value can reach this[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unreachable_patterns)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unreachable pattern[0m
+   [1m[94m--> [0m/home/runner/work/alapcex/alapcex/lapce/lapce-app/src/keypress/keymap.rs:597:21
+    [1m[94m|[0m
+[1m[94m431[0m [1m[94m|[0m                     PhysicalKey::Code(KeyCode::MetaLeft) => f.write_str("Meta"),
+    [1m[94m|[0m                     [1m[94m------------------------------------[0m [1m[94mmatches all the relevant values[0m
+[1m[94m...[0m
+[1m[94m597[0m [1m[94m|[0m                     PhysicalKey::Code(KeyCode::MetaLeft) => match std::env::consts::OS {
+    [1m[94m|[0m                     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m [1m[33mno value can reach this[0m
+
+[1m[33mwarning[0m: `lapce-proxy` (lib) generated 6 warnings (run `cargo fix --lib -p lapce-proxy` to apply 2 suggestions)
+[1m[33mwarning[0m: `lapce-app` (lib) generated 9 warnings (run `cargo fix --lib -p lapce-app` to apply 1 suggestion)
+[1m[92m   Compiling[0m lapce-android v0.1.0 (/home/runner/work/alapcex/alapcex/lapce-android)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 4m 53s
