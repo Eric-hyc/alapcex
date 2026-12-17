@@ -77,6 +77,7 @@ jobs:
           [ -n "$found" ] || { echo "::error::liblapce_android.so (arm64) not produced"; exit 1; }
           file "$found"
           readelf -h "$found" | grep -E 'Class|Machine'
+          ls -lh "$found"
 
       - name: Upload arm64 .so artifact
         if: success()
@@ -107,6 +108,8 @@ jobs:
           sed -i 's/floem_android_demo/lapce_android/g' android-shell/app/src/main/AndroidManifest.xml
           gradle -p android-shell assembleDebug --no-daemon --stacktrace
           unzip -l android-shell/app/build/outputs/apk/debug/app-debug.apk | grep -E "lib/|\.so" || true
+          ls -lh android-shell/app/build/outputs/apk/debug/app-debug.apk
+          cp android-shell/app/build/outputs/apk/debug/app-debug.apk /tmp/app-debug.apk
 
       - name: Upload APK artifact
         if: success()
@@ -221,3 +224,22 @@ jobs:
           git rm -r --cached --ignore-unmatch '*.hprof' >/dev/null 2>&1 || true
           git commit -m "ci logs run ${{ github.run_id }} (${{ github.sha }})" --allow-empty || true
           git push -f origin HEAD:ci-logs 2>&1 || echo "::warning::push to ci-logs failed"
+
+      # ---------------------------------------------------------------
+      # Publish the APK to the `apk` branch for direct download.
+      # ---------------------------------------------------------------
+      - name: Publish APK to apk branch
+        if: always()
+        timeout-minutes: 5
+        run: |
+          if [ ! -f /tmp/app-debug.apk ]; then echo "no apk built"; exit 0; fi
+          ls -lh /tmp/app-debug.apk
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git checkout --orphan apk 2>/dev/null || git checkout apk 2>/dev/null || true
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          rm -rf -- ./* 2>/dev/null || true
+          cp /tmp/app-debug.apk ./app-debug.apk
+          git add -A
+          git commit -m "apk run ${{ github.run_id }} (${{ github.sha }})" --allow-empty || true
+          git push -f origin HEAD:apk 2>&1 || echo "::warning::push apk failed"
