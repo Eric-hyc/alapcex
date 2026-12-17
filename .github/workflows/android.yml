@@ -95,7 +95,7 @@ jobs:
           sudo unzip -q -o /tmp/gradle.zip -d /opt
           echo /opt/gradle-8.9/bin >> "$GITHUB_PATH"
 
-      - name: Assemble APKs (ABI splits: arm64-v8a + x86_64)
+      - name: "Assemble APKs (ABI splits: arm64-v8a + x86_64)"
         if: success()
         env:
           GRADLE_OPTS: "-Xmx4g -XX:MaxMetaspaceSize=1g -XX:-HeapDumpOnOutOfMemoryError"
@@ -107,11 +107,11 @@ jobs:
           cp lapce-android/target/x86_64-linux-android/release/liblapce_android.so android-shell/app/src/main/jniLibs/x86_64/
           sed -i 's/floem_android_demo/lapce_android/g' android-shell/app/src/main/AndroidManifest.xml
           gradle -p android-shell assembleDebug --no-daemon --stacktrace
-          echo "===== APK sizes ===="
+          echo "===== APK sizes ====="
           ls -lh android-shell/app/build/outputs/apk/debug/*.apk
-          echo "===== arm64 APK libs ===="
+          echo "===== arm64 APK libs ====="
           unzip -l android-shell/app/build/outputs/apk/debug/app-arm64-v8a-debug.apk | grep -E "lib/" || true
-          echo "===== x86_64 APK libs ===="
+          echo "===== x86_64 APK libs ====="
           unzip -l android-shell/app/build/outputs/apk/debug/app-x86_64-debug.apk | grep -E "lib/" || true
           cp android-shell/app/build/outputs/apk/debug/app-arm64-v8a-debug.apk /tmp/app-arm64.apk
           cp android-shell/app/build/outputs/apk/debug/app-x86_64-debug.apk /tmp/app-x86_64.apk
