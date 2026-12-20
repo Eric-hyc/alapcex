@@ -196,4 +196,49 @@ if 'required_limits: adapter.limits(),' not in t:
     t = t.replace(OLD_TX, NEW_TX)
     open(gr, 'w').write(t)
 
-print('=== patched lapce-app/core (keyboard, file_action, no-respawn, Directory, IME no-op, update stub, gpu adapter limits) ===')
+# ---------------------------------------------------------------------------
+# floem app_handle.rs: touch has NO PointerMoved before PointerButton
+# (winit-android sends PointerEntered{position} then PointerButton{position}),
+# but WindowHandle::pointer_button uses self.cursor_position which is only
+# updated by pointer_move -> taps land on the PREVIOUS touch position
+# ("some keys work, some don't"). Feed the event position into pointer_move
+# before handling PointerEntered / PointerButton.
+ah = 'floem/src/app_handle.rs'
+t = open(ah).read()
+OLD_PB = ('            WindowEvent::PointerEntered { .. } => {}\n'
+          '            WindowEvent::PointerLeft { .. } => {\n'
+          '                window_handle.pointer_leave();\n'
+          '            }\n'
+          '            WindowEvent::MouseWheel { delta, .. } => {\n'
+          '                window_handle.mouse_wheel(delta);\n'
+          '            }\n'
+          '            WindowEvent::PointerButton { state, button, .. } => {\n'
+          '                window_handle.pointer_button(button, state);\n'
+          '            }')
+NEW_PB = ('            WindowEvent::PointerEntered { position, .. } => {\n'
+          '                let position: LogicalPosition<f64> = position.to_logical(window_handle.scale);\n'
+          '                let point = Point::new(position.x, position.y);\n'
+          '                window_handle.pointer_move(point);\n'
+          '            }\n'
+          '            WindowEvent::PointerLeft { .. } => {\n'
+          '                window_handle.pointer_leave();\n'
+          '            }\n'
+          '            WindowEvent::MouseWheel { delta, .. } => {\n'
+          '                window_handle.mouse_wheel(delta);\n'
+          '            }\n'
+          '            WindowEvent::PointerButton {\n'
+          '                state,\n'
+          '                button,\n'
+          '                position,\n'
+          '                ..\n'
+          '            } => {\n'
+          '                let position: LogicalPosition<f64> = position.to_logical(window_handle.scale);\n'
+          '                let point = Point::new(position.x, position.y);\n'
+          '                window_handle.pointer_move(point);\n'
+          '                window_handle.pointer_button(button, state);\n'
+          '            }')
+assert OLD_PB in t, 'app_handle.rs pointer arms not found'
+t = t.replace(OLD_PB, NEW_PB)
+open(ah, 'w').write(t)
+
+print('=== patched lapce-app/core (keyboard, file_action, no-respawn, Directory, IME no-op, update stub, gpu adapter limits, touch pointer pos) ===')
