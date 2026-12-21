@@ -241,4 +241,172 @@ assert OLD_PB in t, 'app_handle.rs pointer arms not found'
 t = t.replace(OLD_PB, NEW_PB)
 open(ah, 'w').write(t)
 
-print('=== patched lapce-app/core (keyboard, file_action, no-respawn, Directory, IME no-op, update stub, gpu adapter limits, touch pointer pos) ===')
+# ---------------------------------------------------------------------------
+# floem window_handle.rs: enable the floem-drawn context menu (popout menus,
+# top menu bar) on Android too. Linux/FreeBSD draw the menu as an overlay view
+# (context_menu_view); Windows/macOS use muda. Android had no branch, so
+# popout_menu / show_context_menu did nothing ("top menu unusable").
+wh = 'floem/src/window_handle.rs'
+t = open(wh).read()
+t = t.replace('any(target_os = "linux", target_os = "freebsd")',
+              'any(target_os = "linux", target_os = "freebsd", target_os = "android")')
+
+# Android resume: TerminateWindow -> destroy_surfaces, InitWindow -> can_create_surfaces.
+# floem's can_create_surfaces only creates the initial windows (initial_windows is
+# drained once), so after backgrounding + resume nothing re-creates the wgpu
+# surface -> black screen. Track a surface_lost flag and recreate surface+renderer.
+if 'surface_lost' not in t:
+    t = t.replace(
+        '    dropper_file: Option<PathBuf>,\n}',
+        '    #[cfg(target_os = "android")]\n'
+        '    pub(crate) surface_lost: bool,\n'
+        '    #[cfg(target_os = "android")]\n'
+        '    pub(crate) font_embolden: f32,\n'
+        '    dropper_file: Option<PathBuf>,\n}')
+    t = t.replace(
+        '            last_pointer_down: None,\n'
+        '            dropper_file: None,\n'
+        '        };',
+        '            last_pointer_down: None,\n'
+        '            #[cfg(target_os = "android")]\n'
+        '            surface_lost: false,\n'
+        '            #[cfg(target_os = "android")]\n'
+        '            font_embolden,\n'
+        '            dropper_file: None,\n'
+        '        };')
+    OLD_INIT = '    pub(crate) fn init_renderer(&mut self, gpu_resources: Option<GpuResources>) {'
+    NEW_INIT = ('    #[cfg(target_os = "android")]\n'
+                '    pub(crate) fn mark_surface_lost(&mut self) {\n'
+                '        self.surface_lost = true;\n'
+                '    }\n'
+                '\n'
+                '    #[cfg(target_os = "android")]\n'
+                '    pub(crate) fn recreate_surface(&mut self, gpu_resources: Option<GpuResources>) {\n'
+                '        if !self.surface_lost {\n'
+                '            return;\n'
+                '        }\n'
+                '        self.surface_lost = false;\n'
+                '        let Some(window) = self.window.clone() else {\n'
+                '            return;\n'
+                '        };\n'
+                '        let scale = self.scale;\n'
+                '        let size = self.size.get_untracked() * scale;\n'
+                '        if let Some(resources) = gpu_resources {\n'
+                '            match resources.instance.create_surface(Arc::clone(&window)) {\n'
+                '                Ok(surface) => {\n'
+                '                    self.paint_state = PaintState::new(\n'
+                '                        window.clone(),\n'
+                '                        surface,\n'
+                '                        resources.clone(),\n'
+                '                        scale,\n'
+                '                        size,\n'
+                '                        self.font_embolden,\n'
+                '                    );\n'
+                '                    self.init_renderer(Some(resources));\n'
+                '                }\n'
+                '                Err(_) => {\n'
+                '                    self.surface_lost = true;\n'
+                '                }\n'
+                '            }\n'
+                '        } else {\n'
+                '            let gpu_resources_rx = GpuResources::request(\n'
+                '                move |window_id| {\n'
+                '                    Application::send_proxy_event(UserEvent::GpuResourcesUpdate { window_id });\n'
+                '                },\n'
+                '                wgpu::Features::empty(),\n'
+                '                window.clone(),\n'
+                '            );\n'
+                '            self.paint_state = PaintState::new_pending(\n'
+                '                window.clone(),\n'
+                '                gpu_resources_rx,\n'
+                '                scale,\n'
+                '                size,\n'
+                '                self.font_embolden,\n'
+                '            );\n'
+                '        }\n'
+                '    }\n'
+                '\n'
+                '    pub(crate) fn init_renderer(&mut self, gpu_resources: Option<GpuResources>) {')
+    assert OLD_INIT in t, 'window_handle.rs init_renderer not found'
+    t = t.replace(OLD_INIT, NEW_INIT)
+open(wh, 'w').write(t)
+
+# ---------------------------------------------------------------------------
+# floem app_handle.rs: hook the Android surface lifecycle into ApplicationHandle.
+ah2 = 'floem/src/app_handle.rs'
+t = open(ah2).read()
+if 'destroy_android_surfaces' not in t:
+    OLD_APP = ('            gpu_resources: None,\n'
+               '            config,\n'
+               '        }\n'
+               '    }')
+    NEW_APP = ('            gpu_resources: None,\n'
+               '            config,\n'
+               '        }\n'
+               '    }\n'
+               '\n'
+               '    #[cfg(target_os = "android")]\n'
+               '    pub(crate) fn destroy_android_surfaces(&mut self) {\n'
+               '        for handle in self.window_handles.values_mut() {\n'
+               '            handle.mark_surface_lost();\n'
+               '        }\n'
+               '    }\n'
+               '\n'
+               '    #[cfg(target_os = "android")]\n'
+               '    pub(crate) fn recreate_android_surfaces(&mut self) {\n'
+               '        let gpu_resources = self.gpu_resources.clone();\n'
+               '        for handle in self.window_handles.values_mut() {\n'
+               '            handle.recreate_surface(gpu_resources.clone());\n'
+               '        }\n'
+               '    }')
+    assert OLD_APP in t, 'app_handle.rs ApplicationHandle::new not found'
+    t = t.replace(OLD_APP, NEW_APP)
+    open(ah2, 'w').write(t)
+
+# ---------------------------------------------------------------------------
+# floem app.rs: Android lifecycle hooks.
+# - destroy_surfaces: mark surfaces lost; do NOT fire WillTerminate (that is
+#   desktop "app is exiting" semantics; on Android it fires on every background).
+# - can_create_surfaces: also re-create surfaces for existing windows on resume.
+fa2 = 'floem/src/app.rs'
+t = open(fa2).read()
+OLD_CCS = ('    fn can_create_surfaces(&mut self, event_loop: &dyn ActiveEventLoop) {\n'
+           '        while let Some(window_creation) = self.initial_windows.pop() {\n'
+           '            self.handle.new_window(\n'
+           '                event_loop,\n'
+           '                window_creation.view_fn,\n'
+           '                window_creation.config.unwrap_or_default(),\n'
+           '            );\n'
+           '        }\n'
+           '    }')
+NEW_CCS = ('    fn can_create_surfaces(&mut self, event_loop: &dyn ActiveEventLoop) {\n'
+           '        while let Some(window_creation) = self.initial_windows.pop() {\n'
+           '            self.handle.new_window(\n'
+           '                event_loop,\n'
+           '                window_creation.view_fn,\n'
+           '                window_creation.config.unwrap_or_default(),\n'
+           '            );\n'
+           '        }\n'
+           '        #[cfg(target_os = "android")]\n'
+           '        self.handle.recreate_android_surfaces();\n'
+           '    }')
+assert OLD_CCS in t, 'app.rs can_create_surfaces not found'
+t = t.replace(OLD_CCS, NEW_CCS)
+OLD_DS = ('    fn destroy_surfaces(&mut self, _event_loop: &dyn ActiveEventLoop) {\n'
+          '        if let Some(action) = self.handle.event_listener.as_ref() {\n'
+          '            action(AppEvent::WillTerminate);\n'
+          '        }\n'
+          '    }')
+NEW_DS = ('    fn destroy_surfaces(&mut self, _event_loop: &dyn ActiveEventLoop) {\n'
+          '        #[cfg(target_os = "android")]\n'
+          '        self.handle.destroy_android_surfaces();\n'
+          '        #[cfg(not(target_os = "android"))]\n'
+          '        if let Some(action) = self.handle.event_listener.as_ref() {\n'
+          '            action(AppEvent::WillTerminate);\n'
+          '        }\n'
+          '    }')
+assert OLD_DS in t, 'app.rs destroy_surfaces not found'
+t = t.replace(OLD_DS, NEW_DS)
+open(fa2, 'w').write(t)
+
+print('=== patched lapce-app/core (keyboard, file_action, no-respawn, Directory, IME no-op, update stub, gpu adapter limits, touch pointer pos, android context menu, resume surface reinit) ===')
