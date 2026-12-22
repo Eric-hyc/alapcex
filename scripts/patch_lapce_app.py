@@ -409,4 +409,159 @@ assert OLD_DS in t, 'app.rs destroy_surfaces not found'
 t = t.replace(OLD_DS, NEW_DS)
 open(fa2, 'w').write(t)
 
-print('=== patched lapce-app/core (keyboard, file_action, no-respawn, Directory, IME no-op, update stub, gpu adapter limits, touch pointer pos, android context menu, resume surface reinit) ===')
+# ===========================================================================
+# Android-only cleanup: drop dead desktop cfg branches (not compiled on Android)
+# ===========================================================================
+
+# [cfg-cleanup-1] lapce-app/src/proxy.rs: windows-only creation_flags
+p1 = 'lapce/lapce-app/src/proxy.rs'
+t = open(p1).read()
+OLD = ('pub fn new_command(program: &str) -> Command {\n'
+       '    #[allow(unused_mut)]\n'
+       '    let mut cmd = Command::new(program);\n'
+       '    #[cfg(target_os = "windows")]\n'
+       '    use std::os::windows::process::CommandExt;\n'
+       '    #[cfg(target_os = "windows")]\n'
+       '    cmd.creation_flags(0x08000000);\n'
+       '    cmd\n'
+       '}')
+NEW = ('pub fn new_command(program: &str) -> Command {\n'
+       '    Command::new(program)\n'
+       '}')
+assert OLD in t, 'proxy.rs new_command not found'
+open(p1, 'w').write(t.replace(OLD, NEW))
+
+# [cfg-cleanup-2] lapce-app/src/command.rs: macos-only command variants
+p2 = 'lapce/lapce-app/src/command.rs'
+t = open(p2).read()
+OLD_A = ('    #[cfg(target_os = "macos")]\n'
+         '    #[strum(serialize = "reveal_in_file_explorer")]\n'
+         '    #[strum(message = "Reveal in Finder")]\n'
+         '    RevealInFileExplorer,\n'
+         '\n')
+OLD_B = ('    #[cfg(target_os = "macos")]\n'
+         '    #[strum(message = "Install Lapce to PATH")]\n'
+         '    #[strum(serialize = "install_to_path")]\n'
+         '    InstallToPATH,\n'
+         '\n'
+         '    #[cfg(target_os = "macos")]\n'
+         '    #[strum(message = "Uninstall Lapce from PATH")]\n'
+         '    #[strum(serialize = "uninstall_from_path")]\n'
+         '    UninstallFromPATH,\n'
+         '\n')
+assert OLD_A in t and OLD_B in t, 'command.rs macos variants not found'
+t = t.replace(OLD_A, '').replace(OLD_B, '')
+open(p2, 'w').write(t)
+
+# [cfg-cleanup-3] lapce-app/src/window_tab.rs: macos-only command arms (osascript)
+p3 = 'lapce/lapce-app/src/window_tab.rs'
+t = open(p3).read()
+OLD_WT = ('            #[cfg(target_os = "macos")]\n'
+          '            InstallToPATH => {\n'
+          '                self.common.internal_command.send(\n'
+          '                    InternalCommand::ExecuteProcess {\n'
+          '                        program: String::from("osascript"),\n'
+          '                        arguments: vec![String::from("-e"), format!(r#"do shell script "ln -sf \'{}\' /usr/local/bin/lapce" with administrator privileges"#, std::env::args().next().unwrap())],\n'
+          '                    }\n'
+          '                )\n'
+          '            }\n'
+          '            #[cfg(target_os = "macos")]\n'
+          '            UninstallFromPATH => {\n'
+          '                self.common.internal_command.send(\n'
+          '                    InternalCommand::ExecuteProcess {\n'
+          '                        program: String::from("osascript"),\n'
+          '                        arguments: vec![String::from("-e"), String::from(r#"do shell script "rm /usr/local/bin/lapce" with administrator privileges"#)],\n'
+          '                    }\n'
+          '                )\n'
+          '            }\n')
+assert OLD_WT in t, 'window_tab.rs macos arms not found'
+open(p3, 'w').write(t.replace(OLD_WT, ''))
+
+# [cfg-cleanup-4] lapce-app/src/update.rs: desktop extract/restart impls
+p4 = 'lapce/lapce-app/src/update.rs'
+t = open(p4).read()
+M1 = '#[cfg(target_os = "macos")]\npub fn extract(src: &Path, process_path: &Path) -> Result<PathBuf> {'
+M2 = '#[cfg(all(target_os = "windows", feature = "portable"))]\npub fn cleanup() {'
+i = t.find(M1); j = t.find(M2)
+assert i != -1 and j != -1 and i < j, 'update.rs desktop extract/restart block not found'
+open(p4, 'w').write(t[:i] + t[j:])
+
+# [cfg-cleanup-5] floem/src/window_handle.rs: macos/windows muda show_context_menu fns
+wh3 = 'floem/src/window_handle.rs'
+t = open(wh3).read()
+M1 = '    #[cfg(target_os = "macos")]\n    fn show_context_menu(&self, menu: muda::Menu, pos: Option<Point>) {'
+M2 = '    #[cfg(any(target_os = "linux", target_os = "freebsd", target_os = "android"))]\n    fn show_context_menu(&self, menu: Menu, pos: Option<Point>) {'
+i = t.find(M1); j = t.find(M2)
+if i != -1 and j != -1 and i < j:
+    open(wh3, 'w').write(t[:i] + t[j:])
+
+# [cfg-cleanup-6] lapce-proxy/src/dispatch.rs: windows child_watcher branch
+p6 = 'lapce/lapce-proxy/src/dispatch.rs'
+t = open(p6).read()
+OLD6 = ('                #[allow(unused)]\n'
+        '                let mut child_id = None;\n'
+        '\n'
+        '                #[cfg(target_os = "windows")]\n'
+        '                {\n'
+        '                    child_id = terminal.pty.child_watcher().pid().map(|x| x.get());\n'
+        '                }\n'
+        '                #[cfg(not(target_os = "windows"))]\n'
+        '                {\n'
+        '                    child_id = Some(terminal.pty.child().id());\n'
+        '                }\n')
+NEW6 = '                let child_id = Some(terminal.pty.child().id());\n'
+assert OLD6 in t, 'dispatch.rs windows child_id block not found'
+open(p6, 'w').write(t.replace(OLD6, NEW6))
+
+# [cfg-cleanup-7] lapce-proxy/src/plugin/lsp.rs: windows CommandExt
+p7 = 'lapce/lapce-proxy/src/plugin/lsp.rs'
+t = open(p7).read()
+OLD7A = '#[cfg(target_os = "windows")]\nuse std::os::windows::process::CommandExt;\n'
+OLD7B = '        #[cfg(target_os = "windows")]\n        let process = process.creation_flags(0x08000000);\n'
+assert OLD7A in t and OLD7B in t, 'lsp.rs windows cfg not found'
+open(p7, 'w').write(t.replace(OLD7A, '').replace(OLD7B, ''))
+
+# [cfg-cleanup-8] lapce-proxy/src/plugin/dap.rs: windows creation_flags
+p8 = 'lapce/lapce-proxy/src/plugin/dap.rs'
+t = open(p8).read()
+OLD8 = ('        // CREATE_NO_WINDOW\n'
+        '        // (https://learn.microsoft.com/en-us/windows/win32/procthread/process-creation-flags)\n'
+        '        // TODO: We set this because\n'
+        '        #[cfg(target_os = "windows")]\n'
+        '        std::os::windows::process::CommandExt::creation_flags(\n'
+        '            &mut process,\n'
+        '            0x08000000,\n'
+        '        );\n')
+assert OLD8 in t, 'dap.rs windows creation_flags not found'
+open(p8, 'w').write(t.replace(OLD8, ''))
+
+# [cfg-cleanup-9] lapce-proxy/src/plugin/wasi.rs: linux ldd volt_libc probe
+p9 = 'lapce/lapce-proxy/src/plugin/wasi.rs'
+t = open(p9).read()
+OLD9 = ('    #[cfg(target_os = "linux")]\n'
+        '    let volt_libc = {\n'
+        '        match std::process::Command::new("ldd").arg("--version").output() {\n'
+        '            Ok(cmd) => {\n'
+        '                if String::from_utf8_lossy(&cmd.stdout)\n'
+        '                    .to_lowercase()\n'
+        '                    .split_terminator(\'\\n\')\n'
+        '                    .next()\n'
+        '                    .unwrap_or("")\n'
+        '                    .contains("musl")\n'
+        '                {\n'
+        '                    "musl"\n'
+        '                } else {\n'
+        '                    "glibc"\n'
+        '                }\n'
+        '            }\n'
+        '            _ => "glibc",\n'
+        '        }\n'
+        '    };\n'
+        '\n'
+        '    #[cfg(not(target_os = "linux"))]\n'
+        '    let volt_libc = "";\n')
+NEW9 = '    let volt_libc = "";\n'
+assert OLD9 in t, 'wasi.rs linux volt_libc block not found'
+open(p9, 'w').write(t.replace(OLD9, NEW9))
+
+print('=== patched lapce-app/core (keyboard, file_action, no-respawn, Directory, IME no-op, update stub, gpu adapter limits, touch pointer pos, android context menu, resume surface reinit, cfg-cleanup 1-9) ===')
