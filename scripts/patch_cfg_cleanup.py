@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Android-only cfg cleanup (floem): drop dead desktop-only cfg branches.
+"""Android-only cfg cleanup (floem + winit): drop dead desktop-only cfg branches.
 
 Runs after patch_lapce.py / patch_lapce_app.py (sees their edits, e.g.
 window_handle.rs linux/freebsd cfgs already include android).
@@ -242,4 +242,69 @@ rep('floem/src/window_id.rs',
     '}',
     'fn maybe_yield_with_repaint(_window: &Arc<dyn Window>) {}')
 
-print('=== cfg cleanup (floem) done: cfg-cleanup-10..24 ===')
+# ===========================================================================
+# winit cfg cleanup (cfg aliases from winit/winit/build.rs: android_platform,
+# macos_platform, windows_platform, ios_platform, web_platform, orbital_platform,
+# x11_platform, wayland_platform)
+# ===========================================================================
+
+# [cfg-cleanup-25] winit/winit/src/platform_impl/mod.rs: only android platform impl
+rep('winit/winit/src/platform_impl/mod.rs',
+    '#[cfg(macos_platform)]\npub(crate) use winit_appkit as platform;\n', '')
+rep('winit/winit/src/platform_impl/mod.rs',
+    '#[cfg(any(x11_platform, wayland_platform))]\nmod linux;\n', '')
+rep('winit/winit/src/platform_impl/mod.rs',
+    '#[cfg(orbital_platform)]\npub(crate) use winit_orbital as platform;\n', '')
+rep('winit/winit/src/platform_impl/mod.rs',
+    '#[cfg(ios_platform)]\npub(crate) use winit_uikit as platform;\n', '')
+rep('winit/winit/src/platform_impl/mod.rs',
+    '#[cfg(web_platform)]\npub(crate) use winit_web as platform;\n', '')
+rep('winit/winit/src/platform_impl/mod.rs',
+    '#[cfg(windows_platform)]\npub(crate) use winit_win32 as platform;\n', '')
+rep('winit/winit/src/platform_impl/mod.rs',
+    '#[cfg(any(x11_platform, wayland_platform))]\nuse self::linux as platform;\n', '')
+rep('winit/winit/src/platform_impl/mod.rs',
+    '#[cfg(all(\n'
+    '    not(ios_platform),\n'
+    '    not(windows_platform),\n'
+    '    not(macos_platform),\n'
+    '    not(android_platform),\n'
+    '    not(x11_platform),\n'
+    '    not(wayland_platform),\n'
+    '    not(web_platform),\n'
+    '    not(orbital_platform),\n'
+    '))]\n'
+    'compile_error!("The platform you\'re compiling for is not supported by winit");\n',
+    '')
+
+# [cfg-cleanup-26] winit/winit/src/platform/mod.rs: drop non-android platform re-exports
+for line in (
+    '#[cfg(macos_platform)]\npub use winit_appkit as macos;\n',
+    '#[cfg(orbital_platform)]\npub use winit_orbital as orbital;\n',
+    '#[cfg(ios_platform)]\npub use winit_uikit as ios;\n',
+    '#[cfg(wayland_platform)]\npub use winit_wayland as wayland;\n',
+    '#[cfg(web_platform)]\npub use winit_web as web;\n',
+    '#[cfg(windows_platform)]\npub use winit_win32 as windows;\n',
+    '#[cfg(x11_platform)]\npub use winit_x11 as x11;\n',
+):
+    rep('winit/winit/src/platform/mod.rs', line, '')
+
+# [cfg-cleanup-27] winit/winit/build.rs: only keep android_platform alias
+rep('winit/winit/build.rs',
+    '        // Systems.\n'
+    '        android_platform: { target_os = "android" },\n'
+    '        web_platform: { all(target_family = "wasm", target_os = "unknown") },\n'
+    '        macos_platform: { target_os = "macos" },\n'
+    '        ios_platform: { all(target_vendor = "apple", not(target_os = "macos")) },\n'
+    '        windows_platform: { target_os = "windows" },\n'
+    '        free_unix: { all(unix, not(target_vendor = "apple"), not(android_platform), not(target_os = "emscripten")) },\n'
+    '        redox: { target_os = "redox" },\n'
+    '\n'
+    '        // Native displays.\n'
+    '        x11_platform: { all(feature = "x11", free_unix, not(redox)) },\n'
+    '        wayland_platform: { all(feature = "wayland", free_unix, not(redox)) },\n'
+    '        orbital_platform: { redox },\n',
+    '        // Systems (Android-only fork).\n'
+    '        android_platform: { target_os = "android" },\n')
+
+print('=== cfg cleanup done: cfg-cleanup-10..27 (floem + winit) ===')
