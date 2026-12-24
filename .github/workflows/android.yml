@@ -43,6 +43,7 @@ jobs:
         run: |
           python3 scripts/patch_lapce.py
           python3 scripts/patch_lapce_app.py
+          python3 scripts/patch_cfg_cleanup.py
 
       - name: Build Lapce Android .so (log to file)
         working-directory: ./lapce-android
