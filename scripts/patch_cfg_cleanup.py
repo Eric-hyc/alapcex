@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Android-only cfg cleanup (floem + winit): drop dead desktop-only cfg branches.
+"""Android-only cfg cleanup (floem + winit) + touch tweaks.
 
 Runs after patch_lapce.py / patch_lapce_app.py (sees their edits, e.g.
 window_handle.rs linux/freebsd cfgs already include android).
@@ -243,9 +243,7 @@ rep('floem/src/window_id.rs',
     'fn maybe_yield_with_repaint(_window: &Arc<dyn Window>) {}')
 
 # ===========================================================================
-# winit cfg cleanup (cfg aliases from winit/winit/build.rs: android_platform,
-# macos_platform, windows_platform, ios_platform, web_platform, orbital_platform,
-# x11_platform, wayland_platform)
+# winit cfg cleanup
 # ===========================================================================
 
 # [cfg-cleanup-25] winit/winit/src/platform_impl/mod.rs: only android platform impl
@@ -308,11 +306,8 @@ rep('winit/winit/build.rs',
     '        android_platform: { target_os = "android" },\n')
 
 # ===========================================================================
-# lapce-proxy terminal.rs: PTY token constants were only defined for
-# linux|macos and windows -> on Android the match arms `PTY_*_TOKEN => {...}`
-# degraded into variable bindings (matching everything; warning: unreachable
-# pattern). Give android the unix tokens, drop the windows block, drop the
-# macos-only locale fn, and let the EIO check apply to android too.
+# lapce-proxy terminal.rs PTY token constants (undefined on android -> the match
+# arms degraded into variable bindings)
 # ===========================================================================
 
 # [cfg-cleanup-28] terminal.rs PTY token constants
@@ -352,4 +347,66 @@ rep('lapce/lapce-proxy/src/terminal.rs',
     '                                #[cfg(any(target_os = "linux", target_os = "android"))]\n'
     '                                if err.raw_os_error() == Some(libc::EIO) {')
 
-print('=== cfg cleanup done: cfg-cleanup-10..29 (floem + winit + terminal.rs) ===')
+# ===========================================================================
+# touch-as-mouse tweaks
+# ===========================================================================
+
+# [cfg-cleanup-30] winit-android: do NOT send PointerLeft on ACTION_UP.
+# Touch has no hover; sending PointerLeft right after PointerButton(Released)
+# closed hover-opened submenus immediately (and cleared hover state on every tap).
+# Keep PointerLeft for ACTION_CANCEL only.
+rep('winit/winit-android/src/event_loop.rs',
+    '                            let event = event::WindowEvent::PointerLeft {\n'
+    '                                device_id,\n'
+    '                                primary,\n'
+    '                                position: Some(position),\n'
+    '                                kind: match tool_type {\n'
+    '                                    android_activity::input::ToolType::Finger => {\n'
+    '                                        event::PointerKind::Touch(finger_id)\n'
+    '                                    },\n'
+    '                                    // TODO mouse events\n'
+    '                                    android_activity::input::ToolType::Mouse => continue,\n'
+    '                                    _ => event::PointerKind::Unknown,\n'
+    '                                },\n'
+    '                            };\n'
+    '                            app.window_event(&self.window_target, GLOBAL_WINDOW, event);\n'
+    '                        },',
+    '                            if let MotionAction::Cancel = action {\n'
+    '                                let event = event::WindowEvent::PointerLeft {\n'
+    '                                    device_id,\n'
+    '                                    primary,\n'
+    '                                    position: Some(position),\n'
+    '                                    kind: match tool_type {\n'
+    '                                        android_activity::input::ToolType::Finger => {\n'
+    '                                            event::PointerKind::Touch(finger_id)\n'
+    '                                        },\n'
+    '                                        // TODO mouse events\n'
+    '                                        android_activity::input::ToolType::Mouse => continue,\n'
+    '                                        _ => event::PointerKind::Unknown,\n'
+    '                                    },\n'
+    '                                };\n'
+    '                                app.window_event(&self.window_target, GLOBAL_WINDOW, event);\n'
+    '                            }\n'
+    '                        },')
+
+# [cfg-cleanup-31] floem context_menu_view: tapping a submenu parent opens the submenu
+rep('floem/src/window_handle.rs',
+    '                        .on_event_stop(EventListener::PointerDown, move |_| {\n'
+    '                            context_menu.update(|context_menu| {\n'
+    '                                if let Some((_, _, had_pointer_down)) = context_menu.as_mut() {\n'
+    '                                    *had_pointer_down = true;\n'
+    '                                }\n'
+    '                            });\n'
+    '                        })',
+    '                        .on_event_stop(EventListener::PointerDown, move |_| {\n'
+    '                            if has_submenu {\n'
+    '                                show_submenu.set(true);\n'
+    '                            }\n'
+    '                            context_menu.update(|context_menu| {\n'
+    '                                if let Some((_, _, had_pointer_down)) = context_menu.as_mut() {\n'
+    '                                    *had_pointer_down = true;\n'
+    '                                }\n'
+    '                            });\n'
+    '                        })')
+
+print('=== cfg cleanup done: cfg-cleanup-10..31 (floem + winit + terminal.rs + touch) ===')
