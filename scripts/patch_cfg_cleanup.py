@@ -307,4 +307,49 @@ rep('winit/winit/build.rs',
     '        // Systems (Android-only fork).\n'
     '        android_platform: { target_os = "android" },\n')
 
-print('=== cfg cleanup done: cfg-cleanup-10..27 (floem + winit) ===')
+# ===========================================================================
+# lapce-proxy terminal.rs: PTY token constants were only defined for
+# linux|macos and windows -> on Android the match arms `PTY_*_TOKEN => {...}`
+# degraded into variable bindings (matching everything; warning: unreachable
+# pattern). Give android the unix tokens, drop the windows block, drop the
+# macos-only locale fn, and let the EIO check apply to android too.
+# ===========================================================================
+
+# [cfg-cleanup-28] terminal.rs PTY token constants
+rep('lapce/lapce-proxy/src/terminal.rs',
+    '#[cfg(any(target_os = "linux", target_os = "macos"))]\n'
+    'const PTY_READ_WRITE_TOKEN: usize = 0;\n'
+    '#[cfg(any(target_os = "linux", target_os = "macos"))]\n'
+    'const PTY_CHILD_EVENT_TOKEN: usize = 1;\n'
+    '\n'
+    '#[cfg(target_os = "windows")]\n'
+    'const PTY_READ_WRITE_TOKEN: usize = 2;\n'
+    '#[cfg(target_os = "windows")]\n'
+    'const PTY_CHILD_EVENT_TOKEN: usize = 1;\n',
+    '#[cfg(any(target_os = "linux", target_os = "macos", target_os = "android"))]\n'
+    'const PTY_READ_WRITE_TOKEN: usize = 0;\n'
+    '#[cfg(any(target_os = "linux", target_os = "macos", target_os = "android"))]\n'
+    'const PTY_CHILD_EVENT_TOKEN: usize = 1;\n')
+
+# [cfg-cleanup-29] terminal.rs: macos locale fn + call; EIO check also on android
+rep('lapce/lapce-proxy/src/terminal.rs',
+    '        #[cfg(target_os = "macos")]\n        set_locale_environment();\n\n',
+    '')
+rep('lapce/lapce-proxy/src/terminal.rs',
+    '#[cfg(target_os = "macos")]\n'
+    'fn set_locale_environment() {\n'
+    '    let locale = locale_config::Locale::global_default()\n'
+    '        .to_string()\n'
+    '        .replace(\'-\', "_");\n'
+    '    unsafe {\n'
+    '        std::env::set_var("LC_ALL", locale + ".UTF-8");\n'
+    '    }\n'
+    '}\n',
+    '')
+rep('lapce/lapce-proxy/src/terminal.rs',
+    '                                #[cfg(target_os = "linux")]\n'
+    '                                if err.raw_os_error() == Some(libc::EIO) {',
+    '                                #[cfg(any(target_os = "linux", target_os = "android"))]\n'
+    '                                if err.raw_os_error() == Some(libc::EIO) {')
+
+print('=== cfg cleanup done: cfg-cleanup-10..29 (floem + winit + terminal.rs) ===')
