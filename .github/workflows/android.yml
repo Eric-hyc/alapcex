@@ -124,12 +124,12 @@ jobs:
           if-no-files-found: error
 
       # ---------------------------------------------------------------
-      # Emulator smoke test (x86_64 split APK): boot, install (logged),
-      # launch, logs, window/frame check + one screenshot.
+      # Emulator smoke test (x86_64 split APK, 1080x1920): boot, install
+      # (logged), launch, logs, window/frame check, screenshot, tap probe.
       # ---------------------------------------------------------------
-      - name: Emulator smoke test (install, boot, launch, logs)
+      - name: Emulator smoke test (install, boot, launch, logs, tap probe)
         if: success()
-        timeout-minutes: 20
+        timeout-minutes: 30
         run: |
           set -u
           export ANDROID_HOME=/usr/local/lib/android/sdk
@@ -146,6 +146,13 @@ jobs:
 
           mkdir -p "$ANDROID_AVD_HOME"
           echo no | timeout 120 avdmanager create avd -n test -k "system-images;android-30;default;x86_64" --force >> /tmp/avd.log 2>&1 || true
+          CFG="$ANDROID_AVD_HOME/test.avd/config.ini"
+          if [ -f "$CFG" ]; then
+            sed -i '/^hw\.lcd\./d' "$CFG"
+            printf 'hw.lcd.width=1080\nhw.lcd.height=1920\nhw.lcd.density=420\n' >> "$CFG"
+            echo "== avd config.ini lcd ==" >> /tmp/avd.log
+            grep '^hw.lcd' "$CFG" >> /tmp/avd.log || true
+          fi
           cat /tmp/avd.log || true
 
           timeout 30 adb start-server || true
@@ -160,6 +167,7 @@ jobs:
             fi
           done
           echo "booted=$booted (waited ~$((i*6))s)"
+          timeout 20 adb shell wm size >> /tmp/launch.log 2>&1 || true
           app_pid=""
           if [ "$booted" = "1" ]; then
             timeout 180 adb install -r /tmp/app-x86_64.apk > /tmp/launch.log 2>&1
@@ -181,6 +189,39 @@ jobs:
             timeout 20 adb shell dumpsys window 2>/dev/null | grep -E "mCurrentFocus|mFocusedApp" >> /tmp/launch.log || true
             timeout 20 adb shell dumpsys gfxinfo dev.hyc.floemshell 2>/dev/null | head -40 >> /tmp/launch.log || true
             timeout 30 adb exec-out screencap -p > /tmp/screen.png 2>/dev/null || true
+
+            # ---- multi-point tap probe (1080x1920 grid) ----
+            # tap grid points; keep a screenshot only when the UI changed (md5 compare),
+            # and tap the same spot again to try to close whatever opened.
+            mkdir -p /tmp/ciout/${{ github.run_id }}
+            : > /tmp/tap.log
+            timeout 30 adb exec-out screencap -p > /tmp/tap.png 2>/dev/null || true
+            prev=$(md5sum /tmp/tap.png 2>/dev/null | awk '{print $1}')
+            n=0
+            for y in 40 110 250 500 900 1500 1860; do
+              for x in 40 270 540 810 1040; do
+                n=$((n+1))
+                timeout 10 adb shell input tap $x $y || true
+                sleep 1
+                timeout 30 adb exec-out screencap -p > /tmp/tap.png 2>/dev/null || true
+                cur=$(md5sum /tmp/tap.png 2>/dev/null | awk '{print $1}')
+                if [ "$cur" != "$prev" ]; then
+                  echo "CHANGE tap#$n at ($x,$y)" >> /tmp/tap.log
+                  cp /tmp/tap.png /tmp/ciout/${{ github.run_id }}/tap_${n}_${x}_${y}.png 2>/dev/null || true
+                  prev=$cur
+                  timeout 10 adb shell input tap $x $y || true
+                  sleep 1
+                  timeout 30 adb exec-out screencap -p > /tmp/tap.png 2>/dev/null || true
+                  cur=$(md5sum /tmp/tap.png 2>/dev/null | awk '{print $1}')
+                  if [ "$cur" != "$prev" ]; then
+                    cp /tmp/tap.png /tmp/ciout/${{ github.run_id }}/tap_${n}_${x}_${y}_b.png 2>/dev/null || true
+                    prev=$cur
+                  fi
+                fi
+              done
+            done
+            echo "===== tap.log ====="
+            cat /tmp/tap.log 2>/dev/null || true
           fi
           timeout 60 adb logcat -d -b main,crash,system > /tmp/logcat.txt 2>&1 || true
           if [ -n "$app_pid" ]; then
@@ -215,6 +256,7 @@ jobs:
           cp /tmp/logcat_pid.txt  /tmp/ciout/${{ github.run_id }}/logcat_pid.txt 2>/dev/null || true
           cp /tmp/launch.log      /tmp/ciout/${{ github.run_id }}/launch.log 2>/dev/null || true
           cp /tmp/screen.png      /tmp/ciout/${{ github.run_id }}/screen.png 2>/dev/null || true
+          cp /tmp/tap.log         /tmp/ciout/${{ github.run_id }}/tap.log 2>/dev/null || true
           ls -la /tmp/ciout/${{ github.run_id }} || true
           git config user.name "github-actions"
           git config user.email "actions@github.com"
