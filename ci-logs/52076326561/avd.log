@@ -1,0 +1,6 @@
+Loading local repository...                                                     [=========                              ] 25% Loading local repository...       Auto-selecting single ABI x86_64
+Do you wish to create a custom hardware profile? [no] == avd config.ini lcd ==
+hw.lcd.width=3840
+hw.lcd.height=2160
+hw.lcd.density=420
+hw.initialOrientation=Landscape

@@ -1,0 +1,1073 @@
+12-27 07:56:19.530   168   168 W libc    : Unable to set property "ro.boottime.init.fsck.data" to "26": error code: 0xb
+12-27 07:56:19.543   168   168 W libc    : Unable to set property "ro.boottime.init.mount.data" to "8": error code: 0xb
+12-27 07:56:19.653     1     1 W libc    : Unable to set property "ro.crypto.state" to "unsupported": error code: 0xb
+12-27 07:56:20.876   272   272 I tombstoned: tombstoned successfully initialized
+12-27 07:56:21.473   130   130 W libc    : Unable to set property "ro.hardware.egl" to "emulation": error code: 0xb
+12-27 07:56:21.548   327   327 I libc    : malloc_limit: Allocation limit enabled, max size 415457280 bytes
+12-27 07:56:21.670   279   279 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-27 07:56:21.740   279   279 I AndroidRuntime: Using default boot image
+12-27 07:56:21.740   279   279 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:56:21.828   280   280 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+12-27 07:56:21.879   280   280 I AndroidRuntime: Using default boot image
+12-27 07:56:21.879   280   280 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:56:22.243   424   424 I libc    : malloc_limit: Allocation limit enabled, max size 134217728 bytes
+12-27 07:56:22.248   417   417 I installd: installd firing up
+12-27 07:56:22.248   417   417 E cutils  : Failed to read /data/misc/installd/layout_version: No such file or directory
+12-27 07:56:22.248   417   417 D installd: Assuming that device has multi-user storage layout; upgrade no longer supported
+12-27 07:56:22.248   417   417 D installd: Upgrading to /data/misc/user directories
+12-27 07:56:22.328   422   422 I libc    : malloc_limit: Allocation limit enabled, max size 415457280 bytes
+12-27 07:56:23.525   417   431 V installd: DexInv: --- BEGIN '/apex/com.android.permission/javalib/service-permission.jar' ---
+12-27 07:56:23.568   417   431 V installd: DexInv: --- END '/apex/com.android.permission/javalib/service-permission.jar' (success) ---
+12-27 07:56:23.570   417   431 V installd: DexInv: --- BEGIN '/apex/com.android.wifi/javalib/service-wifi.jar' ---
+12-27 07:56:23.989   417   431 V installd: DexInv: --- END '/apex/com.android.wifi/javalib/service-wifi.jar' (success) ---
+12-27 07:56:23.991   417   431 V installd: DexInv: --- BEGIN '/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar' ---
+12-27 07:56:24.051   417   431 V installd: DexInv: --- END '/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar' (success) ---
+12-27 07:56:24.217   505   542 I SystemConfig: Reading permissions from /system/etc/sysconfig/preinstalled-packages-platform.xml
+12-27 07:56:24.222   505   505 D CompatConfig: Found a config file: /system/etc/compatconfig/libcore-platform-compat-config.xml
+12-27 07:56:24.235   505   542 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-platform-handheld-product.xml
+12-27 07:56:24.235   505   542 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-platform-aosp-product.xml
+12-27 07:56:24.235   505   542 I SystemConfig: Reading permissions from /product/etc/sysconfig/preinstalled-packages-platform-overlays.xml
+12-27 07:56:24.243   417   431 D installd: Found quota mount /dev/block/dm-5 at /data
+12-27 07:56:24.243   417   431 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-27 07:56:24.356   505   505 I SystemServerTiming: StartPackageManagerService
+12-27 07:56:24.362   505   505 I PackageManagerTiming: create package manager
+12-27 07:56:24.363   505   505 I PackageManagerTiming: createSubComponents
+12-27 07:56:24.378   505   505 D PackageManagerTiming: createSubComponents took to complete: 15ms
+12-27 07:56:24.378   505   505 I PackageManagerTiming: addSharedUsers
+12-27 07:56:24.378   505   505 D PackageManagerTiming: addSharedUsers took to complete: 0ms
+12-27 07:56:24.379   505   505 I PackageManagerTiming: get system config
+12-27 07:56:24.379   505   505 D PackageManagerTiming: get system config took to complete: 0ms
+12-27 07:56:24.380   505   505 D PackageManager: Directories scanned as system partitions: [/system:0, /vendor:524288, /odm:4194304, /oem:262144, /product:1048576, /system_ext:2097152, /apex/com.android.vndk.v30:8388608, /apex/com.android.mediaprovider:8388608, /apex/com.android.resolv:8388608, /apex/com.android.apex.cts.shim:8388608, /apex/com.android.i18n:8388608, /apex/com.android.permission:8388608, /apex/com.android.media:8388608, /apex/com.android.extservices:8388608, /apex/com.android.neuralnetworks:8388608, /apex/com.android.art:8388608, /apex/com.android.adbd:8388608, /apex/com.android.tzdata:8388608, /apex/com.android.os.statsd:8388608, /apex/com.android.wifi:8388608, /apex/com.android.cellbroadcast:8388608, /apex/com.android.sdkext:8388608, /apex/com.android.conscrypt:8388608, /apex/com.android.runtime:8388608, /apex/com.android.ipsec:8388608, /apex/com.android.tethering:8388608, /apex/com.android.media.swcodec:8388608]
+12-27 07:56:24.381   505   505 I PackageManagerTiming: loadFallbacks
+12-27 07:56:24.382   505   505 D PackageManagerTiming: loadFallbacks took to complete: 1ms
+12-27 07:56:24.382   505   505 I PackageManagerTiming: read user settings
+12-27 07:56:24.382   505   505 I PackageManager: No settings file; creating initial state
+12-27 07:56:24.383   505   505 D PackageManagerTiming: read user settings took to complete: 0ms
+12-27 07:56:26.386   505   505 D PackageManager: No files in app dir /system_ext/overlay
+12-27 07:56:26.389   505   505 I PackageManager: /product/overlay/EmulationPixel3XL changed; collecting certs
+12-27 07:56:26.404   505   505 I PackageManager: /product/overlay/SystemUI__auto_generated_rro_product.apk changed; collecting certs
+12-27 07:56:26.409   505   505 I PackageManager: /product/overlay/IconPackFilledSettings changed; collecting certs
+12-27 07:56:26.410   505   505 I PackageManager: /product/overlay/framework-res__auto_generated_rro_product.apk changed; collecting certs
+12-27 07:56:26.429   505   505 I PackageManager: /product/overlay/IconPackRoundedLauncher changed; collecting certs
+12-27 07:56:26.431   505   505 I PackageManager: /product/overlay/NavigationBarModeGestural changed; collecting certs
+12-27 07:56:26.436   505   505 I PackageManager: /product/overlay/NavigationBarModeGesturalWideBack changed; collecting certs
+12-27 07:56:26.440   505   505 I PackageManager: /product/overlay/NavigationBarModeGesturalNarrowBack changed; collecting certs
+12-27 07:56:26.440   505   505 I PackageManager: /product/overlay/IconPackCircularThemePicker changed; collecting certs
+12-27 07:56:26.442   505   505 I PackageManager: /product/overlay/IconPackCircularSystemUI changed; collecting certs
+12-27 07:56:26.443   505   505 I PackageManager: /product/overlay/SystemUIEmulationPixel3a changed; collecting certs
+12-27 07:56:26.445   505   505 I PackageManager: /product/overlay/DisplayCutoutEmulationTall changed; collecting certs
+12-27 07:56:26.447   505   505 I PackageManager: /product/overlay/IconPackFilledSystemUI changed; collecting certs
+12-27 07:56:26.448   505   505 I PackageManager: /product/overlay/IconShapeTaperedRect changed; collecting certs
+12-27 07:56:26.450   505   505 I PackageManager: /product/overlay/AccentColorGreen changed; collecting certs
+12-27 07:56:26.452   505   505 I PackageManager: /product/overlay/SystemUIEmulationPixel4a changed; collecting certs
+12-27 07:56:26.452   505   505 I PackageManager: /product/overlay/EmulationPixel4a changed; collecting certs
+12-27 07:56:26.453   505   505 I PackageManager: /product/overlay/SystemUIEmulationPixel4XL changed; collecting certs
+12-27 07:56:26.454   505   505 I PackageManager: /product/overlay/AccentColorOrchid changed; collecting certs
+12-27 07:56:26.456   505   505 I PackageManager: /product/overlay/IconPackRoundedSystemUI changed; collecting certs
+12-27 07:56:26.457   505   505 I PackageManager: /product/overlay/DisplayCutoutEmulationHole changed; collecting certs
+12-27 07:56:26.459   505   505 I PackageManager: /product/overlay/IconPackRoundedAndroid changed; collecting certs
+12-27 07:56:26.460   505   505 I PackageManager: /product/overlay/EmulationPixel4XL changed; collecting certs
+12-27 07:56:26.462   505   505 I PackageManager: /product/overlay/IconPackFilledLauncher changed; collecting certs
+12-27 07:56:26.462   505   505 I PackageManager: /product/overlay/IconPackFilledAndroid changed; collecting certs
+12-27 07:56:26.465   505   505 I PackageManager: /product/overlay/IconPackCircularLauncher changed; collecting certs
+12-27 07:56:26.466   505   505 I PackageManager: /product/overlay/EmulatorTetheringConfigOverlay.apk changed; collecting certs
+12-27 07:56:26.467   505   505 I PackageManager: /product/overlay/AccentColorSpace changed; collecting certs
+12-27 07:56:26.468   505   505 I PackageManager: /product/overlay/SystemUIEmulationPixel3aXL changed; collecting certs
+12-27 07:56:26.469   505   505 I PackageManager: /product/overlay/DisplayCutoutEmulationDouble changed; collecting certs
+12-27 07:56:26.470   505   505 I PackageManager: /product/overlay/IconPackRoundedThemePicker changed; collecting certs
+12-27 07:56:26.470   505   505 I PackageManager: /product/overlay/IconShapeRoundedRect changed; collecting certs
+12-27 07:56:26.471   505   505 I PackageManager: /product/overlay/IconPackRoundedSettings changed; collecting certs
+12-27 07:56:26.472   505   505 I PackageManager: /product/overlay/SettingsProvider__auto_generated_rro_product.apk changed; collecting certs
+12-27 07:56:26.473   505   505 I PackageManager: /product/overlay/DisplayCutoutEmulationCorner changed; collecting certs
+12-27 07:56:26.474   505   505 I PackageManager: /product/overlay/IconShapeSquircle changed; collecting certs
+12-27 07:56:26.474   505   505 I PackageManager: /product/overlay/EmulationPixel5 changed; collecting certs
+12-27 07:56:26.475   505   505 I PackageManager: /product/overlay/CarrierConfig__auto_generated_rro_product.apk changed; collecting certs
+12-27 07:56:26.476   505   505 I PackageManager: /product/overlay/SystemUIEmulationPixel5 changed; collecting certs
+12-27 07:56:26.477   505   505 I PackageManager: /product/overlay/AccentColorPurple changed; collecting certs
+12-27 07:56:26.477   505   505 I PackageManager: /product/overlay/EmulationPixel4 changed; collecting certs
+12-27 07:56:26.478   505   505 I PackageManager: /product/overlay/FontNotoSerifSource changed; collecting certs
+12-27 07:56:26.479   505   505 I PackageManager: /product/overlay/IconShapeTeardrop changed; collecting certs
+12-27 07:56:26.480   505   505 I PackageManager: /product/overlay/IconPackCircularAndroid changed; collecting certs
+12-27 07:56:26.480   505   505 I PackageManager: /product/overlay/NavigationBarMode2Button changed; collecting certs
+12-27 07:56:26.481   505   505 I PackageManager: /product/overlay/AccentColorBlack changed; collecting certs
+12-27 07:56:26.482   505   505 I PackageManager: /product/overlay/IconPackFilledThemePicker changed; collecting certs
+12-27 07:56:26.483   505   505 I PackageManager: /product/overlay/AccentColorOcean changed; collecting certs
+12-27 07:56:26.483   505   505 I PackageManager: /product/overlay/AccentColorCinnamon changed; collecting certs
+12-27 07:56:26.484   505   505 I PackageManager: /product/overlay/SystemUIEmulationPixel2XL changed; collecting certs
+12-27 07:56:26.485   505   505 I PackageManager: /product/overlay/DisplayCutoutEmulationEmu01 changed; collecting certs
+12-27 07:56:26.486   505   505 I PackageManager: /product/overlay/IconPackCircularSettings changed; collecting certs
+12-27 07:56:26.486   505   505 I PackageManager: /product/overlay/DisplayCutoutEmulationWaterfall changed; collecting certs
+12-27 07:56:26.487   505   505 I PackageManager: /product/overlay/SystemUIEmulationPixel3 changed; collecting certs
+12-27 07:56:26.488   505   505 I PackageManager: /product/overlay/EmulationPixel2XL changed; collecting certs
+12-27 07:56:26.488   505   505 I PackageManager: /product/overlay/IconShapeVessel changed; collecting certs
+12-27 07:56:26.489   505   505 I PackageManager: /product/overlay/NavigationBarMode3Button changed; collecting certs
+12-27 07:56:26.490   505   505 I PackageManager: /product/overlay/NavigationBarModeGesturalExtraWideBack changed; collecting certs
+12-27 07:56:26.491   505   505 I PackageManager: /product/overlay/SystemUIEmulationPixel3XL changed; collecting certs
+12-27 07:56:26.492   505   505 I PackageManager: /product/overlay/IconShapePebble changed; collecting certs
+12-27 07:56:26.492   505   505 I PackageManager: /product/overlay/SystemUIEmulationPixel4 changed; collecting certs
+12-27 07:56:26.493   505   505 D PackageManager: No files in app dir /oem/overlay
+12-27 07:56:26.493   505   505 D PackageManager: No files in app dir /odm/overlay
+12-27 07:56:26.493   505   505 D PackageManager: No files in app dir /vendor/overlay
+12-27 07:56:26.493   505   505 W PackageManager: Failed to parse /system/framework/x86: Missing base APK in /system/framework/x86
+12-27 07:56:26.497   505   505 W PackageManager: Failed to parse /system/framework/x86_64: Missing base APK in /system/framework/x86_64
+12-27 07:56:26.497   505   505 W PackageManager: Failed to parse /system/framework/oat: Missing base APK in /system/framework/oat
+12-27 07:56:26.516   505   505 I PackageManager: /system/framework/framework-res.apk changed; collecting certs
+12-27 07:56:26.518   505   505 E PackageManager: Adding duplicate shared id: 1000 name=android
+12-27 07:56:26.524   505   505 I PackageManager: /system/priv-app/SharedStorageBackup changed; collecting certs
+12-27 07:56:26.526   505   505 I PackageManager: /system/priv-app/ONS changed; collecting certs
+12-27 07:56:26.529   505   505 E PackageManager: Adding duplicate shared id: 1001 name=com.android.ons
+12-27 07:56:26.530   505   505 I PackageManager: /system/priv-app/VpnDialogs changed; collecting certs
+12-27 07:56:26.534   505   505 I PackageManager: /system/priv-app/SettingsProvider changed; collecting certs
+12-27 07:56:26.538   505   505 E PackageManager: Adding duplicate shared id: 1000 name=com.android.providers.settings
+12-27 07:56:26.539   505   505 I PackageManager: New shared user android.media: id=10063
+12-27 07:56:26.539   505   505 I PackageManager: /system/priv-app/SoundPicker changed; collecting certs
+12-27 07:56:26.544   505   505 E PackageManager: Adding duplicate app id: 10063 name=com.android.soundpicker
+12-27 07:56:26.548   505   505 I PackageManager: New shared user android.uid.shared: id=10064
+12-27 07:56:26.548   505   505 I PackageManager: /system/priv-app/BlockedNumberProvider changed; collecting certs
+12-27 07:56:26.549   505   505 E PackageManager: Adding duplicate app id: 10064 name=com.android.providers.blockednumber
+12-27 07:56:26.550   505   505 I PackageManager: /system/priv-app/TimeZoneUpdater changed; collecting certs
+12-27 07:56:26.558   505   505 I PackageManager: /system/priv-app/CellBroadcastLegacyApp changed; collecting certs
+12-27 07:56:26.560   505   505 I PackageManager: /system/priv-app/CallLogBackup changed; collecting certs
+12-27 07:56:26.562   505   505 E PackageManager: Adding duplicate app id: 10064 name=com.android.calllogbackup
+12-27 07:56:26.567   505   505 I PackageManager: /system/priv-app/FusedLocation changed; collecting certs
+12-27 07:56:26.570   505   505 E PackageManager: Adding duplicate shared id: 1000 name=com.android.location.fused
+12-27 07:56:26.570   505   505 I PackageManager: New shared user android.uid.calendar: id=10067
+12-27 07:56:26.570   505   505 I PackageManager: /system/priv-app/CalendarProvider changed; collecting certs
+12-27 07:56:26.576   505   505 E PackageManager: Adding duplicate app id: 10067 name=com.android.providers.calendar
+12-27 07:56:26.576   505   505 I PackageManager: /system/priv-app/Shell changed; collecting certs
+12-27 07:56:26.577   505   505 E PackageManager: Adding duplicate shared id: 2000 name=com.android.shell
+12-27 07:56:26.580   505   505 I PackageManager: /system/priv-app/InputDevices changed; collecting certs
+12-27 07:56:26.581   505   505 E PackageManager: Adding duplicate shared id: 1000 name=com.android.inputdevices
+12-27 07:56:26.581   505   505 I PackageManager: /system/priv-app/ExternalStorageProvider changed; collecting certs
+12-27 07:56:26.582   505   505 I PackageManager: /system/priv-app/PackageInstaller changed; collecting certs
+12-27 07:56:26.585   505   505 I PackageManager: /system/priv-app/ProxyHandler changed; collecting certs
+12-27 07:56:26.589   505   505 I PackageManager: /system/priv-app/MmsService changed; collecting certs
+12-27 07:56:26.595   505   505 E PackageManager: Adding duplicate shared id: 1001 name=com.android.mms.service
+12-27 07:56:26.598   505   505 I PackageManager: /system/priv-app/ManagedProvisioning changed; collecting certs
+12-27 07:56:26.616   505   505 I PackageManager: /system/priv-app/UserDictionaryProvider changed; collecting certs
+12-27 07:56:26.618   505   505 E PackageManager: Adding duplicate app id: 10064 name=com.android.providers.userdictionary
+12-27 07:56:26.618   505   505 I PackageManager: /system/priv-app/BackupRestoreConfirmation changed; collecting certs
+12-27 07:56:26.622   505   505 I PackageManager: /system/priv-app/TeleService changed; collecting certs
+12-27 07:56:26.623   505   505 E PackageManager: Adding duplicate shared id: 1001 name=com.android.phone
+12-27 07:56:26.624   505   505 I PackageManager: /system/priv-app/StatementService changed; collecting certs
+12-27 07:56:26.631   505   505 I PackageManager: /system/priv-app/MediaProviderLegacy changed; collecting certs
+12-27 07:56:26.632   505   505 E PackageManager: Adding duplicate app id: 10063 name=com.android.providers.media
+12-27 07:56:26.633   505   505 I PackageManager: /system/priv-app/Tag changed; collecting certs
+12-27 07:56:26.634   505   505 I PackageManager: /system/priv-app/NetworkPermissionConfig changed; collecting certs
+12-27 07:56:26.636   505   505 E PackageManager: Adding duplicate shared id: 1073 name=com.android.networkstack.permissionconfig
+12-27 07:56:26.637   505   505 I PackageManager: /system/priv-app/MtpService changed; collecting certs
+12-27 07:56:26.638   505   505 E PackageManager: Adding duplicate app id: 10063 name=com.android.mtp
+12-27 07:56:26.638   505   505 I PackageManager: /system/priv-app/NetworkStack changed; collecting certs
+12-27 07:56:26.640   505   505 E PackageManager: Adding duplicate shared id: 1073 name=com.android.networkstack
+12-27 07:56:26.640   505   505 I PackageManager: /system/priv-app/BuiltInPrintService changed; collecting certs
+12-27 07:56:26.641   505   505 I PackageManager: /system/priv-app/ContactsProvider changed; collecting certs
+12-27 07:56:26.642   505   505 E PackageManager: Adding duplicate app id: 10064 name=com.android.providers.contacts
+12-27 07:56:26.642   505   505 I PackageManager: /system/priv-app/DocumentsUI changed; collecting certs
+12-27 07:56:26.643   505   505 I PackageManager: /system/priv-app/LocalTransport changed; collecting certs
+12-27 07:56:26.644   505   505 E PackageManager: Adding duplicate shared id: 1000 name=com.android.localtransport
+12-27 07:56:26.644   505   505 I PackageManager: /system/priv-app/DynamicSystemInstallationService changed; collecting certs
+12-27 07:56:26.645   505   505 E PackageManager: Adding duplicate shared id: 1000 name=com.android.dynsystem
+12-27 07:56:26.645   505   505 I PackageManager: /system/priv-app/TelephonyProvider changed; collecting certs
+12-27 07:56:26.646   505   505 E PackageManager: Adding duplicate shared id: 1001 name=com.android.providers.telephony
+12-27 07:56:26.648   505   505 I PackageManager: /system/priv-app/MusicFX changed; collecting certs
+12-27 07:56:26.649   505   505 I PackageManager: /system/priv-app/DownloadProviderUi changed; collecting certs
+12-27 07:56:26.649   505   505 E PackageManager: Adding duplicate app id: 10063 name=com.android.providers.downloads.ui
+12-27 07:56:26.650   505   505 I PackageManager: /system/priv-app/DownloadProvider changed; collecting certs
+12-27 07:56:26.650   505   505 E PackageManager: Adding duplicate app id: 10063 name=com.android.providers.downloads
+12-27 07:56:26.651   505   505 I PackageManager: /system/priv-app/Telecom changed; collecting certs
+12-27 07:56:26.651   505   505 E PackageManager: Adding duplicate shared id: 1000 name=com.android.server.telecom
+12-27 07:56:26.655   505   505 I PackageManager: /system/app/PacProcessor changed; collecting certs
+12-27 07:56:26.662   505   505 I PackageManager: /system/app/SecureElement changed; collecting certs
+12-27 07:56:26.668   505   505 E PackageManager: Adding duplicate shared id: 1068 name=com.android.se
+12-27 07:56:26.669   505   505 I PackageManager: /system/app/SafetyRegulatoryInfo changed; collecting certs
+12-27 07:56:26.673   505   505 I PackageManager: /system/app/ExtShared changed; collecting certs
+12-27 07:56:26.680   505   505 I PackageManager: /system/app/PartnerBookmarksProvider changed; collecting certs
+12-27 07:56:26.681   505   505 I PackageManager: /system/app/BluetoothMidiService changed; collecting certs
+12-27 07:56:26.688   505   505 I PackageManager: /system/app/PresencePolling changed; collecting certs
+12-27 07:56:26.689   505   505 E PackageManager: Adding duplicate shared id: 1001 name=com.android.service.ims.presence
+12-27 07:56:26.690   505   505 I PackageManager: /system/app/SimAppDialog changed; collecting certs
+12-27 07:56:26.696   505   505 I PackageManager: /system/app/BasicDreams changed; collecting certs
+12-27 07:56:26.700   505   505 I PackageManager: /system/app/PrintRecommendationService changed; collecting certs
+12-27 07:56:26.704   505   505 I PackageManager: /system/app/PrintSpooler changed; collecting certs
+12-27 07:56:26.706   505   505 I PackageManager: /system/app/Bluetooth changed; collecting certs
+12-27 07:56:26.708   505   505 E PackageManager: Adding duplicate shared id: 1002 name=com.android.bluetooth
+12-27 07:56:26.708   505   505 I PackageManager: /system/app/RcsService changed; collecting certs
+12-27 07:56:26.709   505   505 E PackageManager: Adding duplicate shared id: 1001 name=com.android.service.ims
+12-27 07:56:26.709   505   505 I PackageManager: /system/app/EasterEgg changed; collecting certs
+12-27 07:56:26.712   505   505 I PackageManager: /system/app/CaptivePortalLogin changed; collecting certs
+12-27 07:56:26.713   505   505 I PackageManager: /system/app/CarrierDefaultApp changed; collecting certs
+12-27 07:56:26.714   505   505 I PackageManager: /system/app/WallpaperBackup changed; collecting certs
+12-27 07:56:26.714   505   505 E PackageManager: Adding duplicate shared id: 1000 name=com.android.wallpaperbackup
+12-27 07:56:26.715   505   505 I PackageManager: /system/app/Stk changed; collecting certs
+12-27 07:56:26.715   505   505 E PackageManager: Adding duplicate shared id: 1001 name=com.android.stk
+12-27 07:56:26.716   505   505 I PackageManager: /system/app/KeyChain changed; collecting certs
+12-27 07:56:26.716   505   505 E PackageManager: Adding duplicate shared id: 1000 name=com.android.keychain
+12-27 07:56:26.717   505   505 I PackageManager: /system/app/CertInstaller changed; collecting certs
+12-27 07:56:26.717   505   505 I PackageManager: /system/app/BookmarkProvider changed; collecting certs
+12-27 07:56:26.718   505   505 I PackageManager: /system/app/Traceur changed; collecting certs
+12-27 07:56:26.719   505   505 I PackageManager: /system/app/HTMLViewer changed; collecting certs
+12-27 07:56:26.720   505   505 I PackageManager: /system/app/LiveWallpapersPicker changed; collecting certs
+12-27 07:56:26.721   505   505 I PackageManager: /system/app/CompanionDeviceManager changed; collecting certs
+12-27 07:56:26.722   505   505 I PackageManager: /system/app/NfcNci changed; collecting certs
+12-27 07:56:26.723   505   505 E PackageManager: Adding duplicate shared id: 1027 name=com.android.nfc
+12-27 07:56:26.723   505   505 D PackageManager: No files in app dir /vendor/priv-app
+12-27 07:56:26.723   505   505 D PackageManager: No files in app dir /vendor/app
+12-27 07:56:26.724   505   505 D PackageManager: No files in app dir /odm/priv-app
+12-27 07:56:26.724   505   505 D PackageManager: No files in app dir /odm/app
+12-27 07:56:26.724   505   505 D PackageManager: No files in app dir /oem/app
+12-27 07:56:26.726   505   505 I PackageManager: /product/priv-app/OneTimeInitializer changed; collecting certs
+12-27 07:56:26.733   505   505 I PackageManager: /product/priv-app/SettingsIntelligence changed; collecting certs
+12-27 07:56:26.735   505   505 I PackageManager: /product/priv-app/Contacts changed; collecting certs
+12-27 07:56:26.742   505   505 I PackageManager: /product/priv-app/Dialer changed; collecting certs
+12-27 07:56:26.748   505   505 I PackageManager: /product/app/Browser2 changed; collecting certs
+12-27 07:56:26.759   505   505 I PackageManager: /product/app/QuickSearchBox changed; collecting certs
+12-27 07:56:26.763   505   505 I PackageManager: /product/app/LatinIME changed; collecting certs
+12-27 07:56:26.768   505   505 I PackageManager: /product/app/PhotoTable changed; collecting certs
+12-27 07:56:26.774   505   505 I PackageManager: /product/app/ModuleMetadata changed; collecting certs
+12-27 07:56:26.784   505   505 I PackageManager: /product/app/messaging changed; collecting certs
+12-27 07:56:26.789   505   505 I PackageManager: /product/app/WallpaperPicker changed; collecting certs
+12-27 07:56:26.791   505   505 I PackageManager: /product/app/DeskClock changed; collecting certs
+12-27 07:56:26.793   505   505 I PackageManager: /product/app/Calendar changed; collecting certs
+12-27 07:56:26.795   505   505 I PackageManager: /product/app/Music changed; collecting certs
+12-27 07:56:26.796   505   505 I PackageManager: /product/app/Camera2 changed; collecting certs
+12-27 07:56:26.797   505   505 I PackageManager: /product/app/Gallery2 changed; collecting certs
+12-27 07:56:26.798   505   505 I PackageManager: /product/app/webview changed; collecting certs
+12-27 07:56:26.804   505   505 I PackageManager: /system_ext/priv-app/SdkSetup changed; collecting certs
+12-27 07:56:26.812   505   505 I PackageManager: /system_ext/priv-app/CarrierConfig changed; collecting certs
+12-27 07:56:26.817   505   505 I PackageManager: /system_ext/priv-app/MultiDisplayProvider changed; collecting certs
+12-27 07:56:26.820   505   505 E PackageManager: Adding duplicate shared id: 1000 name=com.android.emulator.multidisplay
+12-27 07:56:26.822   505   505 I PackageManager: /system_ext/priv-app/Provision changed; collecting certs
+12-27 07:56:26.824   505   505 I PackageManager: /system_ext/priv-app/Launcher3QuickStep changed; collecting certs
+12-27 07:56:26.827   505   505 I PackageManager: /system_ext/priv-app/EmulatorRadioConfig changed; collecting certs
+12-27 07:56:26.828   505   505 I PackageManager: New shared user com.android.emergency.uid: id=10118
+12-27 07:56:26.828   505   505 I PackageManager: /system_ext/priv-app/EmergencyInfo changed; collecting certs
+12-27 07:56:26.830   505   505 E PackageManager: Adding duplicate app id: 10118 name=com.android.emergency
+12-27 07:56:26.831   505   505 I PackageManager: /system_ext/priv-app/WallpaperCropper changed; collecting certs
+12-27 07:56:26.835   505   505 I PackageManager: /system_ext/priv-app/StorageManager changed; collecting certs
+12-27 07:56:26.856   505   505 I PackageManager: New shared user android.uid.systemui: id=10121
+12-27 07:56:26.856   505   505 I PackageManager: /system_ext/priv-app/SystemUI changed; collecting certs
+12-27 07:56:26.858   505   505 E PackageManager: Adding duplicate app id: 10121 name=com.android.systemui
+12-27 07:56:26.875   505   505 I PackageManager: /system_ext/priv-app/Settings changed; collecting certs
+12-27 07:56:26.876   505   505 E PackageManager: Adding duplicate shared id: 1000 name=com.android.settings
+12-27 07:56:26.877   505   505 D PackageManager: No files in app dir /system_ext/app
+12-27 07:56:26.877   505   505 D PackageManager: No files in app dir /apex/com.android.vndk.v30/priv-app
+12-27 07:56:26.877   505   505 D PackageManager: No files in app dir /apex/com.android.vndk.v30/app
+12-27 07:56:26.885   505   505 I PackageManager: /apex/com.android.mediaprovider/priv-app/MediaProvider changed; collecting certs
+12-27 07:56:26.887   505   505 D PackageManager: No files in app dir /apex/com.android.mediaprovider/app
+12-27 07:56:26.887   505   505 D PackageManager: No files in app dir /apex/com.android.resolv/priv-app
+12-27 07:56:26.887   505   505 D PackageManager: No files in app dir /apex/com.android.resolv/app
+12-27 07:56:26.889   505   505 I PackageManager: /apex/com.android.apex.cts.shim/priv-app/CtsShimPriv changed; collecting certs
+12-27 07:56:26.892   505   505 I PackageManager: /apex/com.android.apex.cts.shim/app/CtsShim changed; collecting certs
+12-27 07:56:26.893   505   505 D PackageManager: No files in app dir /apex/com.android.i18n/priv-app
+12-27 07:56:26.893   505   505 D PackageManager: No files in app dir /apex/com.android.i18n/app
+12-27 07:56:26.905   505   505 I PackageManager: /apex/com.android.permission/priv-app/PermissionController changed; collecting certs
+12-27 07:56:26.906   505   505 D PackageManager: No files in app dir /apex/com.android.permission/app
+12-27 07:56:26.907   505   505 D PackageManager: No files in app dir /apex/com.android.media/priv-app
+12-27 07:56:26.907   505   505 D PackageManager: No files in app dir /apex/com.android.media/app
+12-27 07:56:26.909   505   505 I PackageManager: /apex/com.android.extservices/priv-app/ExtServices changed; collecting certs
+12-27 07:56:26.911   505   505 D PackageManager: No files in app dir /apex/com.android.extservices/app
+12-27 07:56:26.911   505   505 D PackageManager: No files in app dir /apex/com.android.neuralnetworks/priv-app
+12-27 07:56:26.911   505   505 D PackageManager: No files in app dir /apex/com.android.neuralnetworks/app
+12-27 07:56:26.911   505   505 D PackageManager: No files in app dir /apex/com.android.art/priv-app
+12-27 07:56:26.911   505   505 D PackageManager: No files in app dir /apex/com.android.art/app
+12-27 07:56:26.911   505   505 D PackageManager: No files in app dir /apex/com.android.adbd/priv-app
+12-27 07:56:26.911   505   505 D PackageManager: No files in app dir /apex/com.android.adbd/app
+12-27 07:56:26.911   505   505 D PackageManager: No files in app dir /apex/com.android.tzdata/priv-app
+12-27 07:56:26.911   505   505 D PackageManager: No files in app dir /apex/com.android.tzdata/app
+12-27 07:56:26.911   505   505 D PackageManager: No files in app dir /apex/com.android.os.statsd/priv-app
+12-27 07:56:26.911   505   505 D PackageManager: No files in app dir /apex/com.android.os.statsd/app
+12-27 07:56:26.915   505   505 I PackageManager: /apex/com.android.wifi/priv-app/ServiceWifiResources changed; collecting certs
+12-27 07:56:26.919   505   505 I PackageManager: /apex/com.android.wifi/app/OsuLogin changed; collecting certs
+12-27 07:56:26.924   505   505 I PackageManager: /apex/com.android.cellbroadcast/priv-app/CellBroadcastServiceModule changed; collecting certs
+12-27 07:56:26.926   505   505 E PackageManager: Adding duplicate shared id: 1073 name=com.android.cellbroadcastservice
+12-27 07:56:26.931   505   505 W PackageManager: Unable to update from com.android.cellbroadcastreceiver to com.android.cellbroadcastreceiver.module: old package still exists
+12-27 07:56:26.931   505   505 I PackageManager: /apex/com.android.cellbroadcast/priv-app/CellBroadcastApp changed; collecting certs
+12-27 07:56:26.932   505   505 W PackageManager: Unable to update from com.android.cellbroadcastreceiver to com.android.cellbroadcastreceiver.module: old package still exists
+12-27 07:56:26.933   505   505 D PackageManager: No files in app dir /apex/com.android.cellbroadcast/app
+12-27 07:56:26.933   505   505 D PackageManager: No files in app dir /apex/com.android.sdkext/priv-app
+12-27 07:56:26.933   505   505 D PackageManager: No files in app dir /apex/com.android.sdkext/app
+12-27 07:56:26.933   505   505 D PackageManager: No files in app dir /apex/com.android.conscrypt/priv-app
+12-27 07:56:26.933   505   505 D PackageManager: No files in app dir /apex/com.android.conscrypt/app
+12-27 07:56:26.933   505   505 D PackageManager: No files in app dir /apex/com.android.runtime/priv-app
+12-27 07:56:26.933   505   505 D PackageManager: No files in app dir /apex/com.android.runtime/app
+12-27 07:56:26.933   505   505 D PackageManager: No files in app dir /apex/com.android.ipsec/priv-app
+12-27 07:56:26.933   505   505 D PackageManager: No files in app dir /apex/com.android.ipsec/app
+12-27 07:56:26.937   505   505 I PackageManager: /apex/com.android.tethering/priv-app/Tethering changed; collecting certs
+12-27 07:56:26.939   505   505 E PackageManager: Adding duplicate shared id: 1073 name=com.android.networkstack.tethering
+12-27 07:56:26.940   505   505 D PackageManager: No files in app dir /apex/com.android.tethering/app
+12-27 07:56:26.940   505   505 D PackageManager: No files in app dir /apex/com.android.media.swcodec/priv-app
+12-27 07:56:26.940   505   505 D PackageManager: No files in app dir /apex/com.android.media.swcodec/app
+12-27 07:56:26.943   505   505 I PackageManager: Finished scanning system apps. Time: 2561 ms, packageCount: 163 , timePerPackage: 15 , cached: 0
+12-27 07:56:26.943   505   505 D PackageManager: No files in app dir /data/app
+12-27 07:56:26.944   505   505 I PackageManager: Finished scanning non-system apps. Time: 1 ms, packageCount: 0 , timePerPackage: 0 , cached: 0
+12-27 07:56:26.945   417   431 E installd: Invalid path /apex/com.android.cellbroadcast/priv-app/CellBroadcastServiceModule: No such file or directory
+12-27 07:56:26.945   417   431 E installd: Invalid path /system/framework/framework-res.apk: No such file or directory
+12-27 07:56:26.945   417   431 E installd: Invalid path /system_ext/priv-app/Settings: No such file or directory
+12-27 07:56:26.946   505   505 I PackageManager: Time to scan packages: 2.564 seconds
+12-27 07:56:26.947   505   505 I PackageManager: Permission ownership changed. Updating all permissions.
+12-27 07:56:26.954   505   505 V PackageManager: reconcileAppsData for null u0 0x1 migrateAppData=true
+12-27 07:56:26.978   505   505 V PackageManager: reconcileAppsData finished 21 packages
+12-27 07:56:26.978   505   505 I PackageManagerTiming: write settings
+12-27 07:56:26.992   505   505 D PackageManagerTiming: write settings took to complete: 14ms
+12-27 07:56:26.992   505   505 E PackageManager: There should probably be a verifier, but, none were found
+12-27 07:56:26.993   505   505 D PackageManager: Ephemeral resolver NOT found; no matching intent filters
+12-27 07:56:26.994   505   505 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:26.994   505   505 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:26.997   505   505 I PackageManagerTiming: GC
+12-27 07:56:27.030   505   505 D PackageManagerTiming: GC took to complete: 33ms
+12-27 07:56:27.030   505   505 D PackageManagerTiming: create package manager took to complete: 2668ms
+12-27 07:56:27.035   505   505 D SystemServerTiming: StartPackageManagerService took to complete: 2679ms
+12-27 07:56:27.234   505   570 I PackageManager: Deferred reconcileAppsData finished 142 packages
+12-27 07:56:27.280   417   572 D installd: Found quota mount /dev/block/dm-5 at /data
+12-27 07:56:27.280   417   572 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-27 07:56:27.360   505   505 I SettingsState: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-27 07:56:27.360   505   505 I SettingsState: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-27 07:56:27.360   505   505 I SettingsState: 	at android.app.ActivityThread.installSystemProviders(ActivityThread.java:7431)
+12-27 07:56:27.360   505   505 I SettingsState: 	at com.android.server.am.ActivityManagerService.installSystemProviders(ActivityManagerService.java:7917)
+12-27 07:56:27.363   505   505 I SettingsState: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-27 07:56:27.363   505   505 I SettingsState: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-27 07:56:27.363   505   505 I SettingsState: 	at android.app.ActivityThread.installSystemProviders(ActivityThread.java:7431)
+12-27 07:56:27.363   505   505 I SettingsState: 	at com.android.server.am.ActivityManagerService.installSystemProviders(ActivityManagerService.java:7917)
+12-27 07:56:27.365   505   505 I SettingsState: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-27 07:56:27.365   505   505 I SettingsState: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-27 07:56:27.365   505   505 I SettingsState: 	at android.app.ActivityThread.installSystemProviders(ActivityThread.java:7431)
+12-27 07:56:27.365   505   505 I SettingsState: 	at com.android.server.am.ActivityManagerService.installSystemProviders(ActivityManagerService.java:7917)
+12-27 07:56:27.384   505   505 I SettingsState: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-27 07:56:27.384   505   505 I SettingsState: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-27 07:56:27.384   505   505 I SettingsState: 	at android.app.ActivityThread.installSystemProviders(ActivityThread.java:7431)
+12-27 07:56:27.384   505   505 I SettingsState: 	at com.android.server.am.ActivityManagerService.installSystemProviders(ActivityManagerService.java:7917)
+12-27 07:56:27.385   505   505 I SettingsState: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-27 07:56:27.385   505   505 I SettingsState: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-27 07:56:27.385   505   505 I SettingsState: 	at android.app.ActivityThread.installSystemProviders(ActivityThread.java:7431)
+12-27 07:56:27.385   505   505 I SettingsState: 	at com.android.server.am.ActivityManagerService.installSystemProviders(ActivityManagerService.java:7917)
+12-27 07:56:27.541   417   572 D installd: Found quota mount /dev/block/dm-5 at /data
+12-27 07:56:27.542   417   572 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-27 07:56:27.548   417   572 D installd: Found quota mount /dev/block/dm-5 at /data
+12-27 07:56:27.548   417   572 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-27 07:56:27.549   417   520 D installd: Found quota mount /dev/block/dm-5 at /data
+12-27 07:56:27.549   417   520 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-27 07:56:27.595   417   572 V installd: DexInv: --- BEGIN '/apex/com.android.extservices/priv-app/ExtServices/ExtServices.apk' ---
+12-27 07:56:27.738   417   572 V installd: DexInv: --- END '/apex/com.android.extservices/priv-app/ExtServices/ExtServices.apk' (success) ---
+12-27 07:56:27.755   417   572 V installd: DexInv: --- BEGIN '/apex/com.android.permission/priv-app/PermissionController/PermissionController.apk' ---
+12-27 07:56:28.110   417   572 V installd: DexInv: --- END '/apex/com.android.permission/priv-app/PermissionController/PermissionController.apk' (success) ---
+12-27 07:56:28.178   417   572 V installd: DexInv: --- BEGIN '/apex/com.android.cellbroadcast/priv-app/CellBroadcastServiceModule/CellBroadcastServiceModule.apk' ---
+12-27 07:56:28.225   417   572 V installd: DexInv: --- END '/apex/com.android.cellbroadcast/priv-app/CellBroadcastServiceModule/CellBroadcastServiceModule.apk' (success) ---
+12-27 07:56:28.243   417   572 V installd: DexInv: --- BEGIN '/apex/com.android.tethering/priv-app/Tethering/Tethering.apk' ---
+12-27 07:56:28.314   417   572 V installd: DexInv: --- END '/apex/com.android.tethering/priv-app/Tethering/Tethering.apk' (success) ---
+12-27 07:56:28.323   417   572 V installd: DexInv: --- BEGIN '/apex/com.android.cellbroadcast/priv-app/CellBroadcastApp/CellBroadcastApp.apk' ---
+12-27 07:56:28.482   417   572 V installd: DexInv: --- END '/apex/com.android.cellbroadcast/priv-app/CellBroadcastApp/CellBroadcastApp.apk' (success) ---
+12-27 07:56:28.495   417   572 V installd: DexInv: --- BEGIN '/apex/com.android.mediaprovider/priv-app/MediaProvider/MediaProvider.apk' ---
+12-27 07:56:28.651   417   572 V installd: DexInv: --- END '/apex/com.android.mediaprovider/priv-app/MediaProvider/MediaProvider.apk' (success) ---
+12-27 07:56:28.654   417   572 V installd: DexInv: --- BEGIN '/apex/com.android.wifi/app/OsuLogin/OsuLogin.apk' ---
+12-27 07:56:28.702   417   572 V installd: DexInv: --- END '/apex/com.android.wifi/app/OsuLogin/OsuLogin.apk' (success) ---
+12-27 07:56:28.715   505   505 W PackageManager: No disk maintenance in 1798358188715; running immediately
+12-27 07:56:29.024   505   505 E AppIdleHistory: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-27 07:56:29.024   505   505 E AppIdleHistory: 	at libcore.io.Linux.open(Native Method)
+12-27 07:56:29.024   505   505 E AppIdleHistory: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-27 07:56:29.024   505   505 E AppIdleHistory: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-27 07:56:29.024   505   505 E AppIdleHistory: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-27 07:56:29.041   505   650 W FileUtils: 	at libcore.io.Linux.chmod(Native Method)
+12-27 07:56:29.041   505   650 W FileUtils: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+12-27 07:56:29.041   505   650 W FileUtils: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:80)
+12-27 07:56:29.083   505   505 I SystemServerTiming: MakePackageManagerServiceReady
+12-27 07:56:29.108   505   505 I PackageManager: Permission ownership changed. Updating all permissions.
+12-27 07:56:29.113   311   311 W libc    : Unable to set property "vendor.wlan.firmware.version" to "1.0": error code: 0x18
+12-27 07:56:29.118   311   311 W libc    : Unable to set property "vendor.wlan.driver.version" to "1.0": error code: 0x18
+12-27 07:56:29.157   505   533 D PackageManager: Size of mPackageChangeObservers after registry is 1
+12-27 07:56:29.195   505   505 D SystemServerTiming: MakePackageManagerServiceReady took to complete: 112ms
+12-27 07:56:29.288   505   532 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:29.288   505   532 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:29.321   737   737 I RuntimePermissions: observing PreinstalledUserPackageInfoLiveData for 0 in RuntimePermissionsUpgradeController
+12-27 07:56:29.321   737   771 I PreinstalledUserPackageInfos: updating PreinstalledUserPackageInfosLiveData for user 0
+12-27 07:56:29.371   505   575 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:29.371   505   575 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:29.375   505   505 I PackageManager: Permission ownership changed. Updating all permissions.
+12-27 07:56:29.519   847   847 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-27 07:56:29.521   838   838 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-27 07:56:29.777   505   505 V StorageManagerService: Package com.android.certinstaller does not have legacy storage
+12-27 07:56:29.778   505   505 V StorageManagerService: Package com.android.packageinstaller does not have legacy storage
+12-27 07:56:30.587   505   789 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:30.587   505   789 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:32.770   505   535 V PackageManager: reconcileAppsData for null u0 0x2 migrateAppData=true
+12-27 07:56:33.857   505   535 V PackageManager: reconcileAppsData finished 163 packages
+12-27 07:56:34.390   505   650 W FileUtils: 	at libcore.io.Linux.chmod(Native Method)
+12-27 07:56:34.390   505   650 W FileUtils: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+12-27 07:56:34.390   505   650 W FileUtils: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:80)
+12-27 07:56:34.476   505   650 W FileUtils: 	at libcore.io.Linux.chmod(Native Method)
+12-27 07:56:34.476   505   650 W FileUtils: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+12-27 07:56:34.476   505   650 W FileUtils: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:80)
+12-27 07:56:36.458  1629  1629 D StrictMode: 	at libcore.io.BlockGuardOs.mkdir(BlockGuardOs.java:235)
+12-27 07:56:36.458  1629  1629 D StrictMode: 	at libcore.io.ForwardingOs.mkdir(ForwardingOs.java:156)
+12-27 07:56:36.458  1629  1629 D StrictMode: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-27 07:56:36.458  1629  1629 D StrictMode: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-27 07:56:36.458  1629  1629 D StrictMode: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-27 07:56:36.458  1629  1629 D StrictMode: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:78)
+12-27 07:56:36.458  1629  1629 D StrictMode: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+12-27 07:56:36.458  1629  1629 D StrictMode: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-27 07:56:36.458  1629  1629 D StrictMode: 	at android.app.ActivityThread.installProvider(ActivityThread.java:7239)
+12-27 07:56:36.458  1629  1629 D StrictMode: 	at android.app.ActivityThread.installContentProviders(ActivityThread.java:6780)
+12-27 07:56:36.485   505   789 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:36.485   505   789 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:37.066   505   533 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:37.066   505   533 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:37.177   505   994 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:37.177   505   994 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:37.440   417   573 D installd: Found quota mount /dev/block/dm-5 at /data
+12-27 07:56:37.440   417   573 D installd: Found quota mount /dev/block/dm-5 at /data/user/0
+12-27 07:56:37.440   417   573 D installd: Found quota mount /dev/block/dm-5 at /mnt/pass_through/0/emulated
+12-27 07:56:37.440   417   573 D installd: Found quota mount /dev/block/dm-5 at /mnt/androidwritable/0/emulated/0/Android/data
+12-27 07:56:37.440   417   573 D installd: Found quota mount /dev/block/dm-5 at /mnt/installer/0/emulated/0/Android/data
+12-27 07:56:37.440   417   573 D installd: Found quota mount /dev/block/dm-5 at /storage/emulated/0/Android/data
+12-27 07:56:37.440   417   573 D installd: Found quota mount /dev/block/dm-5 at /mnt/user/0/emulated/0/Android/data
+12-27 07:56:37.440   417   573 D installd: Found quota mount /dev/block/dm-5 at /mnt/androidwritable/0/emulated/0/Android/obb
+12-27 07:56:37.440   417   573 D installd: Found quota mount /dev/block/dm-5 at /mnt/installer/0/emulated/0/Android/obb
+12-27 07:56:37.440   417   573 D installd: Found quota mount /dev/block/dm-5 at /storage/emulated/0/Android/obb
+12-27 07:56:37.440   417   573 D installd: Found quota mount /dev/block/dm-5 at /mnt/user/0/emulated/0/Android/obb
+12-27 07:56:37.440   417   573 D installd: Found storage mount /dev/block/dm-5 at /mnt/pass_through/0/emulated
+12-27 07:56:39.339  1854  1854 I abb     : StartCommandInProcess(7061636b61676500696e7374616c6c00 package.install. [truncated])
+12-27 07:56:39.915   505   790 W system_server: Long monitor contention with owner Binder:505_B (1158) at com.android.server.pm.PackageSetting com.android.server.pm.PackageManagerService.getPackageSettingInternal(java.lang.String, int)(PackageManagerService.java:25244) waiters=0 in java.lang.String com.android.server.pm.PackageManagerService.getInstantAppPackageName(int) for 366ms
+12-27 07:56:39.917   505  1825 W system_server: Long monitor contention with owner Binder:505_B (1158) at com.android.server.pm.PackageSetting com.android.server.pm.PackageManagerService.getPackageSettingInternal(java.lang.String, int)(PackageManagerService.java:25244) waiters=1 in java.lang.String com.android.server.pm.PackageManagerService.getInstantAppPackageName(int) for 368ms
+12-27 07:56:39.917   505   533 W system_server: Long monitor contention with owner Binder:505_B (1158) at com.android.server.pm.PackageSetting com.android.server.pm.PackageManagerService.getPackageSettingInternal(java.lang.String, int)(PackageManagerService.java:25244) waiters=2 in java.lang.String com.android.server.pm.PackageManagerService.getInstantAppPackageName(int) for 368ms
+12-27 07:56:39.918   505  1205 W system_server: Long monitor contention with owner Binder:505_B (1158) at com.android.server.pm.PackageSetting com.android.server.pm.PackageManagerService.getPackageSettingInternal(java.lang.String, int)(PackageManagerService.java:25244) waiters=4 in int com.android.server.pm.permission.PermissionManagerService.checkUidPermission(java.lang.String, int) for 368ms
+12-27 07:56:39.918   505   933 W system_server: Long monitor contention with owner Binder:505_B (1158) at com.android.server.pm.PackageSetting com.android.server.pm.PackageManagerService.getPackageSettingInternal(java.lang.String, int)(PackageManagerService.java:25244) waiters=6 in int com.android.server.pm.permission.PermissionManagerService.checkUidPermission(java.lang.String, int) for 352ms
+12-27 07:56:39.919   505   575 W system_server: Long monitor contention with owner Binder:505_B (1158) at com.android.server.pm.PackageSetting com.android.server.pm.PackageManagerService.getPackageSettingInternal(java.lang.String, int)(PackageManagerService.java:25244) waiters=7 in int com.android.server.pm.permission.PermissionManagerService.checkUidPermission(java.lang.String, int) for 305ms
+12-27 07:56:39.919   505   643 W system_server: Long monitor contention with owner Binder:505_B (1158) at com.android.server.pm.PackageSetting com.android.server.pm.PackageManagerService.getPackageSettingInternal(java.lang.String, int)(PackageManagerService.java:25244) waiters=10 in java.lang.String com.android.server.pm.PackageManagerService.getInstantAppPackageName(int) for 172ms
+12-27 07:56:39.938   505  1902 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:39.938   505  1902 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:39.939   505  1902 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:39.939   505  1902 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:39.950   505  1902 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:39.950   505  1902 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:39.952   505  1905 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:39.952   505  1905 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:39.952   505  1896 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:39.952   505  1896 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:41.609   505  1902 W system_server: Long monitor contention with owner android.fg (535) at android.content.pm.PackageInfo com.android.server.pm.PackageManagerService.getPackageInfoInternal(java.lang.String, long, int, int, int)(PackageManagerService.java:4564) waiters=1 in int com.android.server.pm.permission.PermissionManagerService.checkUidPermission(java.lang.String, int) for 319ms
+12-27 07:56:41.866   505  1900 W system_server: Long monitor contention with owner android.bg (543) at android.content.pm.PackageInfo com.android.server.pm.PackageManagerService.getPackageInfoInternal(java.lang.String, long, int, int, int)(PackageManagerService.java:4564) waiters=4 in int com.android.server.pm.permission.PermissionManagerService.checkUidPermission(java.lang.String, int) for 112ms
+12-27 07:56:43.150   505   560 I PackageManager: Integrity check passed for file:///data/app/vmdl907001105.tmp
+12-27 07:56:43.219  1629  1629 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:71)
+12-27 07:56:43.219  1629  1629 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:72)
+12-27 07:56:43.234  1629  1629 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:71)
+12-27 07:56:43.234  1629  1629 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:72)
+12-27 07:56:43.234  1629  1629 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:249)
+12-27 07:56:43.234  1629  1629 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-27 07:56:43.234  1629  1629 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-27 07:56:43.234  1629  1629 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:252)
+12-27 07:56:43.234  1629  1629 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-27 07:56:43.234  1629  1629 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-27 07:56:43.234  1629  1629 D StrictMode: 	at libcore.io.BlockGuardOs.fstat(BlockGuardOs.java:174)
+12-27 07:56:43.234  1629  1629 D StrictMode: 	at libcore.io.ForwardingOs.fstat(ForwardingOs.java:106)
+12-27 07:56:43.234  1629  1629 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:481)
+12-27 07:56:43.235  1629  1629 D StrictMode: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:417)
+12-27 07:56:43.235  1629  1629 D StrictMode: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:240)
+12-27 07:56:43.235  1629  1629 D StrictMode: 	at libcore.io.IoBridge.write(IoBridge.java:535)
+12-27 07:56:43.235  1629  1629 D StrictMode: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:78)
+12-27 07:56:43.235  1629  1629 D StrictMode: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+12-27 07:56:43.235  1629  1629 D StrictMode: 	at libcore.io.BlockGuardOs.stat(BlockGuardOs.java:389)
+12-27 07:56:43.235  1629  1629 D StrictMode: 	at libcore.io.ForwardingOs.stat(ForwardingOs.java:221)
+12-27 07:56:43.235  1629  1629 D StrictMode: 	at libcore.io.BlockGuardOs.remove(BlockGuardOs.java:340)
+12-27 07:56:43.235  1629  1629 D StrictMode: 	at libcore.io.ForwardingOs.remove(ForwardingOs.java:185)
+12-27 07:56:43.350   505   560 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:43.350   505   560 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:43.358   505  1900 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:43.358   505  1900 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:43.382   417   573 E installd: Couldn't opendir /data/app/vmdl907001105.tmp: No such file or directory
+12-27 07:56:43.382   417   573 E installd: Failed to delete /data/app/vmdl907001105.tmp: No such file or directory
+12-27 07:56:43.401   737  2001 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-27 07:56:43.401   737  2001 E BackupHelper: 	at libcore.io.Linux.open(Native Method)
+12-27 07:56:43.401   737  2001 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-27 07:56:43.401   737  2001 E BackupHelper: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-27 07:56:43.401   737  2001 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-27 07:56:43.401   737  2001 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-27 07:56:43.421  1385  1385 I MediaProvider: Invalidating LocalCallingIdentity cache for package dev.hyc.floemshell. Reason: package android.intent.action.PACKAGE_ADDED
+12-27 07:56:43.499   698   698 D AvrcpMediaPlayerList: Name of package changed: dev.hyc.floemshell
+12-27 07:56:43.610   505  1898 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=dev.hyc.floemshell/android.app.NativeActivity} from uid 2000
+12-27 07:56:43.982   505   545 I ActivityManager: Start proc 2042:dev.hyc.floemshell/u0a130 for pre-top-activity {dev.hyc.floemshell/android.app.NativeActivity}
+12-27 07:56:44.303   505  1900 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:44.303   505  1900 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:44.512  2042  2084 I RustStdoutStderr: [2m2026-12-27T07:56:44.510801Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m4121:[0m Failed to obtain shell environment: environment variable not found
+12-27 07:56:44.512  2042  2084 I RustStdoutStderr: [2m2026-12-27T07:56:44.510919Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m3887:[0m No such file or directory (os error 2)
+12-27 07:56:44.512  2042  2084 I RustStdoutStderr: [2m2026-12-27T07:56:44.510970Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m3896:[0m No such file or directory (os error 2)
+12-27 07:56:44.540  2042  2084 I RustStdoutStderr: [2m2026-12-27T07:56:44.540367Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::app[0m[2m:[0m [2m408:[0m No such file or directory (os error 2)
+12-27 07:56:44.568   505   997 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:44.568   505   997 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:45.122   505   543 D ArtManagerInternalImpl: /data/misc/iorapd/dev.hyc.floemshell/1/android.app.NativeActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-27 07:56:45.127   505   543 I ActivityTaskManager: Displayed dev.hyc.floemshell/android.app.NativeActivity: +1s462ms
+12-27 07:56:45.208  2042  2086 D vulkan  : searching for layers in '/data/app/~~U76Yc6PjZwXvhjuRmI2CdA==/dev.hyc.floemshell--gDv-pv7mT3LyKuxIbAg8Q==/lib/x86_64'
+12-27 07:56:45.208  2042  2086 D vulkan  : searching for layers in '/data/app/~~U76Yc6PjZwXvhjuRmI2CdA==/dev.hyc.floemshell--gDv-pv7mT3LyKuxIbAg8Q==/base.apk!/lib/x86_64'
+12-27 07:56:45.454  2042  2084 I RustStdoutStderr: [2m2026-12-27T07:56:45.454141Z[0m [31mERROR[0m FindGrammar [2mlapce_app::app[0m[2m:[0m [2m4025:[0m failed to obtain release info: Failed to retrieve releases for tree-sitter-grammars
+12-27 07:56:45.855  2042  2086 I chatty  : uid=10130(dev.hyc.floemshell) android_main identical 2 lines
+12-27 07:56:45.884  2042  2084 I RustStdoutStderr: [floem] adapter: AdapterInfo { name: "Android Emulator OpenGL ES Translator (Google SwiftShader)", vendor: 0, device: 0, device_type: Cpu, driver: "", driver_info: "OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1)", backend: Gl } max_compute_workgroups_per_dimension=0
+12-27 07:56:45.934  2042  2084 I RustStdoutStderr: [2m2026-12-27T07:56:45.934596Z[0m [31mERROR[0m ThreadId(02) [2mlapce_app::plugin[0m[2m:[0m [2m395:[0m error sending request for url (https://plugins.lapce.dev/api/v1/plugins?q=&offset=0): error trying to connect: dns error: failed to lookup address information: No address associated with hostname
+12-27 07:56:45.934  2042  2084 I RustStdoutStderr: 
+12-27 07:56:45.934  2042  2084 I RustStdoutStderr: Caused by:
+12-27 07:56:45.934  2042  2084 I RustStdoutStderr:     0: error trying to connect: dns error: failed to lookup address information: No address associated with hostname
+12-27 07:56:45.934  2042  2084 I RustStdoutStderr:     1: dns error: failed to lookup address information: No address associated with hostname
+12-27 07:56:45.934  2042  2084 I RustStdoutStderr:     2: failed to lookup address information: No address associated with hostname
+12-27 07:56:46.015   505  1205 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:46.015   505  1205 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:46.016   505   997 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:46.016   505   997 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:46.072   505  1898 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:46.072   505  1898 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:46.186   505   545 I ActivityManager: Start proc 2276:com.android.packageinstaller/u0a69 for broadcast {com.android.packageinstaller/com.android.packageinstaller.TemporaryFileManager}
+12-27 07:56:46.191  2276  2276 W ackageinstalle: Unexpected CPU variant for X86 using defaults: x86_64
+12-27 07:56:46.222  2276  2276 I ackageinstalle: The ClassLoaderContext is a special shared library.
+12-27 07:56:46.501   505  1205 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:46.501   505  1205 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:46.505   505  1205 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:46.505   505  1205 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:46.513   505  1205 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:dev.hyc.floemshell flg=0x4000010 (has extras) } to com.android.packageinstaller/.PackageInstalledReceiver
+12-27 07:56:46.513   505   544 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:dev.hyc.floemshell flg=0x4000010 (has extras) } to com.android.gallery3d/.app.PackagesMonitor
+12-27 07:56:46.531   505  1205 D PackageManager: Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-27 07:56:46.531   505  1205 D PackageManager: Clear ephemeral installer activity
+12-27 07:56:49.979   505   560 I AppsFilter: interaction: PackageSetting{f46f992 dev.hyc.floemshell/10130} -> PackageSetting{a2eef63 com.android.camera2/10110} BLOCKED
+12-27 07:56:49.979   505   560 I AppsFilter: interaction: PackageSetting{f46f992 dev.hyc.floemshell/10130} -> PackageSetting{c7e4760 com.android.calendar/10108} BLOCKED
+12-27 07:56:49.979   505   560 I AppsFilter: interaction: PackageSetting{f46f992 dev.hyc.floemshell/10130} -> PackageSetting{fc3d419 com.android.gallery3d/10111} BLOCKED
+12-27 07:56:49.979   505   560 I AppsFilter: interaction: PackageSetting{f46f992 dev.hyc.floemshell/10130} -> PackageSetting{5571cde com.android.inputmethod.latin/10102} BLOCKED
+12-27 07:56:57.472   505   650 E WifiHealthMonitor:  Hit PackageManager exception
+12-27 07:56:57.472   505   650 E WifiHealthMonitor: android.content.pm.PackageManager$NameNotFoundException: com.google.android.wifi
+12-27 07:56:57.472   505   650 E WifiHealthMonitor: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:206)
+12-27 07:56:57.472   505   650 E WifiHealthMonitor: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:178)
+12-27 07:57:29.017   417   573 V installd: DexInv: --- BEGIN '/apex/com.android.os.statsd/javalib/service-statsd.jar' ---
+12-27 07:57:29.147   417   573 V installd: DexInv: --- END '/apex/com.android.os.statsd/javalib/service-statsd.jar' (success) ---
+12-27 07:57:40.322  2398  2398 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:57:40.327  2398  2398 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:57:40.328  2398  2398 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:57:40.328  2398  2398 I AndroidRuntime: Using default boot image
+12-27 07:57:40.328  2398  2398 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:57:40.328  2398  2398 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:57:40.328  2398  2398 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:57:40.410  2398  2398 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:57:40.419  2398  2398 D AndroidRuntime: Shutting down VM
+12-27 07:57:44.525  2415  2415 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:57:44.526  2415  2415 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:57:44.526  2415  2415 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:57:44.526  2415  2415 I AndroidRuntime: Using default boot image
+12-27 07:57:44.526  2415  2415 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:57:44.526  2415  2415 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:57:44.526  2415  2415 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:57:44.586  2415  2415 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:57:44.591  2415  2415 D AndroidRuntime: Shutting down VM
+12-27 07:57:48.226  2432  2432 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:57:48.228  2432  2432 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:57:48.228  2432  2432 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:57:48.228  2432  2432 I AndroidRuntime: Using default boot image
+12-27 07:57:48.228  2432  2432 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:57:48.228  2432  2432 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:57:48.228  2432  2432 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:57:48.277  2432  2432 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:57:48.282  2432  2432 D AndroidRuntime: Shutting down VM
+12-27 07:57:51.500  2477  2477 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:57:51.508  2477  2477 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:57:51.508  2477  2477 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:57:51.508  2477  2477 I AndroidRuntime: Using default boot image
+12-27 07:57:51.508  2477  2477 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:57:51.509  2477  2477 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:57:51.509  2477  2477 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:57:51.557  2477  2477 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:57:51.579  2477  2477 D AndroidRuntime: Shutting down VM
+12-27 07:57:54.846  2494  2494 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:57:54.848  2494  2494 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:57:54.848  2494  2494 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:57:54.848  2494  2494 I AndroidRuntime: Using default boot image
+12-27 07:57:54.848  2494  2494 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:57:54.848  2494  2494 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:57:54.848  2494  2494 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:57:54.893  2494  2494 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:57:54.899  2494  2494 D AndroidRuntime: Shutting down VM
+12-27 07:57:58.054  2511  2511 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:57:58.056  2511  2511 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:57:58.056  2511  2511 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:57:58.056  2511  2511 I AndroidRuntime: Using default boot image
+12-27 07:57:58.056  2511  2511 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:57:58.056  2511  2511 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:57:58.056  2511  2511 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:57:58.107  2511  2511 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:57:58.113  2511  2511 D AndroidRuntime: Shutting down VM
+12-27 07:58:01.435  2528  2528 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:01.448  2528  2528 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:01.448  2528  2528 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:01.448  2528  2528 I AndroidRuntime: Using default boot image
+12-27 07:58:01.448  2528  2528 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:01.448  2528  2528 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:01.448  2528  2528 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:01.515  2528  2528 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:01.524  2528  2528 D AndroidRuntime: Shutting down VM
+12-27 07:58:05.108  2545  2545 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:05.109  2545  2545 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:05.109  2545  2545 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:05.109  2545  2545 I AndroidRuntime: Using default boot image
+12-27 07:58:05.109  2545  2545 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:05.109  2545  2545 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:05.109  2545  2545 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:05.155  2545  2545 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:05.184  2545  2545 D AndroidRuntime: Shutting down VM
+12-27 07:58:08.792  2562  2562 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:08.794  2562  2562 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:08.794  2562  2562 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:08.794  2562  2562 I AndroidRuntime: Using default boot image
+12-27 07:58:08.794  2562  2562 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:08.794  2562  2562 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:08.794  2562  2562 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:08.839  2562  2562 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:08.852  2562  2562 D AndroidRuntime: Shutting down VM
+12-27 07:58:12.083  2579  2579 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:12.084  2579  2579 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:12.084  2579  2579 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:12.085  2579  2579 I AndroidRuntime: Using default boot image
+12-27 07:58:12.085  2579  2579 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:12.085  2579  2579 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:12.085  2579  2579 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:12.129  2579  2579 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:12.136  2579  2579 D AndroidRuntime: Shutting down VM
+12-27 07:58:15.167  2596  2596 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:15.168  2596  2596 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:15.168  2596  2596 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:15.168  2596  2596 I AndroidRuntime: Using default boot image
+12-27 07:58:15.168  2596  2596 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:15.168  2596  2596 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:15.168  2596  2596 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:15.215  2596  2596 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:15.419  2596  2596 D AndroidRuntime: Shutting down VM
+12-27 07:58:17.536  2613  2613 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:17.537  2613  2613 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:17.537  2613  2613 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:17.537  2613  2613 I AndroidRuntime: Using default boot image
+12-27 07:58:17.537  2613  2613 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:17.537  2613  2613 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:17.537  2613  2613 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:17.583  2613  2613 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:17.591  2613  2613 D AndroidRuntime: Shutting down VM
+12-27 07:58:19.730  2630  2630 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:19.731  2630  2630 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:19.731  2630  2630 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:19.731  2630  2630 I AndroidRuntime: Using default boot image
+12-27 07:58:19.731  2630  2630 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:19.731  2630  2630 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:19.731  2630  2630 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:19.777  2630  2630 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:19.780  2630  2630 D AndroidRuntime: Shutting down VM
+12-27 07:58:21.848  2647  2647 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:21.856  2647  2647 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:21.856  2647  2647 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:21.856  2647  2647 I AndroidRuntime: Using default boot image
+12-27 07:58:21.856  2647  2647 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:21.856  2647  2647 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:21.857  2647  2647 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:21.902  2647  2647 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:22.074  2647  2647 D AndroidRuntime: Shutting down VM
+12-27 07:58:24.156  2664  2664 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:24.158  2664  2664 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:24.158  2664  2664 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:24.158  2664  2664 I AndroidRuntime: Using default boot image
+12-27 07:58:24.158  2664  2664 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:24.158  2664  2664 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:24.158  2664  2664 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:24.209  2664  2664 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:24.213  2664  2664 D AndroidRuntime: Shutting down VM
+12-27 07:58:26.286  2681  2681 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:26.287  2681  2681 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:26.287  2681  2681 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:26.287  2681  2681 I AndroidRuntime: Using default boot image
+12-27 07:58:26.287  2681  2681 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:26.287  2681  2681 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:26.287  2681  2681 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:26.333  2681  2681 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:26.574  2681  2681 D AndroidRuntime: Shutting down VM
+12-27 07:58:28.699  2698  2698 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:28.700  2698  2698 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:28.700  2698  2698 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:28.700  2698  2698 I AndroidRuntime: Using default boot image
+12-27 07:58:28.700  2698  2698 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:28.700  2698  2698 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:28.700  2698  2698 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:28.750  2698  2698 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:28.995  2698  2698 D AndroidRuntime: Shutting down VM
+12-27 07:58:31.097  2716  2716 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:31.105  2716  2716 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:31.105  2716  2716 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:31.105  2716  2716 I AndroidRuntime: Using default boot image
+12-27 07:58:31.105  2716  2716 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:31.105  2716  2716 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:31.105  2716  2716 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:31.152  2716  2716 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:31.521  2716  2716 D AndroidRuntime: Shutting down VM
+12-27 07:58:33.604  2733  2733 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:33.616  2733  2733 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:33.616  2733  2733 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:33.616  2733  2733 I AndroidRuntime: Using default boot image
+12-27 07:58:33.617  2733  2733 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:33.617  2733  2733 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:33.617  2733  2733 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:33.670  2733  2733 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:33.786  2733  2733 D AndroidRuntime: Shutting down VM
+12-27 07:58:35.872  2750  2750 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:35.874  2750  2750 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:35.874  2750  2750 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:35.874  2750  2750 I AndroidRuntime: Using default boot image
+12-27 07:58:35.874  2750  2750 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:35.874  2750  2750 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:35.874  2750  2750 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:35.919  2750  2750 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:36.156  2750  2750 D AndroidRuntime: Shutting down VM
+12-27 07:58:38.260  2767  2767 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:38.268  2767  2767 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:38.269  2767  2767 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:38.269  2767  2767 I AndroidRuntime: Using default boot image
+12-27 07:58:38.269  2767  2767 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:38.269  2767  2767 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:38.269  2767  2767 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:38.317  2767  2767 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:38.621  2767  2767 D AndroidRuntime: Shutting down VM
+12-27 07:58:40.702  2784  2784 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:40.711  2784  2784 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:40.711  2784  2784 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:40.711  2784  2784 I AndroidRuntime: Using default boot image
+12-27 07:58:40.711  2784  2784 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:40.711  2784  2784 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:40.711  2784  2784 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:40.759  2784  2784 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:40.883  2784  2784 D AndroidRuntime: Shutting down VM
+12-27 07:58:42.982  2801  2801 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:42.983  2801  2801 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:42.983  2801  2801 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:42.983  2801  2801 I AndroidRuntime: Using default boot image
+12-27 07:58:42.983  2801  2801 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:42.983  2801  2801 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:42.983  2801  2801 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:43.028  2801  2801 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:43.031  2801  2801 D AndroidRuntime: Shutting down VM
+12-27 07:58:45.087  2818  2818 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:45.088  2818  2818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:45.088  2818  2818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:45.088  2818  2818 I AndroidRuntime: Using default boot image
+12-27 07:58:45.088  2818  2818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:45.088  2818  2818 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:45.088  2818  2818 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:45.133  2818  2818 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:45.137  2818  2818 D AndroidRuntime: Shutting down VM
+12-27 07:58:47.196  2835  2835 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:47.204  2835  2835 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:47.204  2835  2835 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:47.204  2835  2835 I AndroidRuntime: Using default boot image
+12-27 07:58:47.204  2835  2835 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:47.204  2835  2835 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:47.204  2835  2835 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:47.258  2835  2835 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:47.384  2835  2835 D AndroidRuntime: Shutting down VM
+12-27 07:58:49.489  2852  2852 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:49.490  2852  2852 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:49.490  2852  2852 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:49.490  2852  2852 I AndroidRuntime: Using default boot image
+12-27 07:58:49.490  2852  2852 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:49.490  2852  2852 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:49.490  2852  2852 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:49.535  2852  2852 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:49.538  2852  2852 D AndroidRuntime: Shutting down VM
+12-27 07:58:51.598  2869  2869 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:51.599  2869  2869 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:51.599  2869  2869 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:51.599  2869  2869 I AndroidRuntime: Using default boot image
+12-27 07:58:51.599  2869  2869 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:51.599  2869  2869 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:51.599  2869  2869 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:51.648  2869  2869 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:51.651  2869  2869 D AndroidRuntime: Shutting down VM
+12-27 07:58:53.726  2886  2886 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:53.737  2886  2886 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:53.737  2886  2886 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:53.737  2886  2886 I AndroidRuntime: Using default boot image
+12-27 07:58:53.738  2886  2886 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:53.738  2886  2886 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:53.738  2886  2886 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:53.787  2886  2886 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:54.118  2886  2886 D AndroidRuntime: Shutting down VM
+12-27 07:58:56.174  2903  2903 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:56.182  2903  2903 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:56.182  2903  2903 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:56.182  2903  2903 I AndroidRuntime: Using default boot image
+12-27 07:58:56.182  2903  2903 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:56.182  2903  2903 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:56.183  2903  2903 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:56.231  2903  2903 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:56.384  2903  2903 D AndroidRuntime: Shutting down VM
+12-27 07:58:58.480  2920  2920 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:58:58.481  2920  2920 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:58:58.481  2920  2920 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:58:58.481  2920  2920 I AndroidRuntime: Using default boot image
+12-27 07:58:58.481  2920  2920 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:58:58.481  2920  2920 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:58:58.481  2920  2920 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:58:58.526  2920  2920 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:58:58.529  2920  2920 D AndroidRuntime: Shutting down VM
+12-27 07:59:00.770  2937  2937 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:00.782  2937  2937 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:00.782  2937  2937 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:00.782  2937  2937 I AndroidRuntime: Using default boot image
+12-27 07:59:00.782  2937  2937 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:00.782  2937  2937 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:00.782  2937  2937 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:00.848  2937  2937 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:00.929  2937  2937 D AndroidRuntime: Shutting down VM
+12-27 07:59:02.990  2954  2954 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:02.992  2954  2954 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:02.992  2954  2954 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:02.992  2954  2954 I AndroidRuntime: Using default boot image
+12-27 07:59:02.992  2954  2954 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:02.992  2954  2954 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:02.992  2954  2954 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:03.045  2954  2954 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:03.048  2954  2954 D AndroidRuntime: Shutting down VM
+12-27 07:59:05.104  2971  2971 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:05.105  2971  2971 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:05.105  2971  2971 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:05.105  2971  2971 I AndroidRuntime: Using default boot image
+12-27 07:59:05.105  2971  2971 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:05.105  2971  2971 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:05.106  2971  2971 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:05.156  2971  2971 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:05.159  2971  2971 D AndroidRuntime: Shutting down VM
+12-27 07:59:07.219  2988  2988 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:07.231  2988  2988 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:07.232  2988  2988 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:07.232  2988  2988 I AndroidRuntime: Using default boot image
+12-27 07:59:07.232  2988  2988 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:07.232  2988  2988 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:07.232  2988  2988 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:07.280  2988  2988 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:07.381  2988  2988 D AndroidRuntime: Shutting down VM
+12-27 07:59:09.473  3005  3005 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:09.474  3005  3005 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:09.474  3005  3005 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:09.474  3005  3005 I AndroidRuntime: Using default boot image
+12-27 07:59:09.474  3005  3005 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:09.474  3005  3005 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:09.474  3005  3005 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:09.518  3005  3005 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:09.521  3005  3005 D AndroidRuntime: Shutting down VM
+12-27 07:59:11.578  3022  3022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:11.579  3022  3022 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:11.579  3022  3022 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:11.579  3022  3022 I AndroidRuntime: Using default boot image
+12-27 07:59:11.579  3022  3022 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:11.579  3022  3022 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:11.579  3022  3022 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:11.630  3022  3022 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:11.842  3022  3022 D AndroidRuntime: Shutting down VM
+12-27 07:59:13.923  3039  3039 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:13.935  3039  3039 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:13.935  3039  3039 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:13.935  3039  3039 I AndroidRuntime: Using default boot image
+12-27 07:59:13.935  3039  3039 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:13.935  3039  3039 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:13.935  3039  3039 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:13.981  3039  3039 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:14.306  3039  3039 D AndroidRuntime: Shutting down VM
+12-27 07:59:16.326  3056  3056 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:16.327  3056  3056 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:16.327  3056  3056 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:16.327  3056  3056 I AndroidRuntime: Using default boot image
+12-27 07:59:16.327  3056  3056 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:16.327  3056  3056 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:16.327  3056  3056 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:16.371  3056  3056 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:16.374  3056  3056 D AndroidRuntime: Shutting down VM
+12-27 07:59:18.389  3073  3073 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:18.391  3073  3073 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:18.391  3073  3073 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:18.391  3073  3073 I AndroidRuntime: Using default boot image
+12-27 07:59:18.391  3073  3073 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:18.391  3073  3073 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:18.391  3073  3073 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:18.441  3073  3073 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:18.444  3073  3073 D AndroidRuntime: Shutting down VM
+12-27 07:59:20.452  3090  3090 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:20.453  3090  3090 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:20.453  3090  3090 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:20.453  3090  3090 I AndroidRuntime: Using default boot image
+12-27 07:59:20.453  3090  3090 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:20.453  3090  3090 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:20.453  3090  3090 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:20.497  3090  3090 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:20.500  3090  3090 D AndroidRuntime: Shutting down VM
+12-27 07:59:22.513  3107  3107 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:22.515  3107  3107 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:22.515  3107  3107 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:22.515  3107  3107 I AndroidRuntime: Using default boot image
+12-27 07:59:22.515  3107  3107 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:22.515  3107  3107 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:22.515  3107  3107 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:22.563  3107  3107 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:22.566  3107  3107 D AndroidRuntime: Shutting down VM
+12-27 07:59:24.578  3124  3124 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:24.579  3124  3124 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:24.579  3124  3124 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:24.579  3124  3124 I AndroidRuntime: Using default boot image
+12-27 07:59:24.579  3124  3124 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:24.579  3124  3124 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:24.579  3124  3124 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:24.623  3124  3124 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:24.626  3124  3124 D AndroidRuntime: Shutting down VM
+12-27 07:59:26.641  3141  3141 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:26.642  3141  3141 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:26.642  3141  3141 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:26.642  3141  3141 I AndroidRuntime: Using default boot image
+12-27 07:59:26.642  3141  3141 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:26.642  3141  3141 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:26.642  3141  3141 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:26.687  3141  3141 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:26.691  3141  3141 D AndroidRuntime: Shutting down VM
+12-27 07:59:28.711  3158  3158 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:28.712  3158  3158 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:28.712  3158  3158 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:28.712  3158  3158 I AndroidRuntime: Using default boot image
+12-27 07:59:28.713  3158  3158 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:28.713  3158  3158 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:28.713  3158  3158 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:28.756  3158  3158 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:28.969  3158  3158 D AndroidRuntime: Shutting down VM
+12-27 07:59:30.986  3175  3175 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:30.987  3175  3175 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:30.987  3175  3175 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:30.987  3175  3175 I AndroidRuntime: Using default boot image
+12-27 07:59:30.987  3175  3175 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:30.987  3175  3175 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:30.987  3175  3175 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:31.031  3175  3175 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:31.241  3175  3175 D AndroidRuntime: Shutting down VM
+12-27 07:59:33.275  3192  3192 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:33.276  3192  3192 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:33.276  3192  3192 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:33.276  3192  3192 I AndroidRuntime: Using default boot image
+12-27 07:59:33.276  3192  3192 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:33.276  3192  3192 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:33.276  3192  3192 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:33.319  3192  3192 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:33.531  3192  3192 D AndroidRuntime: Shutting down VM
+12-27 07:59:35.549  3209  3209 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:35.550  3209  3209 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:35.550  3209  3209 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:35.550  3209  3209 I AndroidRuntime: Using default boot image
+12-27 07:59:35.550  3209  3209 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:35.550  3209  3209 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:35.550  3209  3209 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:35.595  3209  3209 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:35.815  3209  3209 D AndroidRuntime: Shutting down VM
+12-27 07:59:37.844  3226  3226 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:37.845  3226  3226 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:37.845  3226  3226 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:37.845  3226  3226 I AndroidRuntime: Using default boot image
+12-27 07:59:37.845  3226  3226 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:37.845  3226  3226 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:37.845  3226  3226 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:37.889  3226  3226 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:38.100  3226  3226 D AndroidRuntime: Shutting down VM
+12-27 07:59:40.141  3243  3243 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:40.142  3243  3243 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:40.142  3243  3243 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:40.142  3243  3243 I AndroidRuntime: Using default boot image
+12-27 07:59:40.142  3243  3243 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:40.142  3243  3243 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:40.142  3243  3243 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:40.187  3243  3243 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:40.399  3243  3243 D AndroidRuntime: Shutting down VM
+12-27 07:59:42.429  3260  3260 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:42.430  3260  3260 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:42.430  3260  3260 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:42.430  3260  3260 I AndroidRuntime: Using default boot image
+12-27 07:59:42.430  3260  3260 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:42.430  3260  3260 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:42.430  3260  3260 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:42.475  3260  3260 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:42.708  3260  3260 D AndroidRuntime: Shutting down VM
+12-27 07:59:44.738  3277  3277 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:44.740  3277  3277 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:44.740  3277  3277 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:44.740  3277  3277 I AndroidRuntime: Using default boot image
+12-27 07:59:44.740  3277  3277 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:44.740  3277  3277 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:44.740  3277  3277 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:44.784  3277  3277 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:44.796  3277  3277 D AndroidRuntime: Shutting down VM
+12-27 07:59:46.831  3294  3294 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:46.832  3294  3294 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:46.832  3294  3294 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:46.832  3294  3294 I AndroidRuntime: Using default boot image
+12-27 07:59:46.832  3294  3294 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:46.832  3294  3294 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:46.832  3294  3294 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:46.878  3294  3294 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:47.088  3294  3294 D AndroidRuntime: Shutting down VM
+12-27 07:59:49.123  3311  3311 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:49.124  3311  3311 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:49.124  3311  3311 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:49.124  3311  3311 I AndroidRuntime: Using default boot image
+12-27 07:59:49.124  3311  3311 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:49.124  3311  3311 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:49.124  3311  3311 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:49.170  3311  3311 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:49.173  3311  3311 D AndroidRuntime: Shutting down VM
+12-27 07:59:51.197  3328  3328 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:51.199  3328  3328 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:51.199  3328  3328 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:51.199  3328  3328 I AndroidRuntime: Using default boot image
+12-27 07:59:51.199  3328  3328 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:51.199  3328  3328 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:51.199  3328  3328 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:51.245  3328  3328 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:51.248  3328  3328 D AndroidRuntime: Shutting down VM
+12-27 07:59:53.267  3345  3345 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:53.268  3345  3345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:53.268  3345  3345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:53.268  3345  3345 I AndroidRuntime: Using default boot image
+12-27 07:59:53.268  3345  3345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:53.268  3345  3345 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:53.268  3345  3345 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:53.312  3345  3345 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:53.540  3345  3345 D AndroidRuntime: Shutting down VM
+12-27 07:59:55.574  3362  3362 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:55.575  3362  3362 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:55.575  3362  3362 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:55.575  3362  3362 I AndroidRuntime: Using default boot image
+12-27 07:59:55.575  3362  3362 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:55.575  3362  3362 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:55.575  3362  3362 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:55.620  3362  3362 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:55.844  3362  3362 D AndroidRuntime: Shutting down VM
+12-27 07:59:57.875  3379  3379 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 07:59:57.876  3379  3379 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 07:59:57.876  3379  3379 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 07:59:57.876  3379  3379 I AndroidRuntime: Using default boot image
+12-27 07:59:57.876  3379  3379 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 07:59:57.876  3379  3379 I AndroidRuntime: Leaving lock profiling enabled
+12-27 07:59:57.877  3379  3379 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 07:59:57.927  3379  3379 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 07:59:58.145  3379  3379 D AndroidRuntime: Shutting down VM
+12-27 08:00:00.200  3396  3396 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 08:00:00.201  3396  3396 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 08:00:00.201  3396  3396 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 08:00:00.201  3396  3396 I AndroidRuntime: Using default boot image
+12-27 08:00:00.201  3396  3396 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 08:00:00.201  3396  3396 I AndroidRuntime: Leaving lock profiling enabled
+12-27 08:00:00.201  3396  3396 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 08:00:00.263  3396  3396 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 08:00:00.267  3396  3396 D AndroidRuntime: Shutting down VM
+12-27 08:00:02.297  3413  3413 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 08:00:02.298  3413  3413 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 08:00:02.298  3413  3413 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 08:00:02.298  3413  3413 I AndroidRuntime: Using default boot image
+12-27 08:00:02.298  3413  3413 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 08:00:02.298  3413  3413 I AndroidRuntime: Leaving lock profiling enabled
+12-27 08:00:02.298  3413  3413 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 08:00:02.349  3413  3413 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 08:00:02.352  3413  3413 D AndroidRuntime: Shutting down VM
+12-27 08:00:04.373  3430  3430 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-27 08:00:04.374  3430  3430 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.profilebootclasspath"
+12-27 08:00:04.374  3430  3430 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_apex_image"
+12-27 08:00:04.374  3430  3430 I AndroidRuntime: Using default boot image
+12-27 08:00:04.374  3430  3430 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.disable_lock_profiling"
+12-27 08:00:04.374  3430  3430 I AndroidRuntime: Leaving lock profiling enabled
+12-27 08:00:04.374  3430  3430 E libc    : Access denied finding property "persist.device_config.runtime_native_boot.enable_generational_cc"
+12-27 08:00:04.420  3430  3430 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-27 08:00:04.423  3430  3430 D AndroidRuntime: Shutting down VM
